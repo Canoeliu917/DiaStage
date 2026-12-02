@@ -7,7 +7,15 @@ const portableBuild = process.env.PASCAL_PORTABLE_BUILD === '1'
 
 const nextConfig: NextConfig = {
   devIndicators: false,
-  allowedDevOrigins: ['127.0.0.1', 'localhost'],
+  allowedDevOrigins: [
+    '127.0.0.1',
+    'localhost',
+    'diastage.art',
+    'www.diastage.art',
+    'chair-seen-tapes-judges.trycloudflare.com',
+    'personnel-oak-babies-namespace.trycloudflare.com',
+    'ballot-cabinet-coupled-relaxation.trycloudflare.com',
+  ],
   serverExternalPackages: ['pdfjs-dist', 'mammoth', 'fflate'],
   outputFileTracingRoot: path.join(appDirectory, '../..'),
   // Script import extracts text only; PDF.js canvas rendering is never used.

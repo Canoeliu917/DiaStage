@@ -1,0 +1,3694 @@
+{
+  "batchId": "intake-pd-script-fulltexts-20261108",
+  "publicSearch": false,
+  "cards": [
+    {
+      "id": "pd-script-20261108-br-s01-qianye",
+      "workId": "BR-S01-Qianye",
+      "title": "前夜",
+      "author": "巴人",
+      "aliases": [
+        "前夜"
+      ],
+      "edition": "前夜",
+      "language": "zh-Hans",
+      "sourcePaths": [
+        ""
+      ],
+      "evidencePath": "",
+      "scanRange": [
+        3,
+        162
+      ],
+      "publicSearch": false,
+      "independentHumanReview": false,
+      "reviewStatus": "OWNER_AUTHORIZED_COLLATED_TEXT",
+      "textSha256": "173416f3498c17176b4291732ae9d6f538fad60ea0ce1514c8656cc702b4834e",
+      "characters": 61756,
+      "text": ""
+    },
+    {
+      "id": "pd-script-20261108-cdb-s01-youlannvshi",
+      "workId": "CDB-S01-YoulanNvshi",
+      "title": "幽兰女士",
+      "author": "陈大悲",
+      "aliases": [
+        "幽兰女士",
+        "幽蘭女士"
+      ],
+      "edition": "中國新文學大系 戲劇集",
+      "language": "zh-Hans",
+      "sourcePaths": [
+        ""
+      ],
+      "evidencePath": "",
+      "scanRange": [
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170
+      ],
+      "publicSearch": false,
+      "independentHumanReview": false,
+      "reviewStatus": "OWNER_AUTHORIZED_COLLATED_TEXT",
+      "textSha256": "8ffe2da6ec0f4a2d120b4c8d6d49410cee253ff2fb3d9bfcc2179c305e541b95",
+      "characters": 35634,
+      "text": ""
+    },
+    {
+      "id": "pd-script-20261108-hy-s01-qifu",
+      "workId": "HY-S01-Qifu",
+      "title": "弃妇",
+      "author": "侯曜",
+      "aliases": [
+        "弃妇",
+        "棄婦"
+      ],
+      "edition": "棄婦",
+      "language": "zh-Hans",
+      "sourcePaths": [
+        ""
+      ],
+      "evidencePath": "",
+      "scanRange": null,
+      "publicSearch": false,
+      "independentHumanReview": false,
+      "reviewStatus": "OWNER_AUTHORIZED_COLLATED_TEXT",
+      "textSha256": "a592a431bcdefb4dcc625c0d436cebf2d61857f5028e0150002804a28189ebc1",
+      "characters": 26874,
+      "text": ""
+    },
+    {
+      "id": "pd-script-20261108-hs-hu-s01-zhongshendashi",
+      "workId": "HS-Hu-S01-Zhongshendashi",
+      "title": "终身大事",
+      "author": "胡适",
+      "aliases": [
+        "终身大事",
+        "終身大事",
+        "終身大事（游戲的喜劇）"
+      ],
+      "edition": "新青年 第六卷第三號",
+      "language": "zh-Hans",
+      "sourcePaths": [
+        ""
+      ],
+      "evidencePath": "",
+      "scanRange": [
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79
+      ],
+      "publicSearch": false,
+      "independentHumanReview": false,
+      "reviewStatus": "OWNER_AUTHORIZED_COLLATED_TEXT",
+      "textSha256": "8e1ebd913fd268bcb1d8f025257fbab952ad774c4cd5f842f1c871dc4838331b",
+      "characters": 7261,
+      "text": ""
+    },
+    {
+      "id": "pd-script-20261108-hyp-s01-bierendexingfu",
+      "workId": "HYP-S01-BierendeXingfu",
+      "title": "别人的幸福",
+      "author": "胡也频",
+      "aliases": [
+        "别人的幸福",
+        "別人的幸福"
+      ],
+      "edition": "別人的幸福",
+      "language": "zh-Hans",
+      "sourcePaths": [
+        ""
+      ],
+      "evidencePath": "",
+      "scanRange": null,
+      "publicSearch": false,
+      "independentHumanReview": false,
+      "reviewStatus": "OWNER_AUTHORIZED_COLLATED_TEXT",
+      "textSha256": "88d9e02a3c7645e349b9f1c3aa83914e44c2e9ef953981581e5bc47a1dafa84d",
+      "characters": 10654,
+      "text": ""
+    },
+    {
+      "id": "pd-script-20261108-oy-s02-p01",
+      "workId": "OY-S02-P01",
+      "title": "回家以后",
+      "author": "欧阳予倩",
+      "aliases": [
+        "回家以后",
+        "回家以後"
+      ],
+      "edition": "单一底本核审稿 OY-S02",
+      "language": "zh-Hans",
+      "sourcePaths": [
+        ""
+      ],
+      "evidencePath": "",
+      "scanRange": [
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97
+      ],
+      "publicSearch": false,
+      "independentHumanReview": false,
+      "reviewStatus": "OWNER_AUTHORIZED_COLLATED_TEXT",
+      "textSha256": "6993c81e131365ffbb1c6f3ace40d3c153b5d6a54f56bde4c7fa948a94d4600a",
+      "characters": 15336,
+      "text": ""
+    },
+    {
+      "id": "pd-script-20261108-oy-s03-pofu",
+      "workId": "OY-S03-Pofu",
+      "title": "泼妇",
+      "author": "欧阳予倩",
+      "aliases": [
+        "泼妇",
+        "潑婦"
+      ],
+      "edition": "中華民國十六年七月三版",
+      "language": "zh-Hans",
+      "sourcePaths": [
+        ""
+      ],
+      "evidencePath": "",
+      "scanRange": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "publicSearch": false,
+      "independentHumanReview": false,
+      "reviewStatus": "OWNER_AUTHORIZED_COLLATED_TEXT",
+      "textSha256": "a4e93b958a54f03bf0a1960cec1ef114630532a33bf3e287f69b23e8a5c54e66",
+      "characters": 9113,
+      "text": ""
+    },
+    {
+      "id": "pd-script-20261108-pby-s01-daoyizhijiao",
+      "workId": "PBY-S01-DaoyiZhiJiao",
+      "title": "道义之交",
+      "author": "蒲伯英",
+      "aliases": [
+        "道义之交",
+        "道義之交"
+      ],
+      "edition": "中國新文學大系 戲劇集",
+      "language": "zh-Hans",
+      "sourcePaths": [
+        ""
+      ],
+      "evidencePath": "",
+      "scanRange": [
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213
+      ],
+      "publicSearch": false,
+      "independentHumanReview": false,
+      "reviewStatus": "OWNER_AUTHORIZED_COLLATED_TEXT",
+      "textSha256": "ac9efdfdbad5e8cd2b466f2f936ec0b5ce114204f659938e8fb057e84d62f98b",
+      "characters": 36273,
+      "text": ""
+    },
+    {
+      "id": "pd-script-20261108-scf-s01-yifuxishen",
+      "workId": "SCF-S01-Yifuxishen",
+      "title": "一幅喜神",
+      "author": "宋春舫",
+      "aliases": [
+        "一幅喜神"
+      ],
+      "edition": "中華民國二十六年一月初版",
+      "language": "zh-Hans",
+      "sourcePaths": [
+        ""
+      ],
+      "evidencePath": "",
+      "scanRange": [
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87
+      ],
+      "publicSearch": false,
+      "independentHumanReview": false,
+      "reviewStatus": "OWNER_AUTHORIZED_COLLATED_TEXT",
+      "textSha256": "112d867f4a9cd8a49f2768b85980c3ea6b21db49e0390b7ef2162533023264d9",
+      "characters": 11513,
+      "text": ""
+    },
+    {
+      "id": "pd-script-20261108-szd-s01-laohen",
+      "workId": "SZD-S01-Laohen",
+      "title": "烙痕",
+      "author": "宋之的",
+      "aliases": [
+        "烙痕"
+      ],
+      "edition": "烙痕",
+      "language": "zh-Hans",
+      "sourcePaths": [
+        ""
+      ],
+      "evidencePath": "",
+      "scanRange": null,
+      "publicSearch": false,
+      "independentHumanReview": false,
+      "reviewStatus": "OWNER_AUTHORIZED_COLLATED_TEXT",
+      "textSha256": "4e925fd1de8cb6a9c30f12a6aa4859b4a2584a7ecaa1c66dd54306db291e9b4a",
+      "characters": 12387,
+      "text": ""
+    },
+    {
+      "id": "pd-script-20261108-th-s05-huhuzhiye",
+      "workId": "TH-S05-Huhuzhiye",
+      "title": "获虎之夜",
+      "author": "田汉",
+      "aliases": [
+        "获虎之夜",
+        "獲虎之夜"
+      ],
+      "edition": "单一底本核审稿 TH-S05",
+      "language": "zh-Hans",
+      "sourcePaths": [
+        ""
+      ],
+      "evidencePath": "",
+      "scanRange": [
+        120,
+        167
+      ],
+      "publicSearch": false,
+      "independentHumanReview": false,
+      "reviewStatus": "OWNER_AUTHORIZED_COLLATED_TEXT",
+      "textSha256": "1d08cd3c76b172230f56dceab63732fc00500aa571404e22af45586ac6bd68ec",
+      "characters": 16769,
+      "text": ""
+    },
+    {
+      "id": "pd-script-20261108-th-s07-yizhi",
+      "workId": "TH-S07-Yizhi",
+      "title": "一致",
+      "author": "田汉",
+      "aliases": [
+        "一致"
+      ],
+      "edition": "单一底本核审稿 TH-S05",
+      "language": "zh-Hans",
+      "sourcePaths": [
+        ""
+      ],
+      "evidencePath": "",
+      "scanRange": [
+        194,
+        204
+      ],
+      "publicSearch": false,
+      "independentHumanReview": false,
+      "reviewStatus": "OWNER_AUTHORIZED_COLLATED_TEXT",
+      "textSha256": "4dad17b1f207330eb9d0f644ec7d03f4e655cb1fbcd2531223237aa4d9b22d3d",
+      "characters": 3371,
+      "text": ""
+    },
+    {
+      "id": "pd-script-20261108-th-s08-suzhouyehua",
+      "workId": "TH-S08-Suzhouyehua",
+      "title": "苏州夜话",
+      "author": "田汉",
+      "aliases": [
+        "苏州夜话",
+        "蘇州夜話"
+      ],
+      "edition": "单一底本核审稿 TH-S08",
+      "language": "zh-Hans",
+      "sourcePaths": [
+        ""
+      ],
+      "evidencePath": "",
+      "scanRange": [
+        24,
+        55
+      ],
+      "publicSearch": false,
+      "independentHumanReview": false,
+      "reviewStatus": "OWNER_AUTHORIZED_COLLATED_TEXT",
+      "textSha256": "87905a52c67fbd787c93dc49f830b0744bac1c1d68aa72af25de240575d9bebf",
+      "characters": 10989,
+      "text": ""
+    },
+    {
+      "id": "pd-script-20261108-th-s08-hushang",
+      "workId": "TH-S08-Hushang",
+      "title": "湖上的悲剧",
+      "author": "田汉",
+      "aliases": [
+        "湖上的悲剧",
+        "湖上的悲劇"
+      ],
+      "edition": "单一底本核审稿 TH-S08",
+      "language": "zh-Hans",
+      "sourcePaths": [
+        ""
+      ],
+      "evidencePath": "",
+      "scanRange": [
+        56,
+        95
+      ],
+      "publicSearch": false,
+      "independentHumanReview": false,
+      "reviewStatus": "OWNER_AUTHORIZED_COLLATED_TEXT",
+      "textSha256": "8d5b7c78152cef7a6fb12959c5ee6d1340d4fe0acbf9e61a7006b3cfaf8047e7",
+      "characters": 13804,
+      "text": ""
+    },
+    {
+      "id": "pd-script-20261108-th-s08-mingyou",
+      "workId": "TH-S08-Mingyou",
+      "title": "名优之死",
+      "author": "田汉",
+      "aliases": [
+        "名优之死",
+        "名優之死"
+      ],
+      "edition": "单一底本核审稿 TH-S08",
+      "language": "zh-Hans",
+      "sourcePaths": [
+        ""
+      ],
+      "evidencePath": "",
+      "scanRange": [
+        161,
+        214
+      ],
+      "publicSearch": false,
+      "independentHumanReview": false,
+      "reviewStatus": "OWNER_AUTHORIZED_COLLATED_TEXT",
+      "textSha256": "0af7e2761f26490bd27ee904e1e859041ea5bfac6b103e0dffe4a6a848843896",
+      "characters": 17700,
+      "text": ""
+    },
+    {
+      "id": "pd-script-20261108-wzx-s01-haoerzi",
+      "workId": "WZX-S01-Haoerzi",
+      "title": "好儿子",
+      "author": "汪仲贤",
+      "aliases": [
+        "好儿子",
+        "好兒子"
+      ],
+      "edition": "中華民國十六年七月三版",
+      "language": "zh-Hans",
+      "sourcePaths": [
+        ""
+      ],
+      "evidencePath": "",
+      "scanRange": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69
+      ],
+      "publicSearch": false,
+      "independentHumanReview": false,
+      "reviewStatus": "OWNER_AUTHORIZED_COLLATED_TEXT",
+      "textSha256": "0a9f402a32bc80df5b9a2f06be079c237a82b73544fd5547fbc97ef2fd51df56",
+      "characters": 13490,
+      "text": ""
+    },
+    {
+      "id": "pd-script-20261108-xpl-s01-shengdeliulianyusideyouhuo",
+      "workId": "XPL-S01-ShengdeLiulianYuSideYouhuo",
+      "title": "生的留恋与死的诱惑",
+      "author": "向培良",
+      "aliases": [
+        "生的留恋与死的诱惑",
+        "生的留戀與死的誘惑"
+      ],
+      "edition": "沉悶的戲劇",
+      "language": "zh-Hans",
+      "sourcePaths": [
+        ""
+      ],
+      "evidencePath": "",
+      "scanRange": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "publicSearch": false,
+      "independentHumanReview": false,
+      "reviewStatus": "OWNER_AUTHORIZED_COLLATED_TEXT",
+      "textSha256": "2fbbbdeee032dc3fa1d7ab3b9ca36266f976f1ce3bc48e857f5d588168925476",
+      "characters": 4856,
+      "text": ""
+    },
+    {
+      "id": "pd-script-20261108-xb-s01-yuexia",
+      "workId": "XB-S01-Yuexia",
+      "title": "月下",
+      "author": "徐半梅",
+      "aliases": [
+        "月下"
+      ],
+      "edition": "中華民國十七年五月初版",
+      "language": "zh-Hans",
+      "sourcePaths": [
+        ""
+      ],
+      "evidencePath": "",
+      "scanRange": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50
+      ],
+      "publicSearch": false,
+      "independentHumanReview": false,
+      "reviewStatus": "OWNER_AUTHORIZED_COLLATED_TEXT",
+      "textSha256": "a8e98444dd6d8b859fe97e8dd9158c7956e93ecee75633963e0428d4c0575fae",
+      "characters": 12281,
+      "text": ""
+    },
+    {
+      "id": "pd-script-20261108-ycy-s01-jiujingshuishisaozhouxing",
+      "workId": "YCY-S01-JiujingShuiShiSaozhouxing",
+      "title": "究竟谁是扫帚星",
+      "author": "袁昌英",
+      "aliases": [
+        "究竟谁是扫帚星",
+        "究竟誰是掃帚星"
+      ],
+      "edition": "女作家戲劇選",
+      "language": "zh-Hans",
+      "sourcePaths": [
+        ""
+      ],
+      "evidencePath": "",
+      "scanRange": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52
+      ],
+      "publicSearch": false,
+      "independentHumanReview": false,
+      "reviewStatus": "OWNER_AUTHORIZED_COLLATED_TEXT",
+      "textSha256": "50d098566cfabbb3015d7bb3ee11e751b58f701a4444dc4323f6d8b2638ca261",
+      "characters": 7507,
+      "text": ""
+    },
+    {
+      "id": "pd-script-20261108-ysy-s01-bingbian",
+      "workId": "YSY-S01-Bingbian",
+      "title": "兵变",
+      "author": "余上沅",
+      "aliases": [
+        "兵变",
+        "兵變"
+      ],
+      "edition": "中國新文學大系 戲劇集",
+      "language": "zh-Hans",
+      "sourcePaths": [
+        ""
+      ],
+      "evidencePath": "",
+      "scanRange": [
+        331,
+        332,
+        333,
+        334,
+        335,
+        336,
+        337,
+        338,
+        339,
+        340,
+        341,
+        342,
+        343,
+        344,
+        345,
+        346
+      ],
+      "publicSearch": false,
+      "independentHumanReview": false,
+      "reviewStatus": "OWNER_AUTHORIZED_COLLATED_TEXT",
+      "textSha256": "a4d0dbb2dd7679f53ce4e195f79b774391342e7512c0f10ce05132b83aa91210",
+      "characters": 13700,
+      "text": ""
+    },
+    {
+      "id": "pd-script-20261108-zm-s01-yeer",
+      "workId": "ZM-S01-Yeer",
+      "title": "叶儿",
+      "author": "章泯",
+      "aliases": [
+        "叶儿",
+        "葉兒"
+      ],
+      "edition": "葉兒",
+      "language": "zh-Hans",
+      "sourcePaths": [
+        ""
+      ],
+      "evidencePath": "",
+      "scanRange": null,
+      "publicSearch": false,
+      "independentHumanReview": false,
+      "reviewStatus": "OWNER_AUTHORIZED_COLLATED_TEXT",
+      "textSha256": "535d593698457a408dde396799607fb8aea413550cc480942dc1e5fb803e7ae0",
+      "characters": 6508,
+      "text": ""
+    },
+    {
+      "id": "pd-script-20261108-ths-s01-taohuashan",
+      "workId": "THS-S01-Taohuashan",
+      "title": "桃花扇",
+      "author": "孔尚任",
+      "aliases": [
+        "桃花扇"
+      ],
+      "edition": "单一底本核审稿 THS-S01-Taohuashan",
+      "language": "zh-Hans",
+      "sourcePaths": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "evidencePath": "",
+      "scanRange": [
+        23,
+        225
+      ],
+      "publicSearch": false,
+      "independentHumanReview": false,
+      "reviewStatus": "OWNER_AUTHORIZED_COLLATED_TEXT",
+      "textSha256": "fefea114f1b7c499368f27daede2b6940cf04aef46e603a955d62c4a2bf24d1a",
+      "characters": 125491,
+      "text": ""
+    },
+    {
+      "id": "pd-script-20261108-mdt-s01-mudanting",
+      "workId": "MDT-S01-Mudanting",
+      "title": "牡丹亭",
+      "author": "汤显祖",
+      "aliases": [
+        "牡丹亭",
+        "牡丹亭還魂記",
+        "还魂记",
+        "還魂記",
+        "牡丹亭还魂记"
+      ],
+      "edition": "单一底本核审稿 MDT-S01-Mudanting",
+      "language": "zh-Hans",
+      "sourcePaths": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "evidencePath": "",
+      "scanRange": [
+        22,
+        293
+      ],
+      "publicSearch": false,
+      "independentHumanReview": false,
+      "reviewStatus": "OWNER_AUTHORIZED_COLLATED_TEXT",
+      "textSha256": "b3a23633d62028fe422f99540d39d852b3b24495b66099cc8b53aeabd8cdfda8",
+      "characters": 99677,
+      "text": ""
+    },
+    {
+      "id": "pd-script-20261108-dx-s04-sankuaiqian",
+      "workId": "DX-S04-Sankuaiqian",
+      "title": "三块钱国币",
+      "author": "丁西林",
+      "aliases": [
+        "三块钱国币",
+        "三塊錢國幣",
+        "三块钱",
+        "三塊錢"
+      ],
+      "edition": "单一底本核审稿 DX-S04-Sankuaiqian",
+      "language": "zh-Hans",
+      "sourcePaths": [
+        ""
+      ],
+      "evidencePath": "",
+      "scanRange": null,
+      "publicSearch": false,
+      "independentHumanReview": false,
+      "reviewStatus": "OWNER_AUTHORIZED_COLLATED_TEXT",
+      "textSha256": "adfd184cf65438f91c2799a4876d446d8243ec1abef0eace92df34027c226e29",
+      "characters": 6361,
+      "text": ""
+    },
+    {
+      "id": "pd-script-20261108-dx-s05-xiayileyizhiyan",
+      "workId": "DX-S05-Xiayileyizhiyan",
+      "title": "瞎了一只眼",
+      "author": "丁西林",
+      "aliases": [
+        "瞎了一只眼",
+        "瞎了一隻眼"
+      ],
+      "edition": "单一底本核审稿 DX-S05-Xiayileyizhiyan",
+      "language": "zh-Hans",
+      "sourcePaths": [
+        ""
+      ],
+      "evidencePath": "",
+      "scanRange": null,
+      "publicSearch": false,
+      "independentHumanReview": false,
+      "reviewStatus": "OWNER_AUTHORIZED_COLLATED_TEXT",
+      "textSha256": "471b5c699598605fc6faad48df975e5c1cb981fc0b4c36b288a2000b88f8478f",
+      "characters": 6838,
+      "text": ""
+    },
+    {
+      "id": "pd-script-20261108-dx-s06-yapuo",
+      "workId": "DX-S06-Yapuo",
+      "title": "压迫",
+      "author": "丁西林",
+      "aliases": [
+        "压迫",
+        "壓迫"
+      ],
+      "edition": "单一底本核审稿 DX-S06-Yapuo",
+      "language": "zh-Hans",
+      "sourcePaths": [
+        ""
+      ],
+      "evidencePath": "",
+      "scanRange": null,
+      "publicSearch": false,
+      "independentHumanReview": false,
+      "reviewStatus": "OWNER_AUTHORIZED_COLLATED_TEXT",
+      "textSha256": "6c1fcc5d065bd390fc7329647e72b8c98edf30b2be57ba47c48cfc0c19874e65",
+      "characters": 11127,
+      "text": ""
+    },
+    {
+      "id": "pd-script-20261108-hs-s04-zhaoyanwang",
+      "workId": "HS-S04-Zhaoyanwang",
+      "title": "赵阎王",
+      "author": "洪深",
+      "aliases": [
+        "赵阎王",
+        "趙閻王"
+      ],
+      "edition": "单一底本核审稿 HS-S04-Zhaoyanwang",
+      "language": "zh-Hans",
+      "sourcePaths": [
+        ""
+      ],
+      "evidencePath": "",
+      "scanRange": null,
+      "publicSearch": false,
+      "independentHumanReview": false,
+      "reviewStatus": "OWNER_AUTHORIZED_COLLATED_TEXT",
+      "textSha256": "c551e5073b05272d328e0292753a9b423247ec93063fbf1920f8caf0c6168530",
+      "characters": 25351,
+      "text": ""
+    },
+    {
+      "id": "pd-script-20261108-hs-s05-pinminscanju",
+      "workId": "HS-S05-Pinminscanju",
+      "title": "贫民惨剧",
+      "author": "洪深",
+      "aliases": [
+        "贫民惨剧",
+        "貧民慘劇"
+      ],
+      "edition": "单一底本核审稿 HS-S05-Pinminscanju",
+      "language": "zh-Hans",
+      "sourcePaths": [
+        ""
+      ],
+      "evidencePath": "",
+      "scanRange": null,
+      "publicSearch": false,
+      "independentHumanReview": false,
+      "reviewStatus": "OWNER_AUTHORIZED_COLLATED_TEXT",
+      "textSha256": "00e250ebeafdc487af5f391081bb984be8aefb3624ac4b809f7b520eabb7b688",
+      "characters": 25468,
+      "text": ""
+    },
+    {
+      "id": "pd-script-20261108-ls-s01-mianziwenti",
+      "workId": "LS-S01-MianziWenti",
+      "title": "面子问题",
+      "author": "老舍",
+      "aliases": [
+        "面子问题",
+        "面子問題"
+      ],
+      "edition": "单一底本核审稿 LS-S01-MianziWenti",
+      "language": "zh-Hans",
+      "sourcePaths": [
+        ""
+      ],
+      "evidencePath": "",
+      "scanRange": null,
+      "publicSearch": false,
+      "independentHumanReview": false,
+      "reviewStatus": "OWNER_AUTHORIZED_COLLATED_TEXT",
+      "textSha256": "a7eda48ad323cc4c18ddf31e0aef4e2c0ad82486f6aeb15bdd5d5d32dbc06371",
+      "characters": 39116,
+      "text": ""
+    },
+    {
+      "id": "pd-script-20261108-zuo-s01-daomingtian",
+      "workId": "ZUO-S01-Daomingtian",
+      "title": "到明天",
+      "author": "左明",
+      "aliases": [
+        "到明天"
+      ],
+      "edition": "单一底本核审稿 ZUO-S01-Daomingtian",
+      "language": "zh-Hans",
+      "sourcePaths": [
+        ""
+      ],
+      "evidencePath": "",
+      "scanRange": null,
+      "publicSearch": false,
+      "independentHumanReview": false,
+      "reviewStatus": "OWNER_AUTHORIZED_COLLATED_TEXT",
+      "textSha256": "cc8604a91096625148515341c41aaf371526587adcc15ee79f35bb0f1d692333",
+      "characters": 9304,
+      "text": ""
+    },
+    {
+      "id": "pd-script-20261108-ghq-s01-doueyuan",
+      "workId": "GHQ-S01-DouEYuan",
+      "title": "窦娥冤",
+      "author": "关汉卿",
+      "aliases": [
+        "窦娥冤",
+        "竇娥冤"
+      ],
+      "edition": "单一底本核审稿 GHQ-S01-DouEYuan",
+      "language": "zh-Hans",
+      "sourcePaths": [
+        ""
+      ],
+      "evidencePath": "",
+      "scanRange": null,
+      "publicSearch": false,
+      "independentHumanReview": false,
+      "reviewStatus": "OWNER_AUTHORIZED_COLLATED_TEXT",
+      "textSha256": "5e845a326d2e01724b1288e69851402cd66cb79c1ca7a101286a40ed7775649e",
+      "characters": 15922,
+      "text": ""
+    },
+    {
+      "id": "pd-script-20261108-xf-s03-wangsan",
+      "workId": "XF-S03-Wangsan",
+      "title": "王三",
+      "author": "熊佛西",
+      "aliases": [
+        "王三",
+        "醉了"
+      ],
+      "edition": "单一底本核审稿 XF-S03-Wangsan",
+      "language": "zh-Hans",
+      "sourcePaths": [
+        ""
+      ],
+      "evidencePath": "",
+      "scanRange": null,
+      "publicSearch": false,
+      "independentHumanReview": false,
+      "reviewStatus": "OWNER_AUTHORIZED_COLLATED_TEXT",
+      "textSha256": "495ab8123a27e0c7a3584e8bc3e76bc757477285fb73db5c0e03cc9236227d31",
+      "characters": 6066,
+      "text": ""
+    },
+    {
+      "id": "pd-script-20261108-slg-s01-renleidiai",
+      "workId": "SLG-S01-RenleidiAi",
+      "title": "人类底爱",
+      "author": "孙俍工",
+      "aliases": [
+        "人类底爱",
+        "人類底愛"
+      ],
+      "edition": "单一底本核审稿 SLG-S01-RenleidiAi",
+      "language": "zh-Hans",
+      "sourcePaths": [
+        ""
+      ],
+      "evidencePath": "",
+      "scanRange": null,
+      "publicSearch": false,
+      "independentHumanReview": false,
+      "reviewStatus": "OWNER_AUTHORIZED_COLLATED_TEXT",
+      "textSha256": "485b004933313c7a5b5b0845f6926700b1e5f0bf59a482e65c4b8cf3b6e3512b",
+      "characters": 3324,
+      "text": ""
+    },
+    {
+      "id": "pd-script-20261108-xf-s01-p01",
+      "workId": "XF-S01-P01",
+      "title": "爱情的结晶",
+      "author": "熊佛西",
+      "aliases": [
+        "爱情的结晶",
+        "愛情的結晶"
+      ],
+      "edition": "单一底本核审稿 XF-S01",
+      "language": "zh-Hans",
+      "sourcePaths": [
+        ""
+      ],
+      "evidencePath": "",
+      "scanRange": [
+        7,
+        80
+      ],
+      "publicSearch": false,
+      "independentHumanReview": false,
+      "reviewStatus": "OWNER_AUTHORIZED_COLLATED_TEXT",
+      "textSha256": "e16ed9954c67cecebcde54b57d00a0af9abbb53aac494e95de5306edba87a3df",
+      "characters": 18288,
+      "text": ""
+    },
+    {
+      "id": "pd-script-20261108-xf-s01-p02",
+      "workId": "XF-S01-P02",
+      "title": "模特儿",
+      "author": "熊佛西",
+      "aliases": [
+        "模特儿",
+        "模特兒"
+      ],
+      "edition": "单一底本核审稿 XF-S01",
+      "language": "zh-Hans",
+      "sourcePaths": [
+        ""
+      ],
+      "evidencePath": "",
+      "scanRange": [
+        81,
+        112
+      ],
+      "publicSearch": false,
+      "independentHumanReview": false,
+      "reviewStatus": "OWNER_AUTHORIZED_COLLATED_TEXT",
+      "textSha256": "87475786c7265fca9f434089063505a505a5bf371d09324d4a17f2183dc44f7c",
+      "characters": 7742,
+      "text": ""
+    },
+    {
+      "id": "pd-script-20261108-xf-s01-p03",
+      "workId": "XF-S01-P03",
+      "title": "裸体",
+      "author": "熊佛西",
+      "aliases": [
+        "裸体",
+        "裸體"
+      ],
+      "edition": "单一底本核审稿 XF-S01",
+      "language": "zh-Hans",
+      "sourcePaths": [
+        ""
+      ],
+      "evidencePath": "",
+      "scanRange": [
+        113,
+        130
+      ],
+      "publicSearch": false,
+      "independentHumanReview": false,
+      "reviewStatus": "OWNER_AUTHORIZED_COLLATED_TEXT",
+      "textSha256": "7f2f50f7d2ae15f350e448f4c70dd25d35519714214bad211df45d8eba29c0b5",
+      "characters": 5117,
+      "text": ""
+    },
+    {
+      "id": "pd-script-20261108-xf-s01-p04",
+      "workId": "XF-S01-P04",
+      "title": "一对近视眼",
+      "author": "熊佛西",
+      "aliases": [
+        "一对近视眼",
+        "一對近視眼"
+      ],
+      "edition": "单一底本核审稿 XF-S01",
+      "language": "zh-Hans",
+      "sourcePaths": [
+        ""
+      ],
+      "evidencePath": "",
+      "scanRange": [
+        131,
+        152
+      ],
+      "publicSearch": false,
+      "independentHumanReview": false,
+      "reviewStatus": "OWNER_AUTHORIZED_COLLATED_TEXT",
+      "textSha256": "a5493aa245f3959d90ab4ed0a0b584081af9b56ada9bf2b0c90823dc2da63846",
+      "characters": 5242,
+      "text": ""
+    },
+    {
+      "id": "pd-script-20261108-xf-s01-p05",
+      "workId": "XF-S01-P05",
+      "title": "偶像",
+      "author": "熊佛西",
+      "aliases": [
+        "偶像"
+      ],
+      "edition": "单一底本核审稿 XF-S01",
+      "language": "zh-Hans",
+      "sourcePaths": [
+        ""
+      ],
+      "evidencePath": "",
+      "scanRange": [
+        153,
+        168
+      ],
+      "publicSearch": false,
+      "independentHumanReview": false,
+      "reviewStatus": "OWNER_AUTHORIZED_COLLATED_TEXT",
+      "textSha256": "39e7ed764bc95cf7b2e7b1fb7202b7e044caeccb55362fc12906746afa780197",
+      "characters": 4221,
+      "text": ""
+    },
+    {
+      "id": "pd-script-20261108-xf-s01-p06",
+      "workId": "XF-S01-P06",
+      "title": "苍蝇世界",
+      "author": "熊佛西",
+      "aliases": [
+        "苍蝇世界",
+        "蒼蠅世界"
+      ],
+      "edition": "单一底本核审稿 XF-S01",
+      "language": "zh-Hans",
+      "sourcePaths": [
+        ""
+      ],
+      "evidencePath": "",
+      "scanRange": [
+        169,
+        214
+      ],
+      "publicSearch": false,
+      "independentHumanReview": false,
+      "reviewStatus": "OWNER_AUTHORIZED_COLLATED_TEXT",
+      "textSha256": "006ff761427ecea97327466ea1a84d2a34b3e06dc004ff357375663d27c3255a",
+      "characters": 12122,
+      "text": ""
+    }
+  ],
+  "searchResources": [
+    {
+      "id": "pd-script-20261108-br-s01-qianye",
+      "title": "前夜",
+      "author": "巴人",
+      "aliases": [
+        "前夜"
+      ],
+      "publicSearch": false,
+      "category": "scripts",
+      "topics": [
+        "前夜",
+        "巴人",
+        "巴人 前夜"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "巴人《前夜》完整校勘正文，已按2026-11-08所有者指令进入搜索并可打开全文。保留原稿疑读和历史说明，未经独立人工复审。",
+      "organization": "巴人",
+      "url": "/api/diamotif/script-text/pd-script-20261108-br-s01-qianye",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "public-domain",
+      "recordType": "resource",
+      "status": "verified",
+      "contentRegion": "mainland",
+      "theatreEvidence": "戏剧剧本全文；巴人《前夜》；前夜；逐页核审稿，疑读保留。",
+      "ownerApproval": {
+        "batchId": "intake-pd-script-fulltexts-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "所有者2026-11-08明确要求将现有READY及完整校勘剧本全文导入DiaStage搜索；不是独立人工校定声明。"
+      },
+      "sourceRefs": [
+        {
+          "title": "巴人《前夜》底本及校勘记录",
+          "locator": "BR-S01-Qianye；前夜；全文SHA256 173416f3498c17176b4291732ae9d6f538fad60ea0ce1514c8656cc702b4834e"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "巴人:前夜",
+        "versionKey": "BR-S01-Qianye",
+        "author": "巴人",
+        "language": "zh-Hans",
+        "edition": "前夜",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "pd-script-20261108-cdb-s01-youlannvshi",
+      "title": "幽兰女士",
+      "author": "陈大悲",
+      "aliases": [
+        "幽兰女士",
+        "幽蘭女士"
+      ],
+      "publicSearch": false,
+      "category": "scripts",
+      "topics": [
+        "幽兰女士",
+        "幽蘭女士",
+        "陈大悲",
+        "陈大悲 幽兰女士"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "陈大悲《幽兰女士》完整校勘正文，已按2026-11-08所有者指令进入搜索并可打开全文。保留原稿疑读和历史说明，未经独立人工复审。",
+      "organization": "陈大悲",
+      "url": "/api/diamotif/script-text/pd-script-20261108-cdb-s01-youlannvshi",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "public-domain",
+      "recordType": "resource",
+      "status": "verified",
+      "contentRegion": "mainland",
+      "theatreEvidence": "戏剧剧本全文；陈大悲《幽兰女士》；中國新文學大系 戲劇集；逐页核审稿，疑读保留。",
+      "ownerApproval": {
+        "batchId": "intake-pd-script-fulltexts-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "所有者2026-11-08明确要求将现有READY及完整校勘剧本全文导入DiaStage搜索；不是独立人工校定声明。"
+      },
+      "sourceRefs": [
+        {
+          "title": "陈大悲《幽兰女士》底本及校勘记录",
+          "locator": "CDB-S01-YoulanNvshi；中國新文學大系 戲劇集；全文SHA256 8ffe2da6ec0f4a2d120b4c8d6d49410cee253ff2fb3d9bfcc2179c305e541b95"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "陈大悲:幽兰女士",
+        "versionKey": "CDB-S01-YoulanNvshi",
+        "author": "陈大悲",
+        "language": "zh-Hans",
+        "edition": "中國新文學大系 戲劇集",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "pd-script-20261108-hy-s01-qifu",
+      "title": "弃妇",
+      "author": "侯曜",
+      "aliases": [
+        "弃妇",
+        "棄婦"
+      ],
+      "publicSearch": false,
+      "category": "scripts",
+      "topics": [
+        "弃妇",
+        "棄婦",
+        "侯曜",
+        "侯曜 弃妇"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "侯曜《弃妇》完整校勘正文，已按2026-11-08所有者指令进入搜索并可打开全文。保留原稿疑读和历史说明，未经独立人工复审。",
+      "organization": "侯曜",
+      "url": "/api/diamotif/script-text/pd-script-20261108-hy-s01-qifu",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "public-domain",
+      "recordType": "resource",
+      "status": "verified",
+      "contentRegion": "mainland",
+      "theatreEvidence": "戏剧剧本全文；侯曜《弃妇》；棄婦；逐页核审稿，疑读保留。",
+      "ownerApproval": {
+        "batchId": "intake-pd-script-fulltexts-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "所有者2026-11-08明确要求将现有READY及完整校勘剧本全文导入DiaStage搜索；不是独立人工校定声明。"
+      },
+      "sourceRefs": [
+        {
+          "title": "侯曜《弃妇》底本及校勘记录",
+          "locator": "HY-S01-Qifu；棄婦；全文SHA256 a592a431bcdefb4dcc625c0d436cebf2d61857f5028e0150002804a28189ebc1"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "侯曜:弃妇",
+        "versionKey": "HY-S01-Qifu",
+        "author": "侯曜",
+        "language": "zh-Hans",
+        "edition": "棄婦",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "pd-script-20261108-hs-hu-s01-zhongshendashi",
+      "title": "终身大事",
+      "author": "胡适",
+      "aliases": [
+        "终身大事",
+        "終身大事",
+        "終身大事（游戲的喜劇）"
+      ],
+      "publicSearch": false,
+      "category": "scripts",
+      "topics": [
+        "终身大事",
+        "終身大事",
+        "終身大事（游戲的喜劇）",
+        "胡适",
+        "胡适 终身大事"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "胡适《终身大事》完整校勘正文，已按2026-11-08所有者指令进入搜索并可打开全文。保留原稿疑读和历史说明，未经独立人工复审。",
+      "organization": "胡适",
+      "url": "/api/diamotif/script-text/pd-script-20261108-hs-hu-s01-zhongshendashi",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "public-domain",
+      "recordType": "resource",
+      "status": "verified",
+      "contentRegion": "mainland",
+      "theatreEvidence": "戏剧剧本全文；胡适《终身大事》；新青年 第六卷第三號；逐页核审稿，疑读保留。",
+      "ownerApproval": {
+        "batchId": "intake-pd-script-fulltexts-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "所有者2026-11-08明确要求将现有READY及完整校勘剧本全文导入DiaStage搜索；不是独立人工校定声明。"
+      },
+      "sourceRefs": [
+        {
+          "title": "胡适《终身大事》底本及校勘记录",
+          "locator": "HS-Hu-S01-Zhongshendashi；新青年 第六卷第三號；全文SHA256 8e1ebd913fd268bcb1d8f025257fbab952ad774c4cd5f842f1c871dc4838331b"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "胡适:终身大事",
+        "versionKey": "HS-Hu-S01-Zhongshendashi",
+        "author": "胡适",
+        "language": "zh-Hans",
+        "edition": "新青年 第六卷第三號",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "pd-script-20261108-hyp-s01-bierendexingfu",
+      "title": "别人的幸福",
+      "author": "胡也频",
+      "aliases": [
+        "别人的幸福",
+        "別人的幸福"
+      ],
+      "publicSearch": false,
+      "category": "scripts",
+      "topics": [
+        "别人的幸福",
+        "別人的幸福",
+        "胡也频",
+        "胡也频 别人的幸福"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "胡也频《别人的幸福》完整校勘正文，已按2026-11-08所有者指令进入搜索并可打开全文。保留原稿疑读和历史说明，未经独立人工复审。",
+      "organization": "胡也频",
+      "url": "/api/diamotif/script-text/pd-script-20261108-hyp-s01-bierendexingfu",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "public-domain",
+      "recordType": "resource",
+      "status": "verified",
+      "contentRegion": "mainland",
+      "theatreEvidence": "戏剧剧本全文；胡也频《别人的幸福》；別人的幸福；逐页核审稿，疑读保留。",
+      "ownerApproval": {
+        "batchId": "intake-pd-script-fulltexts-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "所有者2026-11-08明确要求将现有READY及完整校勘剧本全文导入DiaStage搜索；不是独立人工校定声明。"
+      },
+      "sourceRefs": [
+        {
+          "title": "胡也频《别人的幸福》底本及校勘记录",
+          "locator": "HYP-S01-BierendeXingfu；別人的幸福；全文SHA256 88d9e02a3c7645e349b9f1c3aa83914e44c2e9ef953981581e5bc47a1dafa84d"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "胡也频:别人的幸福",
+        "versionKey": "HYP-S01-BierendeXingfu",
+        "author": "胡也频",
+        "language": "zh-Hans",
+        "edition": "別人的幸福",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "pd-script-20261108-oy-s02-p01",
+      "title": "回家以后",
+      "author": "欧阳予倩",
+      "aliases": [
+        "回家以后",
+        "回家以後"
+      ],
+      "publicSearch": false,
+      "category": "scripts",
+      "topics": [
+        "回家以后",
+        "回家以後",
+        "欧阳予倩",
+        "欧阳予倩 回家以后"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "欧阳予倩《回家以后》完整校勘正文，已按2026-11-08所有者指令进入搜索并可打开全文。保留原稿疑读和历史说明，未经独立人工复审。",
+      "organization": "欧阳予倩",
+      "url": "/api/diamotif/script-text/pd-script-20261108-oy-s02-p01",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "public-domain",
+      "recordType": "resource",
+      "status": "verified",
+      "contentRegion": "mainland",
+      "theatreEvidence": "戏剧剧本全文；欧阳予倩《回家以后》；单一底本核审稿 OY-S02；逐页核审稿，疑读保留。",
+      "ownerApproval": {
+        "batchId": "intake-pd-script-fulltexts-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "所有者2026-11-08明确要求将现有READY及完整校勘剧本全文导入DiaStage搜索；不是独立人工校定声明。"
+      },
+      "sourceRefs": [
+        {
+          "title": "欧阳予倩《回家以后》底本及校勘记录",
+          "locator": "OY-S02-P01；单一底本核审稿 OY-S02；全文SHA256 6993c81e131365ffbb1c6f3ace40d3c153b5d6a54f56bde4c7fa948a94d4600a"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "欧阳予倩:回家以后",
+        "versionKey": "OY-S02-P01",
+        "author": "欧阳予倩",
+        "language": "zh-Hans",
+        "edition": "单一底本核审稿 OY-S02",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "pd-script-20261108-oy-s03-pofu",
+      "title": "泼妇",
+      "author": "欧阳予倩",
+      "aliases": [
+        "泼妇",
+        "潑婦"
+      ],
+      "publicSearch": false,
+      "category": "scripts",
+      "topics": [
+        "泼妇",
+        "潑婦",
+        "欧阳予倩",
+        "欧阳予倩 泼妇"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "欧阳予倩《泼妇》完整校勘正文，已按2026-11-08所有者指令进入搜索并可打开全文。保留原稿疑读和历史说明，未经独立人工复审。",
+      "organization": "欧阳予倩",
+      "url": "/api/diamotif/script-text/pd-script-20261108-oy-s03-pofu",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "public-domain",
+      "recordType": "resource",
+      "status": "verified",
+      "contentRegion": "mainland",
+      "theatreEvidence": "戏剧剧本全文；欧阳予倩《泼妇》；中華民國十六年七月三版；逐页核审稿，疑读保留。",
+      "ownerApproval": {
+        "batchId": "intake-pd-script-fulltexts-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "所有者2026-11-08明确要求将现有READY及完整校勘剧本全文导入DiaStage搜索；不是独立人工校定声明。"
+      },
+      "sourceRefs": [
+        {
+          "title": "欧阳予倩《泼妇》底本及校勘记录",
+          "locator": "OY-S03-Pofu；中華民國十六年七月三版；全文SHA256 a4e93b958a54f03bf0a1960cec1ef114630532a33bf3e287f69b23e8a5c54e66"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "欧阳予倩:泼妇",
+        "versionKey": "OY-S03-Pofu",
+        "author": "欧阳予倩",
+        "language": "zh-Hans",
+        "edition": "中華民國十六年七月三版",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "pd-script-20261108-pby-s01-daoyizhijiao",
+      "title": "道义之交",
+      "author": "蒲伯英",
+      "aliases": [
+        "道义之交",
+        "道義之交"
+      ],
+      "publicSearch": false,
+      "category": "scripts",
+      "topics": [
+        "道义之交",
+        "道義之交",
+        "蒲伯英",
+        "蒲伯英 道义之交"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "蒲伯英《道义之交》完整校勘正文，已按2026-11-08所有者指令进入搜索并可打开全文。保留原稿疑读和历史说明，未经独立人工复审。",
+      "organization": "蒲伯英",
+      "url": "/api/diamotif/script-text/pd-script-20261108-pby-s01-daoyizhijiao",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "public-domain",
+      "recordType": "resource",
+      "status": "verified",
+      "contentRegion": "mainland",
+      "theatreEvidence": "戏剧剧本全文；蒲伯英《道义之交》；中國新文學大系 戲劇集；逐页核审稿，疑读保留。",
+      "ownerApproval": {
+        "batchId": "intake-pd-script-fulltexts-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "所有者2026-11-08明确要求将现有READY及完整校勘剧本全文导入DiaStage搜索；不是独立人工校定声明。"
+      },
+      "sourceRefs": [
+        {
+          "title": "蒲伯英《道义之交》底本及校勘记录",
+          "locator": "PBY-S01-DaoyiZhiJiao；中國新文學大系 戲劇集；全文SHA256 ac9efdfdbad5e8cd2b466f2f936ec0b5ce114204f659938e8fb057e84d62f98b"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "蒲伯英:道义之交",
+        "versionKey": "PBY-S01-DaoyiZhiJiao",
+        "author": "蒲伯英",
+        "language": "zh-Hans",
+        "edition": "中國新文學大系 戲劇集",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "pd-script-20261108-scf-s01-yifuxishen",
+      "title": "一幅喜神",
+      "author": "宋春舫",
+      "aliases": [
+        "一幅喜神"
+      ],
+      "publicSearch": false,
+      "category": "scripts",
+      "topics": [
+        "一幅喜神",
+        "宋春舫",
+        "宋春舫 一幅喜神"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "宋春舫《一幅喜神》完整校勘正文，已按2026-11-08所有者指令进入搜索并可打开全文。保留原稿疑读和历史说明，未经独立人工复审。",
+      "organization": "宋春舫",
+      "url": "/api/diamotif/script-text/pd-script-20261108-scf-s01-yifuxishen",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "public-domain",
+      "recordType": "resource",
+      "status": "verified",
+      "contentRegion": "mainland",
+      "theatreEvidence": "戏剧剧本全文；宋春舫《一幅喜神》；中華民國二十六年一月初版；逐页核审稿，疑读保留。",
+      "ownerApproval": {
+        "batchId": "intake-pd-script-fulltexts-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "所有者2026-11-08明确要求将现有READY及完整校勘剧本全文导入DiaStage搜索；不是独立人工校定声明。"
+      },
+      "sourceRefs": [
+        {
+          "title": "宋春舫《一幅喜神》底本及校勘记录",
+          "locator": "SCF-S01-Yifuxishen；中華民國二十六年一月初版；全文SHA256 112d867f4a9cd8a49f2768b85980c3ea6b21db49e0390b7ef2162533023264d9"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "宋春舫:一幅喜神",
+        "versionKey": "SCF-S01-Yifuxishen",
+        "author": "宋春舫",
+        "language": "zh-Hans",
+        "edition": "中華民國二十六年一月初版",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "pd-script-20261108-szd-s01-laohen",
+      "title": "烙痕",
+      "author": "宋之的",
+      "aliases": [
+        "烙痕"
+      ],
+      "publicSearch": false,
+      "category": "scripts",
+      "topics": [
+        "烙痕",
+        "宋之的",
+        "宋之的 烙痕"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "宋之的《烙痕》完整校勘正文，已按2026-11-08所有者指令进入搜索并可打开全文。保留原稿疑读和历史说明，未经独立人工复审。",
+      "organization": "宋之的",
+      "url": "/api/diamotif/script-text/pd-script-20261108-szd-s01-laohen",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "public-domain",
+      "recordType": "resource",
+      "status": "verified",
+      "contentRegion": "mainland",
+      "theatreEvidence": "戏剧剧本全文；宋之的《烙痕》；烙痕；逐页核审稿，疑读保留。",
+      "ownerApproval": {
+        "batchId": "intake-pd-script-fulltexts-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "所有者2026-11-08明确要求将现有READY及完整校勘剧本全文导入DiaStage搜索；不是独立人工校定声明。"
+      },
+      "sourceRefs": [
+        {
+          "title": "宋之的《烙痕》底本及校勘记录",
+          "locator": "SZD-S01-Laohen；烙痕；全文SHA256 4e925fd1de8cb6a9c30f12a6aa4859b4a2584a7ecaa1c66dd54306db291e9b4a"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "宋之的:烙痕",
+        "versionKey": "SZD-S01-Laohen",
+        "author": "宋之的",
+        "language": "zh-Hans",
+        "edition": "烙痕",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "pd-script-20261108-th-s05-huhuzhiye",
+      "title": "获虎之夜",
+      "author": "田汉",
+      "aliases": [
+        "获虎之夜",
+        "獲虎之夜"
+      ],
+      "publicSearch": false,
+      "category": "scripts",
+      "topics": [
+        "获虎之夜",
+        "獲虎之夜",
+        "田汉",
+        "田汉 获虎之夜"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "田汉《获虎之夜》完整校勘正文，已按2026-11-08所有者指令进入搜索并可打开全文。保留原稿疑读和历史说明，未经独立人工复审。",
+      "organization": "田汉",
+      "url": "/api/diamotif/script-text/pd-script-20261108-th-s05-huhuzhiye",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "public-domain",
+      "recordType": "resource",
+      "status": "verified",
+      "contentRegion": "mainland",
+      "theatreEvidence": "戏剧剧本全文；田汉《获虎之夜》；单一底本核审稿 TH-S05；逐页核审稿，疑读保留。",
+      "ownerApproval": {
+        "batchId": "intake-pd-script-fulltexts-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "所有者2026-11-08明确要求将现有READY及完整校勘剧本全文导入DiaStage搜索；不是独立人工校定声明。"
+      },
+      "sourceRefs": [
+        {
+          "title": "田汉《获虎之夜》底本及校勘记录",
+          "locator": "TH-S05-Huhuzhiye；单一底本核审稿 TH-S05；全文SHA256 1d08cd3c76b172230f56dceab63732fc00500aa571404e22af45586ac6bd68ec"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "田汉:获虎之夜",
+        "versionKey": "TH-S05-Huhuzhiye",
+        "author": "田汉",
+        "language": "zh-Hans",
+        "edition": "单一底本核审稿 TH-S05",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "pd-script-20261108-th-s07-yizhi",
+      "title": "一致",
+      "author": "田汉",
+      "aliases": [
+        "一致"
+      ],
+      "publicSearch": false,
+      "category": "scripts",
+      "topics": [
+        "一致",
+        "田汉",
+        "田汉 一致"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "田汉《一致》完整校勘正文，已按2026-11-08所有者指令进入搜索并可打开全文。保留原稿疑读和历史说明，未经独立人工复审。",
+      "organization": "田汉",
+      "url": "/api/diamotif/script-text/pd-script-20261108-th-s07-yizhi",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "public-domain",
+      "recordType": "resource",
+      "status": "verified",
+      "contentRegion": "mainland",
+      "theatreEvidence": "戏剧剧本全文；田汉《一致》；单一底本核审稿 TH-S05；逐页核审稿，疑读保留。",
+      "ownerApproval": {
+        "batchId": "intake-pd-script-fulltexts-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "所有者2026-11-08明确要求将现有READY及完整校勘剧本全文导入DiaStage搜索；不是独立人工校定声明。"
+      },
+      "sourceRefs": [
+        {
+          "title": "田汉《一致》底本及校勘记录",
+          "locator": "TH-S07-Yizhi；单一底本核审稿 TH-S05；全文SHA256 4dad17b1f207330eb9d0f644ec7d03f4e655cb1fbcd2531223237aa4d9b22d3d"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "田汉:一致",
+        "versionKey": "TH-S07-Yizhi",
+        "author": "田汉",
+        "language": "zh-Hans",
+        "edition": "单一底本核审稿 TH-S05",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "pd-script-20261108-th-s08-suzhouyehua",
+      "title": "苏州夜话",
+      "author": "田汉",
+      "aliases": [
+        "苏州夜话",
+        "蘇州夜話"
+      ],
+      "publicSearch": false,
+      "category": "scripts",
+      "topics": [
+        "苏州夜话",
+        "蘇州夜話",
+        "田汉",
+        "田汉 苏州夜话"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "田汉《苏州夜话》完整校勘正文，已按2026-11-08所有者指令进入搜索并可打开全文。保留原稿疑读和历史说明，未经独立人工复审。",
+      "organization": "田汉",
+      "url": "/api/diamotif/script-text/pd-script-20261108-th-s08-suzhouyehua",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "public-domain",
+      "recordType": "resource",
+      "status": "verified",
+      "contentRegion": "mainland",
+      "theatreEvidence": "戏剧剧本全文；田汉《苏州夜话》；单一底本核审稿 TH-S08；逐页核审稿，疑读保留。",
+      "ownerApproval": {
+        "batchId": "intake-pd-script-fulltexts-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "所有者2026-11-08明确要求将现有READY及完整校勘剧本全文导入DiaStage搜索；不是独立人工校定声明。"
+      },
+      "sourceRefs": [
+        {
+          "title": "田汉《苏州夜话》底本及校勘记录",
+          "locator": "TH-S08-Suzhouyehua；单一底本核审稿 TH-S08；全文SHA256 87905a52c67fbd787c93dc49f830b0744bac1c1d68aa72af25de240575d9bebf"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "田汉:苏州夜话",
+        "versionKey": "TH-S08-Suzhouyehua",
+        "author": "田汉",
+        "language": "zh-Hans",
+        "edition": "单一底本核审稿 TH-S08",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "pd-script-20261108-th-s08-hushang",
+      "title": "湖上的悲剧",
+      "author": "田汉",
+      "aliases": [
+        "湖上的悲剧",
+        "湖上的悲劇"
+      ],
+      "publicSearch": false,
+      "category": "scripts",
+      "topics": [
+        "湖上的悲剧",
+        "湖上的悲劇",
+        "田汉",
+        "田汉 湖上的悲剧"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "田汉《湖上的悲剧》完整校勘正文，已按2026-11-08所有者指令进入搜索并可打开全文。保留原稿疑读和历史说明，未经独立人工复审。",
+      "organization": "田汉",
+      "url": "/api/diamotif/script-text/pd-script-20261108-th-s08-hushang",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "public-domain",
+      "recordType": "resource",
+      "status": "verified",
+      "contentRegion": "mainland",
+      "theatreEvidence": "戏剧剧本全文；田汉《湖上的悲剧》；单一底本核审稿 TH-S08；逐页核审稿，疑读保留。",
+      "ownerApproval": {
+        "batchId": "intake-pd-script-fulltexts-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "所有者2026-11-08明确要求将现有READY及完整校勘剧本全文导入DiaStage搜索；不是独立人工校定声明。"
+      },
+      "sourceRefs": [
+        {
+          "title": "田汉《湖上的悲剧》底本及校勘记录",
+          "locator": "TH-S08-Hushang；单一底本核审稿 TH-S08；全文SHA256 8d5b7c78152cef7a6fb12959c5ee6d1340d4fe0acbf9e61a7006b3cfaf8047e7"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "田汉:湖上的悲剧",
+        "versionKey": "TH-S08-Hushang",
+        "author": "田汉",
+        "language": "zh-Hans",
+        "edition": "单一底本核审稿 TH-S08",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "pd-script-20261108-th-s08-mingyou",
+      "title": "名优之死",
+      "author": "田汉",
+      "aliases": [
+        "名优之死",
+        "名優之死"
+      ],
+      "publicSearch": false,
+      "category": "scripts",
+      "topics": [
+        "名优之死",
+        "名優之死",
+        "田汉",
+        "田汉 名优之死"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "田汉《名优之死》完整校勘正文，已按2026-11-08所有者指令进入搜索并可打开全文。保留原稿疑读和历史说明，未经独立人工复审。",
+      "organization": "田汉",
+      "url": "/api/diamotif/script-text/pd-script-20261108-th-s08-mingyou",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "public-domain",
+      "recordType": "resource",
+      "status": "verified",
+      "contentRegion": "mainland",
+      "theatreEvidence": "戏剧剧本全文；田汉《名优之死》；单一底本核审稿 TH-S08；逐页核审稿，疑读保留。",
+      "ownerApproval": {
+        "batchId": "intake-pd-script-fulltexts-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "所有者2026-11-08明确要求将现有READY及完整校勘剧本全文导入DiaStage搜索；不是独立人工校定声明。"
+      },
+      "sourceRefs": [
+        {
+          "title": "田汉《名优之死》底本及校勘记录",
+          "locator": "TH-S08-Mingyou；单一底本核审稿 TH-S08；全文SHA256 0af7e2761f26490bd27ee904e1e859041ea5bfac6b103e0dffe4a6a848843896"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "田汉:名优之死",
+        "versionKey": "TH-S08-Mingyou",
+        "author": "田汉",
+        "language": "zh-Hans",
+        "edition": "单一底本核审稿 TH-S08",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "pd-script-20261108-wzx-s01-haoerzi",
+      "title": "好儿子",
+      "author": "汪仲贤",
+      "aliases": [
+        "好儿子",
+        "好兒子"
+      ],
+      "publicSearch": false,
+      "category": "scripts",
+      "topics": [
+        "好儿子",
+        "好兒子",
+        "汪仲贤",
+        "汪仲贤 好儿子"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "汪仲贤《好儿子》完整校勘正文，已按2026-11-08所有者指令进入搜索并可打开全文。保留原稿疑读和历史说明，未经独立人工复审。",
+      "organization": "汪仲贤",
+      "url": "/api/diamotif/script-text/pd-script-20261108-wzx-s01-haoerzi",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "public-domain",
+      "recordType": "resource",
+      "status": "verified",
+      "contentRegion": "mainland",
+      "theatreEvidence": "戏剧剧本全文；汪仲贤《好儿子》；中華民國十六年七月三版；逐页核审稿，疑读保留。",
+      "ownerApproval": {
+        "batchId": "intake-pd-script-fulltexts-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "所有者2026-11-08明确要求将现有READY及完整校勘剧本全文导入DiaStage搜索；不是独立人工校定声明。"
+      },
+      "sourceRefs": [
+        {
+          "title": "汪仲贤《好儿子》底本及校勘记录",
+          "locator": "WZX-S01-Haoerzi；中華民國十六年七月三版；全文SHA256 0a9f402a32bc80df5b9a2f06be079c237a82b73544fd5547fbc97ef2fd51df56"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "汪仲贤:好儿子",
+        "versionKey": "WZX-S01-Haoerzi",
+        "author": "汪仲贤",
+        "language": "zh-Hans",
+        "edition": "中華民國十六年七月三版",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "pd-script-20261108-xpl-s01-shengdeliulianyusideyouhuo",
+      "title": "生的留恋与死的诱惑",
+      "author": "向培良",
+      "aliases": [
+        "生的留恋与死的诱惑",
+        "生的留戀與死的誘惑"
+      ],
+      "publicSearch": false,
+      "category": "scripts",
+      "topics": [
+        "生的留恋与死的诱惑",
+        "生的留戀與死的誘惑",
+        "向培良",
+        "向培良 生的留恋与死的诱惑"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "向培良《生的留恋与死的诱惑》完整校勘正文，已按2026-11-08所有者指令进入搜索并可打开全文。保留原稿疑读和历史说明，未经独立人工复审。",
+      "organization": "向培良",
+      "url": "/api/diamotif/script-text/pd-script-20261108-xpl-s01-shengdeliulianyusideyouhuo",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "public-domain",
+      "recordType": "resource",
+      "status": "verified",
+      "contentRegion": "mainland",
+      "theatreEvidence": "戏剧剧本全文；向培良《生的留恋与死的诱惑》；沉悶的戲劇；逐页核审稿，疑读保留。",
+      "ownerApproval": {
+        "batchId": "intake-pd-script-fulltexts-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "所有者2026-11-08明确要求将现有READY及完整校勘剧本全文导入DiaStage搜索；不是独立人工校定声明。"
+      },
+      "sourceRefs": [
+        {
+          "title": "向培良《生的留恋与死的诱惑》底本及校勘记录",
+          "locator": "XPL-S01-ShengdeLiulianYuSideYouhuo；沉悶的戲劇；全文SHA256 2fbbbdeee032dc3fa1d7ab3b9ca36266f976f1ce3bc48e857f5d588168925476"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "向培良:生的留恋与死的诱惑",
+        "versionKey": "XPL-S01-ShengdeLiulianYuSideYouhuo",
+        "author": "向培良",
+        "language": "zh-Hans",
+        "edition": "沉悶的戲劇",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "pd-script-20261108-xb-s01-yuexia",
+      "title": "月下",
+      "author": "徐半梅",
+      "aliases": [
+        "月下"
+      ],
+      "publicSearch": false,
+      "category": "scripts",
+      "topics": [
+        "月下",
+        "徐半梅",
+        "徐半梅 月下"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "徐半梅《月下》完整校勘正文，已按2026-11-08所有者指令进入搜索并可打开全文。保留原稿疑读和历史说明，未经独立人工复审。",
+      "organization": "徐半梅",
+      "url": "/api/diamotif/script-text/pd-script-20261108-xb-s01-yuexia",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "public-domain",
+      "recordType": "resource",
+      "status": "verified",
+      "contentRegion": "mainland",
+      "theatreEvidence": "戏剧剧本全文；徐半梅《月下》；中華民國十七年五月初版；逐页核审稿，疑读保留。",
+      "ownerApproval": {
+        "batchId": "intake-pd-script-fulltexts-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "所有者2026-11-08明确要求将现有READY及完整校勘剧本全文导入DiaStage搜索；不是独立人工校定声明。"
+      },
+      "sourceRefs": [
+        {
+          "title": "徐半梅《月下》底本及校勘记录",
+          "locator": "XB-S01-Yuexia；中華民國十七年五月初版；全文SHA256 a8e98444dd6d8b859fe97e8dd9158c7956e93ecee75633963e0428d4c0575fae"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "徐半梅:月下",
+        "versionKey": "XB-S01-Yuexia",
+        "author": "徐半梅",
+        "language": "zh-Hans",
+        "edition": "中華民國十七年五月初版",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "pd-script-20261108-ycy-s01-jiujingshuishisaozhouxing",
+      "title": "究竟谁是扫帚星",
+      "author": "袁昌英",
+      "aliases": [
+        "究竟谁是扫帚星",
+        "究竟誰是掃帚星"
+      ],
+      "publicSearch": false,
+      "category": "scripts",
+      "topics": [
+        "究竟谁是扫帚星",
+        "究竟誰是掃帚星",
+        "袁昌英",
+        "袁昌英 究竟谁是扫帚星"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "袁昌英《究竟谁是扫帚星》完整校勘正文，已按2026-11-08所有者指令进入搜索并可打开全文。保留原稿疑读和历史说明，未经独立人工复审。",
+      "organization": "袁昌英",
+      "url": "/api/diamotif/script-text/pd-script-20261108-ycy-s01-jiujingshuishisaozhouxing",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "public-domain",
+      "recordType": "resource",
+      "status": "verified",
+      "contentRegion": "mainland",
+      "theatreEvidence": "戏剧剧本全文；袁昌英《究竟谁是扫帚星》；女作家戲劇選；逐页核审稿，疑读保留。",
+      "ownerApproval": {
+        "batchId": "intake-pd-script-fulltexts-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "所有者2026-11-08明确要求将现有READY及完整校勘剧本全文导入DiaStage搜索；不是独立人工校定声明。"
+      },
+      "sourceRefs": [
+        {
+          "title": "袁昌英《究竟谁是扫帚星》底本及校勘记录",
+          "locator": "YCY-S01-JiujingShuiShiSaozhouxing；女作家戲劇選；全文SHA256 50d098566cfabbb3015d7bb3ee11e751b58f701a4444dc4323f6d8b2638ca261"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "袁昌英:究竟谁是扫帚星",
+        "versionKey": "YCY-S01-JiujingShuiShiSaozhouxing",
+        "author": "袁昌英",
+        "language": "zh-Hans",
+        "edition": "女作家戲劇選",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "pd-script-20261108-ysy-s01-bingbian",
+      "title": "兵变",
+      "author": "余上沅",
+      "aliases": [
+        "兵变",
+        "兵變"
+      ],
+      "publicSearch": false,
+      "category": "scripts",
+      "topics": [
+        "兵变",
+        "兵變",
+        "余上沅",
+        "余上沅 兵变"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "余上沅《兵变》完整校勘正文，已按2026-11-08所有者指令进入搜索并可打开全文。保留原稿疑读和历史说明，未经独立人工复审。",
+      "organization": "余上沅",
+      "url": "/api/diamotif/script-text/pd-script-20261108-ysy-s01-bingbian",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "public-domain",
+      "recordType": "resource",
+      "status": "verified",
+      "contentRegion": "mainland",
+      "theatreEvidence": "戏剧剧本全文；余上沅《兵变》；中國新文學大系 戲劇集；逐页核审稿，疑读保留。",
+      "ownerApproval": {
+        "batchId": "intake-pd-script-fulltexts-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "所有者2026-11-08明确要求将现有READY及完整校勘剧本全文导入DiaStage搜索；不是独立人工校定声明。"
+      },
+      "sourceRefs": [
+        {
+          "title": "余上沅《兵变》底本及校勘记录",
+          "locator": "YSY-S01-Bingbian；中國新文學大系 戲劇集；全文SHA256 a4d0dbb2dd7679f53ce4e195f79b774391342e7512c0f10ce05132b83aa91210"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "余上沅:兵变",
+        "versionKey": "YSY-S01-Bingbian",
+        "author": "余上沅",
+        "language": "zh-Hans",
+        "edition": "中國新文學大系 戲劇集",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "pd-script-20261108-zm-s01-yeer",
+      "title": "叶儿",
+      "author": "章泯",
+      "aliases": [
+        "叶儿",
+        "葉兒"
+      ],
+      "publicSearch": false,
+      "category": "scripts",
+      "topics": [
+        "叶儿",
+        "葉兒",
+        "章泯",
+        "章泯 叶儿"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "章泯《叶儿》完整校勘正文，已按2026-11-08所有者指令进入搜索并可打开全文。保留原稿疑读和历史说明，未经独立人工复审。",
+      "organization": "章泯",
+      "url": "/api/diamotif/script-text/pd-script-20261108-zm-s01-yeer",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "public-domain",
+      "recordType": "resource",
+      "status": "verified",
+      "contentRegion": "mainland",
+      "theatreEvidence": "戏剧剧本全文；章泯《叶儿》；葉兒；逐页核审稿，疑读保留。",
+      "ownerApproval": {
+        "batchId": "intake-pd-script-fulltexts-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "所有者2026-11-08明确要求将现有READY及完整校勘剧本全文导入DiaStage搜索；不是独立人工校定声明。"
+      },
+      "sourceRefs": [
+        {
+          "title": "章泯《叶儿》底本及校勘记录",
+          "locator": "ZM-S01-Yeer；葉兒；全文SHA256 535d593698457a408dde396799607fb8aea413550cc480942dc1e5fb803e7ae0"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "章泯:叶儿",
+        "versionKey": "ZM-S01-Yeer",
+        "author": "章泯",
+        "language": "zh-Hans",
+        "edition": "葉兒",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "pd-script-20261108-ths-s01-taohuashan",
+      "title": "桃花扇",
+      "author": "孔尚任",
+      "aliases": [
+        "桃花扇"
+      ],
+      "publicSearch": false,
+      "category": "scripts",
+      "topics": [
+        "桃花扇",
+        "孔尚任",
+        "孔尚任 桃花扇"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-opera"
+      ],
+      "summary": "孔尚任《桃花扇》完整校勘正文，已按2026-11-08所有者指令进入搜索并可打开全文。保留原稿疑读和历史说明，未经独立人工复审。",
+      "organization": "孔尚任",
+      "url": "/api/diamotif/script-text/pd-script-20261108-ths-s01-taohuashan",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "public-domain",
+      "recordType": "resource",
+      "status": "verified",
+      "contentRegion": "mainland",
+      "theatreEvidence": "戏剧剧本全文；孔尚任《桃花扇》；单一底本核审稿 THS-S01-Taohuashan；逐页核审稿，疑读保留。",
+      "ownerApproval": {
+        "batchId": "intake-pd-script-fulltexts-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "所有者2026-11-08明确要求将现有READY及完整校勘剧本全文导入DiaStage搜索；不是独立人工校定声明。"
+      },
+      "sourceRefs": [
+        {
+          "title": "孔尚任《桃花扇》底本及校勘记录",
+          "locator": "THS-S01-Taohuashan；单一底本核审稿 THS-S01-Taohuashan；全文SHA256 fefea114f1b7c499368f27daede2b6940cf04aef46e603a955d62c4a2bf24d1a"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "孔尚任:桃花扇",
+        "versionKey": "THS-S01-Taohuashan",
+        "author": "孔尚任",
+        "language": "zh-Hans",
+        "edition": "单一底本核审稿 THS-S01-Taohuashan",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "pd-script-20261108-mdt-s01-mudanting",
+      "title": "牡丹亭",
+      "author": "汤显祖",
+      "aliases": [
+        "牡丹亭",
+        "牡丹亭還魂記",
+        "还魂记",
+        "還魂記",
+        "牡丹亭还魂记"
+      ],
+      "publicSearch": false,
+      "category": "scripts",
+      "topics": [
+        "牡丹亭",
+        "牡丹亭還魂記",
+        "还魂记",
+        "還魂記",
+        "牡丹亭还魂记",
+        "汤显祖",
+        "汤显祖 牡丹亭"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-opera"
+      ],
+      "summary": "汤显祖《牡丹亭》完整校勘正文，已按2026-11-08所有者指令进入搜索并可打开全文。保留原稿疑读和历史说明，未经独立人工复审。",
+      "organization": "汤显祖",
+      "url": "/api/diamotif/script-text/pd-script-20261108-mdt-s01-mudanting",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "public-domain",
+      "recordType": "resource",
+      "status": "verified",
+      "contentRegion": "mainland",
+      "theatreEvidence": "戏剧剧本全文；汤显祖《牡丹亭》；单一底本核审稿 MDT-S01-Mudanting；逐页核审稿，疑读保留。",
+      "ownerApproval": {
+        "batchId": "intake-pd-script-fulltexts-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "所有者2026-11-08明确要求将现有READY及完整校勘剧本全文导入DiaStage搜索；不是独立人工校定声明。"
+      },
+      "sourceRefs": [
+        {
+          "title": "汤显祖《牡丹亭》底本及校勘记录",
+          "locator": "MDT-S01-Mudanting；单一底本核审稿 MDT-S01-Mudanting；全文SHA256 b3a23633d62028fe422f99540d39d852b3b24495b66099cc8b53aeabd8cdfda8"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "汤显祖:牡丹亭",
+        "versionKey": "MDT-S01-Mudanting",
+        "author": "汤显祖",
+        "language": "zh-Hans",
+        "edition": "单一底本核审稿 MDT-S01-Mudanting",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "pd-script-20261108-dx-s04-sankuaiqian",
+      "title": "三块钱国币",
+      "author": "丁西林",
+      "aliases": [
+        "三块钱国币",
+        "三塊錢國幣",
+        "三块钱",
+        "三塊錢"
+      ],
+      "publicSearch": false,
+      "category": "scripts",
+      "topics": [
+        "三块钱国币",
+        "三塊錢國幣",
+        "三块钱",
+        "三塊錢",
+        "丁西林",
+        "丁西林 三块钱国币"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "丁西林《三块钱国币》完整校勘正文，已按2026-11-08所有者指令进入搜索并可打开全文。保留原稿疑读和历史说明，未经独立人工复审。",
+      "organization": "丁西林",
+      "url": "/api/diamotif/script-text/pd-script-20261108-dx-s04-sankuaiqian",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "public-domain",
+      "recordType": "resource",
+      "status": "verified",
+      "contentRegion": "mainland",
+      "theatreEvidence": "戏剧剧本全文；丁西林《三块钱国币》；单一底本核审稿 DX-S04-Sankuaiqian；逐页核审稿，疑读保留。",
+      "ownerApproval": {
+        "batchId": "intake-pd-script-fulltexts-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "所有者2026-11-08明确要求将现有READY及完整校勘剧本全文导入DiaStage搜索；不是独立人工校定声明。"
+      },
+      "sourceRefs": [
+        {
+          "title": "丁西林《三块钱国币》底本及校勘记录",
+          "locator": "DX-S04-Sankuaiqian；单一底本核审稿 DX-S04-Sankuaiqian；全文SHA256 adfd184cf65438f91c2799a4876d446d8243ec1abef0eace92df34027c226e29"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "丁西林:三块钱国币",
+        "versionKey": "DX-S04-Sankuaiqian",
+        "author": "丁西林",
+        "language": "zh-Hans",
+        "edition": "单一底本核审稿 DX-S04-Sankuaiqian",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "pd-script-20261108-dx-s05-xiayileyizhiyan",
+      "title": "瞎了一只眼",
+      "author": "丁西林",
+      "aliases": [
+        "瞎了一只眼",
+        "瞎了一隻眼"
+      ],
+      "publicSearch": false,
+      "category": "scripts",
+      "topics": [
+        "瞎了一只眼",
+        "瞎了一隻眼",
+        "丁西林",
+        "丁西林 瞎了一只眼"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "丁西林《瞎了一只眼》完整校勘正文，已按2026-11-08所有者指令进入搜索并可打开全文。保留原稿疑读和历史说明，未经独立人工复审。",
+      "organization": "丁西林",
+      "url": "/api/diamotif/script-text/pd-script-20261108-dx-s05-xiayileyizhiyan",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "public-domain",
+      "recordType": "resource",
+      "status": "verified",
+      "contentRegion": "mainland",
+      "theatreEvidence": "戏剧剧本全文；丁西林《瞎了一只眼》；单一底本核审稿 DX-S05-Xiayileyizhiyan；逐页核审稿，疑读保留。",
+      "ownerApproval": {
+        "batchId": "intake-pd-script-fulltexts-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "所有者2026-11-08明确要求将现有READY及完整校勘剧本全文导入DiaStage搜索；不是独立人工校定声明。"
+      },
+      "sourceRefs": [
+        {
+          "title": "丁西林《瞎了一只眼》底本及校勘记录",
+          "locator": "DX-S05-Xiayileyizhiyan；单一底本核审稿 DX-S05-Xiayileyizhiyan；全文SHA256 471b5c699598605fc6faad48df975e5c1cb981fc0b4c36b288a2000b88f8478f"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "丁西林:瞎了一只眼",
+        "versionKey": "DX-S05-Xiayileyizhiyan",
+        "author": "丁西林",
+        "language": "zh-Hans",
+        "edition": "单一底本核审稿 DX-S05-Xiayileyizhiyan",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "pd-script-20261108-dx-s06-yapuo",
+      "title": "压迫",
+      "author": "丁西林",
+      "aliases": [
+        "压迫",
+        "壓迫"
+      ],
+      "publicSearch": false,
+      "category": "scripts",
+      "topics": [
+        "压迫",
+        "壓迫",
+        "丁西林",
+        "丁西林 压迫"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "丁西林《压迫》完整校勘正文，已按2026-11-08所有者指令进入搜索并可打开全文。保留原稿疑读和历史说明，未经独立人工复审。",
+      "organization": "丁西林",
+      "url": "/api/diamotif/script-text/pd-script-20261108-dx-s06-yapuo",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "public-domain",
+      "recordType": "resource",
+      "status": "verified",
+      "contentRegion": "mainland",
+      "theatreEvidence": "戏剧剧本全文；丁西林《压迫》；单一底本核审稿 DX-S06-Yapuo；逐页核审稿，疑读保留。",
+      "ownerApproval": {
+        "batchId": "intake-pd-script-fulltexts-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "所有者2026-11-08明确要求将现有READY及完整校勘剧本全文导入DiaStage搜索；不是独立人工校定声明。"
+      },
+      "sourceRefs": [
+        {
+          "title": "丁西林《压迫》底本及校勘记录",
+          "locator": "DX-S06-Yapuo；单一底本核审稿 DX-S06-Yapuo；全文SHA256 6c1fcc5d065bd390fc7329647e72b8c98edf30b2be57ba47c48cfc0c19874e65"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "丁西林:压迫",
+        "versionKey": "DX-S06-Yapuo",
+        "author": "丁西林",
+        "language": "zh-Hans",
+        "edition": "单一底本核审稿 DX-S06-Yapuo",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "pd-script-20261108-hs-s04-zhaoyanwang",
+      "title": "赵阎王",
+      "author": "洪深",
+      "aliases": [
+        "赵阎王",
+        "趙閻王"
+      ],
+      "publicSearch": false,
+      "category": "scripts",
+      "topics": [
+        "赵阎王",
+        "趙閻王",
+        "洪深",
+        "洪深 赵阎王"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "洪深《赵阎王》完整校勘正文，已按2026-11-08所有者指令进入搜索并可打开全文。保留原稿疑读和历史说明，未经独立人工复审。",
+      "organization": "洪深",
+      "url": "/api/diamotif/script-text/pd-script-20261108-hs-s04-zhaoyanwang",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "public-domain",
+      "recordType": "resource",
+      "status": "verified",
+      "contentRegion": "mainland",
+      "theatreEvidence": "戏剧剧本全文；洪深《赵阎王》；单一底本核审稿 HS-S04-Zhaoyanwang；逐页核审稿，疑读保留。",
+      "ownerApproval": {
+        "batchId": "intake-pd-script-fulltexts-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "所有者2026-11-08明确要求将现有READY及完整校勘剧本全文导入DiaStage搜索；不是独立人工校定声明。"
+      },
+      "sourceRefs": [
+        {
+          "title": "洪深《赵阎王》底本及校勘记录",
+          "locator": "HS-S04-Zhaoyanwang；单一底本核审稿 HS-S04-Zhaoyanwang；全文SHA256 c551e5073b05272d328e0292753a9b423247ec93063fbf1920f8caf0c6168530"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "洪深:赵阎王",
+        "versionKey": "HS-S04-Zhaoyanwang",
+        "author": "洪深",
+        "language": "zh-Hans",
+        "edition": "单一底本核审稿 HS-S04-Zhaoyanwang",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "pd-script-20261108-hs-s05-pinminscanju",
+      "title": "贫民惨剧",
+      "author": "洪深",
+      "aliases": [
+        "贫民惨剧",
+        "貧民慘劇"
+      ],
+      "publicSearch": false,
+      "category": "scripts",
+      "topics": [
+        "贫民惨剧",
+        "貧民慘劇",
+        "洪深",
+        "洪深 贫民惨剧"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "洪深《贫民惨剧》完整校勘正文，已按2026-11-08所有者指令进入搜索并可打开全文。保留原稿疑读和历史说明，未经独立人工复审。",
+      "organization": "洪深",
+      "url": "/api/diamotif/script-text/pd-script-20261108-hs-s05-pinminscanju",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "public-domain",
+      "recordType": "resource",
+      "status": "verified",
+      "contentRegion": "mainland",
+      "theatreEvidence": "戏剧剧本全文；洪深《贫民惨剧》；单一底本核审稿 HS-S05-Pinminscanju；逐页核审稿，疑读保留。",
+      "ownerApproval": {
+        "batchId": "intake-pd-script-fulltexts-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "所有者2026-11-08明确要求将现有READY及完整校勘剧本全文导入DiaStage搜索；不是独立人工校定声明。"
+      },
+      "sourceRefs": [
+        {
+          "title": "洪深《贫民惨剧》底本及校勘记录",
+          "locator": "HS-S05-Pinminscanju；单一底本核审稿 HS-S05-Pinminscanju；全文SHA256 00e250ebeafdc487af5f391081bb984be8aefb3624ac4b809f7b520eabb7b688"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "洪深:贫民惨剧",
+        "versionKey": "HS-S05-Pinminscanju",
+        "author": "洪深",
+        "language": "zh-Hans",
+        "edition": "单一底本核审稿 HS-S05-Pinminscanju",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "pd-script-20261108-ls-s01-mianziwenti",
+      "title": "面子问题",
+      "author": "老舍",
+      "aliases": [
+        "面子问题",
+        "面子問題"
+      ],
+      "publicSearch": false,
+      "category": "scripts",
+      "topics": [
+        "面子问题",
+        "面子問題",
+        "老舍",
+        "老舍 面子问题"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "老舍《面子问题》完整校勘正文，已按2026-11-08所有者指令进入搜索并可打开全文。保留原稿疑读和历史说明，未经独立人工复审。",
+      "organization": "老舍",
+      "url": "/api/diamotif/script-text/pd-script-20261108-ls-s01-mianziwenti",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "public-domain",
+      "recordType": "resource",
+      "status": "verified",
+      "contentRegion": "mainland",
+      "theatreEvidence": "戏剧剧本全文；老舍《面子问题》；单一底本核审稿 LS-S01-MianziWenti；逐页核审稿，疑读保留。",
+      "ownerApproval": {
+        "batchId": "intake-pd-script-fulltexts-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "所有者2026-11-08明确要求将现有READY及完整校勘剧本全文导入DiaStage搜索；不是独立人工校定声明。"
+      },
+      "sourceRefs": [
+        {
+          "title": "老舍《面子问题》底本及校勘记录",
+          "locator": "LS-S01-MianziWenti；单一底本核审稿 LS-S01-MianziWenti；全文SHA256 a7eda48ad323cc4c18ddf31e0aef4e2c0ad82486f6aeb15bdd5d5d32dbc06371"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "老舍:面子问题",
+        "versionKey": "LS-S01-MianziWenti",
+        "author": "老舍",
+        "language": "zh-Hans",
+        "edition": "单一底本核审稿 LS-S01-MianziWenti",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "pd-script-20261108-zuo-s01-daomingtian",
+      "title": "到明天",
+      "author": "左明",
+      "aliases": [
+        "到明天"
+      ],
+      "publicSearch": false,
+      "category": "scripts",
+      "topics": [
+        "到明天",
+        "左明",
+        "左明 到明天"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "左明《到明天》完整校勘正文，已按2026-11-08所有者指令进入搜索并可打开全文。保留原稿疑读和历史说明，未经独立人工复审。",
+      "organization": "左明",
+      "url": "/api/diamotif/script-text/pd-script-20261108-zuo-s01-daomingtian",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "public-domain",
+      "recordType": "resource",
+      "status": "verified",
+      "contentRegion": "mainland",
+      "theatreEvidence": "戏剧剧本全文；左明《到明天》；单一底本核审稿 ZUO-S01-Daomingtian；逐页核审稿，疑读保留。",
+      "ownerApproval": {
+        "batchId": "intake-pd-script-fulltexts-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "所有者2026-11-08明确要求将现有READY及完整校勘剧本全文导入DiaStage搜索；不是独立人工校定声明。"
+      },
+      "sourceRefs": [
+        {
+          "title": "左明《到明天》底本及校勘记录",
+          "locator": "ZUO-S01-Daomingtian；单一底本核审稿 ZUO-S01-Daomingtian；全文SHA256 cc8604a91096625148515341c41aaf371526587adcc15ee79f35bb0f1d692333"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "左明:到明天",
+        "versionKey": "ZUO-S01-Daomingtian",
+        "author": "左明",
+        "language": "zh-Hans",
+        "edition": "单一底本核审稿 ZUO-S01-Daomingtian",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "pd-script-20261108-ghq-s01-doueyuan",
+      "title": "窦娥冤",
+      "author": "关汉卿",
+      "aliases": [
+        "窦娥冤",
+        "竇娥冤"
+      ],
+      "publicSearch": false,
+      "category": "scripts",
+      "topics": [
+        "窦娥冤",
+        "竇娥冤",
+        "关汉卿",
+        "关汉卿 窦娥冤"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-opera"
+      ],
+      "summary": "关汉卿《窦娥冤》完整校勘正文，已按2026-11-08所有者指令进入搜索并可打开全文。保留原稿疑读和历史说明，未经独立人工复审。",
+      "organization": "关汉卿",
+      "url": "/api/diamotif/script-text/pd-script-20261108-ghq-s01-doueyuan",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "public-domain",
+      "recordType": "resource",
+      "status": "verified",
+      "contentRegion": "mainland",
+      "theatreEvidence": "戏剧剧本全文；关汉卿《窦娥冤》；单一底本核审稿 GHQ-S01-DouEYuan；逐页核审稿，疑读保留。",
+      "ownerApproval": {
+        "batchId": "intake-pd-script-fulltexts-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "所有者2026-11-08明确要求将现有READY及完整校勘剧本全文导入DiaStage搜索；不是独立人工校定声明。"
+      },
+      "sourceRefs": [
+        {
+          "title": "关汉卿《窦娥冤》底本及校勘记录",
+          "locator": "GHQ-S01-DouEYuan；单一底本核审稿 GHQ-S01-DouEYuan；全文SHA256 5e845a326d2e01724b1288e69851402cd66cb79c1ca7a101286a40ed7775649e"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "关汉卿:窦娥冤",
+        "versionKey": "GHQ-S01-DouEYuan",
+        "author": "关汉卿",
+        "language": "zh-Hans",
+        "edition": "单一底本核审稿 GHQ-S01-DouEYuan",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "pd-script-20261108-xf-s03-wangsan",
+      "title": "王三",
+      "author": "熊佛西",
+      "aliases": [
+        "王三",
+        "醉了"
+      ],
+      "publicSearch": false,
+      "category": "scripts",
+      "topics": [
+        "王三",
+        "醉了",
+        "熊佛西",
+        "熊佛西 王三"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "熊佛西《王三》完整校勘正文，已按2026-11-08所有者指令进入搜索并可打开全文。保留原稿疑读和历史说明，未经独立人工复审。",
+      "organization": "熊佛西",
+      "url": "/api/diamotif/script-text/pd-script-20261108-xf-s03-wangsan",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "public-domain",
+      "recordType": "resource",
+      "status": "verified",
+      "contentRegion": "mainland",
+      "theatreEvidence": "戏剧剧本全文；熊佛西《王三》；单一底本核审稿 XF-S03-Wangsan；逐页核审稿，疑读保留。",
+      "ownerApproval": {
+        "batchId": "intake-pd-script-fulltexts-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "所有者2026-11-08明确要求将现有READY及完整校勘剧本全文导入DiaStage搜索；不是独立人工校定声明。"
+      },
+      "sourceRefs": [
+        {
+          "title": "熊佛西《王三》底本及校勘记录",
+          "locator": "XF-S03-Wangsan；单一底本核审稿 XF-S03-Wangsan；全文SHA256 495ab8123a27e0c7a3584e8bc3e76bc757477285fb73db5c0e03cc9236227d31"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "熊佛西:王三",
+        "versionKey": "XF-S03-Wangsan",
+        "author": "熊佛西",
+        "language": "zh-Hans",
+        "edition": "单一底本核审稿 XF-S03-Wangsan",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "pd-script-20261108-slg-s01-renleidiai",
+      "title": "人类底爱",
+      "author": "孙俍工",
+      "aliases": [
+        "人类底爱",
+        "人類底愛"
+      ],
+      "publicSearch": false,
+      "category": "scripts",
+      "topics": [
+        "人类底爱",
+        "人類底愛",
+        "孙俍工",
+        "孙俍工 人类底爱"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "孙俍工《人类底爱》完整校勘正文，已按2026-11-08所有者指令进入搜索并可打开全文。保留原稿疑读和历史说明，未经独立人工复审。",
+      "organization": "孙俍工",
+      "url": "/api/diamotif/script-text/pd-script-20261108-slg-s01-renleidiai",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "public-domain",
+      "recordType": "resource",
+      "status": "verified",
+      "contentRegion": "mainland",
+      "theatreEvidence": "戏剧剧本全文；孙俍工《人类底爱》；单一底本核审稿 SLG-S01-RenleidiAi；逐页核审稿，疑读保留。",
+      "ownerApproval": {
+        "batchId": "intake-pd-script-fulltexts-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "所有者2026-11-08明确要求将现有READY及完整校勘剧本全文导入DiaStage搜索；不是独立人工校定声明。"
+      },
+      "sourceRefs": [
+        {
+          "title": "孙俍工《人类底爱》底本及校勘记录",
+          "locator": "SLG-S01-RenleidiAi；单一底本核审稿 SLG-S01-RenleidiAi；全文SHA256 485b004933313c7a5b5b0845f6926700b1e5f0bf59a482e65c4b8cf3b6e3512b"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "孙俍工:人类底爱",
+        "versionKey": "SLG-S01-RenleidiAi",
+        "author": "孙俍工",
+        "language": "zh-Hans",
+        "edition": "单一底本核审稿 SLG-S01-RenleidiAi",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "pd-script-20261108-xf-s01-p01",
+      "title": "爱情的结晶",
+      "author": "熊佛西",
+      "aliases": [
+        "爱情的结晶",
+        "愛情的結晶"
+      ],
+      "publicSearch": false,
+      "category": "scripts",
+      "topics": [
+        "爱情的结晶",
+        "愛情的結晶",
+        "熊佛西",
+        "熊佛西 爱情的结晶"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "熊佛西《爱情的结晶》完整校勘正文，已按2026-11-08所有者指令进入搜索并可打开全文。保留原稿疑读和历史说明，未经独立人工复审。",
+      "organization": "熊佛西",
+      "url": "/api/diamotif/script-text/pd-script-20261108-xf-s01-p01",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "public-domain",
+      "recordType": "resource",
+      "status": "verified",
+      "contentRegion": "mainland",
+      "theatreEvidence": "戏剧剧本全文；熊佛西《爱情的结晶》；单一底本核审稿 XF-S01；逐页核审稿，疑读保留。",
+      "ownerApproval": {
+        "batchId": "intake-pd-script-fulltexts-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "所有者2026-11-08明确要求将现有READY及完整校勘剧本全文导入DiaStage搜索；不是独立人工校定声明。"
+      },
+      "sourceRefs": [
+        {
+          "title": "熊佛西《爱情的结晶》底本及校勘记录",
+          "locator": "XF-S01-P01；单一底本核审稿 XF-S01；全文SHA256 e16ed9954c67cecebcde54b57d00a0af9abbb53aac494e95de5306edba87a3df"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "熊佛西:爱情的结晶",
+        "versionKey": "XF-S01-P01",
+        "author": "熊佛西",
+        "language": "zh-Hans",
+        "edition": "单一底本核审稿 XF-S01",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "pd-script-20261108-xf-s01-p02",
+      "title": "模特儿",
+      "author": "熊佛西",
+      "aliases": [
+        "模特儿",
+        "模特兒"
+      ],
+      "publicSearch": false,
+      "category": "scripts",
+      "topics": [
+        "模特儿",
+        "模特兒",
+        "熊佛西",
+        "熊佛西 模特儿"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "熊佛西《模特儿》完整校勘正文，已按2026-11-08所有者指令进入搜索并可打开全文。保留原稿疑读和历史说明，未经独立人工复审。",
+      "organization": "熊佛西",
+      "url": "/api/diamotif/script-text/pd-script-20261108-xf-s01-p02",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "public-domain",
+      "recordType": "resource",
+      "status": "verified",
+      "contentRegion": "mainland",
+      "theatreEvidence": "戏剧剧本全文；熊佛西《模特儿》；单一底本核审稿 XF-S01；逐页核审稿，疑读保留。",
+      "ownerApproval": {
+        "batchId": "intake-pd-script-fulltexts-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "所有者2026-11-08明确要求将现有READY及完整校勘剧本全文导入DiaStage搜索；不是独立人工校定声明。"
+      },
+      "sourceRefs": [
+        {
+          "title": "熊佛西《模特儿》底本及校勘记录",
+          "locator": "XF-S01-P02；单一底本核审稿 XF-S01；全文SHA256 87475786c7265fca9f434089063505a505a5bf371d09324d4a17f2183dc44f7c"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "熊佛西:模特儿",
+        "versionKey": "XF-S01-P02",
+        "author": "熊佛西",
+        "language": "zh-Hans",
+        "edition": "单一底本核审稿 XF-S01",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "pd-script-20261108-xf-s01-p03",
+      "title": "裸体",
+      "author": "熊佛西",
+      "aliases": [
+        "裸体",
+        "裸體"
+      ],
+      "publicSearch": false,
+      "category": "scripts",
+      "topics": [
+        "裸体",
+        "裸體",
+        "熊佛西",
+        "熊佛西 裸体"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "熊佛西《裸体》完整校勘正文，已按2026-11-08所有者指令进入搜索并可打开全文。保留原稿疑读和历史说明，未经独立人工复审。",
+      "organization": "熊佛西",
+      "url": "/api/diamotif/script-text/pd-script-20261108-xf-s01-p03",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "public-domain",
+      "recordType": "resource",
+      "status": "verified",
+      "contentRegion": "mainland",
+      "theatreEvidence": "戏剧剧本全文；熊佛西《裸体》；单一底本核审稿 XF-S01；逐页核审稿，疑读保留。",
+      "ownerApproval": {
+        "batchId": "intake-pd-script-fulltexts-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "所有者2026-11-08明确要求将现有READY及完整校勘剧本全文导入DiaStage搜索；不是独立人工校定声明。"
+      },
+      "sourceRefs": [
+        {
+          "title": "熊佛西《裸体》底本及校勘记录",
+          "locator": "XF-S01-P03；单一底本核审稿 XF-S01；全文SHA256 7f2f50f7d2ae15f350e448f4c70dd25d35519714214bad211df45d8eba29c0b5"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "熊佛西:裸体",
+        "versionKey": "XF-S01-P03",
+        "author": "熊佛西",
+        "language": "zh-Hans",
+        "edition": "单一底本核审稿 XF-S01",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "pd-script-20261108-xf-s01-p04",
+      "title": "一对近视眼",
+      "author": "熊佛西",
+      "aliases": [
+        "一对近视眼",
+        "一對近視眼"
+      ],
+      "publicSearch": false,
+      "category": "scripts",
+      "topics": [
+        "一对近视眼",
+        "一對近視眼",
+        "熊佛西",
+        "熊佛西 一对近视眼"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "熊佛西《一对近视眼》完整校勘正文，已按2026-11-08所有者指令进入搜索并可打开全文。保留原稿疑读和历史说明，未经独立人工复审。",
+      "organization": "熊佛西",
+      "url": "/api/diamotif/script-text/pd-script-20261108-xf-s01-p04",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "public-domain",
+      "recordType": "resource",
+      "status": "verified",
+      "contentRegion": "mainland",
+      "theatreEvidence": "戏剧剧本全文；熊佛西《一对近视眼》；单一底本核审稿 XF-S01；逐页核审稿，疑读保留。",
+      "ownerApproval": {
+        "batchId": "intake-pd-script-fulltexts-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "所有者2026-11-08明确要求将现有READY及完整校勘剧本全文导入DiaStage搜索；不是独立人工校定声明。"
+      },
+      "sourceRefs": [
+        {
+          "title": "熊佛西《一对近视眼》底本及校勘记录",
+          "locator": "XF-S01-P04；单一底本核审稿 XF-S01；全文SHA256 a5493aa245f3959d90ab4ed0a0b584081af9b56ada9bf2b0c90823dc2da63846"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "熊佛西:一对近视眼",
+        "versionKey": "XF-S01-P04",
+        "author": "熊佛西",
+        "language": "zh-Hans",
+        "edition": "单一底本核审稿 XF-S01",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "pd-script-20261108-xf-s01-p05",
+      "title": "偶像",
+      "author": "熊佛西",
+      "aliases": [
+        "偶像"
+      ],
+      "publicSearch": false,
+      "category": "scripts",
+      "topics": [
+        "偶像",
+        "熊佛西",
+        "熊佛西 偶像"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "熊佛西《偶像》完整校勘正文，已按2026-11-08所有者指令进入搜索并可打开全文。保留原稿疑读和历史说明，未经独立人工复审。",
+      "organization": "熊佛西",
+      "url": "/api/diamotif/script-text/pd-script-20261108-xf-s01-p05",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "public-domain",
+      "recordType": "resource",
+      "status": "verified",
+      "contentRegion": "mainland",
+      "theatreEvidence": "戏剧剧本全文；熊佛西《偶像》；单一底本核审稿 XF-S01；逐页核审稿，疑读保留。",
+      "ownerApproval": {
+        "batchId": "intake-pd-script-fulltexts-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "所有者2026-11-08明确要求将现有READY及完整校勘剧本全文导入DiaStage搜索；不是独立人工校定声明。"
+      },
+      "sourceRefs": [
+        {
+          "title": "熊佛西《偶像》底本及校勘记录",
+          "locator": "XF-S01-P05；单一底本核审稿 XF-S01；全文SHA256 39e7ed764bc95cf7b2e7b1fb7202b7e044caeccb55362fc12906746afa780197"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "熊佛西:偶像",
+        "versionKey": "XF-S01-P05",
+        "author": "熊佛西",
+        "language": "zh-Hans",
+        "edition": "单一底本核审稿 XF-S01",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "pd-script-20261108-xf-s01-p06",
+      "title": "苍蝇世界",
+      "author": "熊佛西",
+      "aliases": [
+        "苍蝇世界",
+        "蒼蠅世界"
+      ],
+      "publicSearch": false,
+      "category": "scripts",
+      "topics": [
+        "苍蝇世界",
+        "蒼蠅世界",
+        "熊佛西",
+        "熊佛西 苍蝇世界"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "熊佛西《苍蝇世界》完整校勘正文，已按2026-11-08所有者指令进入搜索并可打开全文。保留原稿疑读和历史说明，未经独立人工复审。",
+      "organization": "熊佛西",
+      "url": "/api/diamotif/script-text/pd-script-20261108-xf-s01-p06",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "public-domain",
+      "recordType": "resource",
+      "status": "verified",
+      "contentRegion": "mainland",
+      "theatreEvidence": "戏剧剧本全文；熊佛西《苍蝇世界》；单一底本核审稿 XF-S01；逐页核审稿，疑读保留。",
+      "ownerApproval": {
+        "batchId": "intake-pd-script-fulltexts-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "所有者2026-11-08明确要求将现有READY及完整校勘剧本全文导入DiaStage搜索；不是独立人工校定声明。"
+      },
+      "sourceRefs": [
+        {
+          "title": "熊佛西《苍蝇世界》底本及校勘记录",
+          "locator": "XF-S01-P06；单一底本核审稿 XF-S01；全文SHA256 006ff761427ecea97327466ea1a84d2a34b3e06dc004ff357375663d27c3255a"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "熊佛西:苍蝇世界",
+        "versionKey": "XF-S01-P06",
+        "author": "熊佛西",
+        "language": "zh-Hans",
+        "edition": "单一底本核审稿 XF-S01",
+        "coverage": "full"
+      }
+    }
+  ]
+}

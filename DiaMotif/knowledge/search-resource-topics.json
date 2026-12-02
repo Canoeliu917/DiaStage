@@ -1,103 +1,247 @@
 {
-  "script-full": [],
-  "script-translation": [],
+  "script-full": [
+    "dm-script-lcsd-butterfly-lovers-en-v1",
+    "dm-script-lcsd-forsaken-woman-en-v1",
+    "dm-script-lcsd-snow-in-june-en-v1",
+    "dm-script-lcsd-red-phoenix-en-v1",
+    "dm-script-ncl-xiongfoxi-luoti-1933",
+    "dm-script-ncl-dingxilin-sankuai-1946"
+  ],
+  "script-translation": [
+    "dm-script-lcsd-butterfly-lovers-en-v1",
+    "dm-script-lcsd-forsaken-woman-en-v1",
+    "dm-script-lcsd-snow-in-june-en-v1",
+    "dm-script-lcsd-red-phoenix-en-v1"
+  ],
   "script-adaptation": [],
-  "script-play": [],
-  "script-opera": [],
+  "script-play": [
+    "dm-script-ncl-xiongfoxi-luoti-1933",
+    "dm-script-ncl-dingxilin-sankuai-1946"
+  ],
+  "script-opera": [
+    "dm-script-lcsd-butterfly-lovers-en-v1",
+    "dm-script-lcsd-forsaken-woman-en-v1",
+    "dm-script-lcsd-snow-in-june-en-v1",
+    "dm-script-lcsd-red-phoenix-en-v1"
+  ],
   "script-musical": [],
   "script-children": [],
-  "video-full": [],
+  "video-full": [
+    "video-cctv-caikunshan-gengtian-20251229",
+    "video-cctv-dangde-nver-huangmei-20251225",
+    "video-cctv-furencheng-hanju-20251222"
+  ],
   "person-actor": [
     "dm-resource-ncpa-opera-artists"
   ],
-  "person-director-writer": [],
-  "person-design-tech": [],
+  "person-director-writer": [
+    "dm-person-chinawriter-shen-ximeng",
+    "dm-person-chinawriter-cao-yumei",
+    "dm-person-chinawriter-li-jianwu",
+    "dm-person-chinawriter-li-bozhao",
+    "dm-person-chinawriter-wu-zuguang",
+    "dm-person-chinawriter-xia-yan",
+    "dm-person-chinawriter-hong-shen",
+    "dm-person-chinawriter-guo-moruo",
+    "dm-person-chinawriter-ding-xilin",
+    "dm-person-chinawriter-song-zhidi",
+    "dm-person-chinawriter-lu-jun",
+    "dm-person-chinawriter-yuan-xianghe",
+    "dm-person-chinawriter-hong-tianyi",
+    "dm-person-chinawriter-zou-jingzhi",
+    "dm-person-sta-gu-yueyun",
+    "dm-person-sta-xiong-foxi",
+    "dm-person-sta-yu-yuee",
+    "dm-person-sta-tan-jie",
+    "dm-resource-chinawriter-cao-yu-profile",
+    "dm-person-chinawriter-chen-baichen",
+    "dm-person-chinawriter-laoshe",
+    "dm-person-chinawriter-ouyang-yuqian"
+  ],
+  "person-design-tech": [
+    "dm-person-cad-lu-ning-scenography"
+  ],
   "person-production": [],
   "person-composer-choreographer": [],
   "person-voice-coach": [],
   "venue-state": [
-    "dm-resource-ncpa-theatres"
+    "dm-resource-ncpa-theatres",
+    "dm-resource-cntc-company-profile"
   ],
   "venue-independent": [],
   "venue-space": [
     "dm-resource-ncpa-theatres",
-    "dm-resource-macao-ccm-venue-profile"
+    "dm-resource-macao-ccm-venue-profile",
+    "dm-resource-hkrep-black-box-venue",
+    "dm-resource-hkapa-rita-tong-liu-drama-theatre",
+    "dm-resource-cntc-company-profile"
   ],
   "venue-organization": [
-    "dm-resource-hkrep-company-profile"
+    "dm-resource-hkrep-company-profile",
+    "dm-resource-cntc-company-profile"
   ],
-  "venue-campus": [],
+  "venue-campus": [
+    "dm-resource-hkapa-rita-tong-liu-drama-theatre"
+  ],
   "venue-community": [],
   "venue-new-space": [],
   "event-play": [
-    "dm-resource-ncpa-events"
+    "dm-resource-ncpa-events",
+    "dm-resource-damai-thunderstorm-li-liuyi",
+    "dm-event-ncpa-niruoanhao-202611"
   ],
   "event-opera-dance": [
-    "dm-resource-ncpa-events"
+    "dm-resource-ncpa-events",
+    "dm-resource-kuaishou-opera-starlight-2024",
+    "dm-event-ncpa-tosca-202611",
+    "dm-event-ncpa-sankanyumei-202611"
   ],
   "event-musical": [
-    "dm-resource-ncpa-events"
+    "dm-resource-ncpa-events",
+    "dm-resource-hkrep-operation-oops-2026"
   ],
   "event-immersive": [],
-  "event-children": [],
+  "event-children": [
+    "dm-resource-cntc-official-ticket-entry"
+  ],
   "admission-undergraduate": [
     "dm-resource-zhongxi-admissions",
     "dm-resource-sta-admissions",
     "dm-resource-nacta-admissions",
-    "dm-resource-hkapa-drama-admissions"
+    "dm-resource-hkapa-drama-admissions",
+    "dm-resource-must-performing-arts-interview-2627"
   ],
   "admission-postgraduate": [
-    "dm-resource-nacta-admissions"
+    "dm-resource-nacta-admissions",
+    "dm-resource-cad-masters-admissions-2027",
+    "dm-resource-hkapa-postgrad-admissions-2728"
   ],
   "admission-hk-macao": [
-    "dm-resource-hkapa-drama-admissions"
+    "dm-resource-hkapa-drama-admissions",
+    "dm-resource-hkapa-stage-intensive-2728",
+    "dm-resource-must-performing-arts-interview-2627",
+    "dm-resource-hkapa-postgrad-admissions-2728"
   ],
-  "opportunity-casting": [],
-  "opportunity-crew": [],
-  "opportunity-design-tech": [],
-  "opportunity-production": [],
+  "opportunity-casting": [
+    "dm-resource-changzhi-theatre-jobs-2026"
+  ],
+  "opportunity-crew": [
+    "dm-resource-hkrep-part-time-stage-crew"
+  ],
+  "opportunity-design-tech": [
+    "dm-resource-hkrep-part-time-stage-crew",
+    "dm-resource-cad-digital-stage-jobs-2026",
+    "dm-resource-hkrep-professional-jobs",
+    "dm-resource-changzhi-theatre-jobs-2026",
+    "dm-resource-hkapa-assistant-scenic-artist-2026"
+  ],
+  "opportunity-production": [
+    "dm-resource-hkapa-part-time-front-of-house-usher",
+    "dm-resource-hkrep-professional-jobs"
+  ],
   "opportunity-intern": [],
-  "opportunity-collaboration": [],
+  "opportunity-collaboration": [
+    "dm-resource-hkapa-excel-theatre-instructors-2026"
+  ],
   "opportunity-volunteer": [],
   "exam-unified": [
     "dm-resource-bjeea-arts-exam-2027-faq",
     "dm-resource-shmeea-arts-exam-2027-guide",
-    "dm-resource-guangdong-arts-exam-2027-policy"
+    "dm-resource-guangdong-arts-exam-2027-policy",
+    "dm-resource-sceea-arts-exam-2027-policy",
+    "dm-resource-jseea-arts-exam-2027-faq",
+    "dm-resource-sdzk-arts-exam-2027-announcement",
+    "dm-resource-zjzs-arts-exam-2027-guide",
+    "dm-resource-hbea-arts-exam-2027-notice"
   ],
   "exam-school": [
     "dm-resource-bjeea-arts-exam-2027-faq",
-    "dm-resource-guangdong-arts-exam-2027-policy"
+    "dm-resource-guangdong-arts-exam-2027-policy",
+    "dm-resource-zjzs-arts-exam-2027-guide"
   ],
   "exam-registration-results": [
-    "dm-resource-bjeea-arts-exam-2027-faq"
+    "dm-resource-bjeea-arts-exam-2027-faq",
+    "dm-resource-sceea-arts-exam-2027-policy",
+    "dm-resource-jseea-arts-exam-2027-faq",
+    "dm-resource-hbea-arts-exam-2027-notice"
   ],
   "exam-policy": [
     "dm-resource-bjeea-arts-exam-2027-faq",
     "dm-resource-shmeea-arts-exam-2027-guide",
-    "dm-resource-guangdong-arts-exam-2027-policy"
+    "dm-resource-guangdong-arts-exam-2027-policy",
+    "dm-resource-sceea-arts-exam-2027-policy",
+    "dm-resource-jseea-arts-exam-2027-faq",
+    "dm-resource-sdzk-arts-exam-2027-announcement",
+    "dm-resource-zjzs-arts-exam-2027-guide",
+    "dm-resource-hbea-arts-exam-2027-notice"
   ],
   "festival": [
-    "dm-resource-hk-chinese-opera-festival-2026"
+    "dm-resource-hk-chinese-opera-festival-2026",
+    "dm-resource-cntc-children-festival15",
+    "dm-resource-wuzhen-young-selection-weibo-2026",
+    "dm-resource-wuzhen-seven-units-weibo-2026",
+    "dm-resource-tsinghua-philosophy-drama-close-2024",
+    "dm-resource-bjd-tsinghua-philosophy-drama-20241116",
+    "dm-resource-chinatheatre-beijing-festival-2026",
+    "dm-resource-gba-theatre-festival6-2026"
   ],
   "workshop": [
     "dm-resource-hk-chinese-opera-festival-2026",
-    "dm-resource-hk-theatre-workshops-2026"
+    "dm-resource-hk-theatre-workshops-2026",
+    "dm-resource-nanjing-directing-acting-workshop-2026",
+    "dm-resource-chinatheatre-suzhou-incubation-2026",
+    "dm-resource-macao-theatre-workshop-wk260216"
   ],
-  "festival-open-call": [],
+  "festival-open-call": [
+    "dm-resource-wuzhen-young-selection-weibo-2026",
+    "dm-resource-chinatheatre-small-stage-call-2026",
+    "dm-resource-hkrep-kite-script-call-2627"
+  ],
   "festival-residency": [],
-  "festival-incubation": [],
-  "festival-reading": [],
+  "festival-incubation": [
+    "dm-resource-chinatheatre-suzhou-incubation-2026",
+    "dm-resource-hkrep-kite-script-call-2627"
+  ],
+  "festival-reading": [
+    "dm-resource-hkrep-kite-script-call-2627"
+  ],
   "festival-forum": [
     "dm-resource-hk-chinese-opera-festival-2026",
-    "dm-resource-hk-theatre-workshops-2026"
+    "dm-resource-hk-theatre-workshops-2026",
+    "dm-resource-tsinghua-philosophy-drama-close-2024",
+    "dm-resource-bjd-tsinghua-philosophy-drama-20241116"
   ],
   "festival-funding": [],
   "festival-award": [],
-  "ai-film": [],
+  "ai-film": [
+    "dm-ai-chinawriter-yinfu-screenwriting-20260527"
+  ],
   "ai-tv": [],
-  "ai-short-drama": [],
-  "ai-comic": [],
-  "ai-animation": [],
-  "ai-techniques": [],
-  "ai-industry": []
+  "ai-short-drama": [
+    "dm-resource-hongguo-ai-creation-plan-weibo-2026",
+    "dm-resource-lmtw-hongguo-ai-plan-20261019"
+  ],
+  "ai-comic": [
+    "dm-ai-beijing-jingxi-comic-2026",
+    "dm-ai-nrta-comic-production-analysis-2026"
+  ],
+  "ai-animation": [
+    "dm-ai-beijing-jingxi-comic-2026"
+  ],
+  "ai-techniques": [
+    "dm-ai-kuaishou-kling4-release-2026",
+    "dm-ai-aliyun-wan3-video-api",
+    "dm-ai-nrta-mediaaiac5-2026",
+    "dm-ai-nrta-comic-production-analysis-2026",
+    "dm-ai-chinawriter-yinfu-screenwriting-20260527"
+  ],
+  "ai-industry": [
+    "dm-ai-kuaishou-kling4-release-2026",
+    "dm-resource-hongguo-ai-creation-plan-weibo-2026",
+    "dm-ai-nrta-mediaaiac5-2026",
+    "dm-ai-beijing-jingxi-comic-2026",
+    "dm-ai-nrta-comic-production-analysis-2026",
+    "dm-resource-lmtw-hongguo-ai-plan-20261019",
+    "dm-ai-chinawriter-yinfu-screenwriting-20260527"
+  ]
 }

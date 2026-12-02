@@ -1,6 +1,33 @@
 html:has(.motif-home) { overflow-y: auto; }
 .motif-home { min-height: 100dvh; background: var(--dia-surface); color: var(--dia-text); font-family: var(--dia-font-ui); font-size: 14px; line-height: 1.6; color-scheme: light dark; caret-color: var(--dia-text); }
-.motif-home-space { min-height: 100dvh; display: flex; flex-direction: column; }
+.motif-home:has(> .motif-home-space) { background: transparent; }
+.motif-home-space { position: relative; isolation: isolate; min-height: 100dvh; display: flex; flex-direction: column; background: transparent; }
+.motif-home-space > :is(header, section, footer) { z-index: 1; }
+.motif-home-space > .motif-search-area { z-index: 2; }
+.motif-coordinate-background { --room-size: 300vmax; --coordinate-grid: color-mix(in srgb, var(--dia-muted) 38%, transparent); --coordinate-grid-minor: color-mix(in srgb, var(--dia-muted) 18%, transparent); --coordinate-axis: var(--dia-text); position: fixed; z-index: 0; inset: 0; height: 100dvh; overflow: clip; pointer-events: none; mask-image: linear-gradient(#0009, #000 15%, #000 85%, #0009); }
+.motif-coordinate-background .dia-coordinate-world { left: 50%; top: 50%; transform: rotateZ(-12deg) rotateX(62deg) rotateZ(32deg) scale3d(1.6, 1.6, 1.6); animation: motif-coordinate-drift 10s ease-in-out infinite alternate; }
+.motif-coordinate-background :is(.dia-coordinate-floor, .dia-coordinate-wall) { left: 0; top: 0; width: var(--room-size); height: var(--room-size); transform-origin: left top; animation: motif-coordinate-breathe 6s ease-in-out infinite; }
+.motif-coordinate-background .dia-coordinate-wall-back { transform: rotateX(90deg); }
+.motif-coordinate-background .dia-coordinate-wall-side { transform: rotateZ(90deg) rotateX(90deg); }
+.motif-coordinate-background .dia-coordinate-floor { transform: none; }
+.motif-coordinate-background .dia-coordinate-axis-x { left: 0; top: 0; width: var(--room-size); transform: none; }
+.motif-coordinate-background .dia-coordinate-axis-y { top: 0; height: var(--room-size); transform: none; }
+.motif-coordinate-background .dia-coordinate-axis-z { top: calc(-1 * var(--room-size)); height: var(--room-size); transform-origin: center bottom; }
+.motif-coordinate-background .dia-coordinate-axis { animation: motif-coordinate-axis-glow 3.8s ease-in-out infinite; }
+.motif-coordinate-background .dia-coordinate-axis-y { animation-delay: -1.2s; }
+.motif-coordinate-background .dia-coordinate-axis-z { animation-delay: -2.5s; }
+@keyframes motif-coordinate-drift {
+  from { transform: translate3d(-18px, 9px, 0) rotateZ(-13deg) rotateX(62deg) rotateZ(31deg) scale3d(1.6, 1.6, 1.6); }
+  to { transform: translate3d(18px, -9px, 0) rotateZ(-10deg) rotateX(64deg) rotateZ(34deg) scale3d(1.6, 1.6, 1.6); }
+}
+@keyframes motif-coordinate-breathe {
+  0%, 100% { opacity: calc(var(--grid-opacity, 1) * .72); }
+  50% { opacity: var(--grid-opacity, 1); }
+}
+@keyframes motif-coordinate-axis-glow {
+  0%, 100% { opacity: .48; }
+  50% { opacity: .78; }
+}
 .motif-home ::selection { background: var(--dia-text); color: var(--dia-surface); }
 .motif-home :is(button,input) { font: inherit; }
 .motif-home button { cursor: pointer; }
@@ -24,7 +51,7 @@ html:has(.motif-home) { overflow-y: auto; }
 .motif-stage-link { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--dia-text); border-radius: 4px; padding: 5px 13px; }
 .motif-stage-link:hover { background: var(--dia-text); color: var(--dia-surface); }
 .motif-search-area { width: min(840px, calc(100% - 48px)); margin: clamp(50px, 12vh, 130px) auto 76px; text-align: center; }
-.motif-search-area[data-expanded=false] { min-height: calc(100dvh - 148px); margin-block: 0; padding-top: clamp(50px, 12vh, 130px); padding-bottom: 40px; }
+.motif-search-area[data-expanded=false] { min-height: calc(100dvh - 148px); margin-block: 0; padding-top: clamp(90px, 24vh, 240px); padding-bottom: 40px; }
 .motif-search-heading { margin-bottom: 24px; }
 .motif-search-heading h1 { margin: 0; display: flex; align-items: baseline; justify-content: center; gap: 22px; font-weight: 500; line-height: 1.25; }
 .motif-search-heading h1 > span:first-child { font-size: clamp(50px, 6vw, 76px); letter-spacing: .07em; }

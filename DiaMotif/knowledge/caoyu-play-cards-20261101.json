@@ -1,0 +1,206 @@
+[
+  {
+    "id": "dm-book-caoyu-jia",
+    "work_id": "caoyu-jia",
+    "slug": "caoyu-jia",
+    "title": "家",
+    "author": "曹禺",
+    "playwright": "曹禺",
+    "underlyingAuthor": "巴金",
+    "workKind": "spoken-drama",
+    "mainlandOriginal": true,
+    "category": "knowledge",
+    "subtopics": [
+      "dramaturgy",
+      "history-theory"
+    ],
+    "recordType": "bibliography",
+    "topics": [
+      "家",
+      "曹禺",
+      "曹禺《家》",
+      "家剧本",
+      "四幕话剧",
+      "巴金原著"
+    ],
+    "summary": "曹禺四幕话剧《家》，由作者改编巴金同名小说，作为独立剧本书目卡收录。版本为本机《剧本选55》扫描中的PDF 3—208页（书内1—206页）；出版社、出版年和版次未核。四幕起页及结尾已有抽检证据，逐页缺漏及正式底本仍待核。卡面获本轮用户批准进入正式检索；正文处于保护期内，改编及巴金原著权利另核，全文仅留本机，不提供公共全文。",
+    "organization": "DiaMotif／曹禺专项元数据整理",
+    "url": "https://www.chinawriter.com.cn/n1/2023/0714/c404064-40035781.html",
+    "verifiedAt": "2026-11-01",
+    "publishedAt": null,
+    "applicableYear": null,
+    "contentRegion": "mainland",
+    "access": "mixed",
+    "rights": "metadata-only",
+    "hosting": "metadata-only",
+    "copyrightStatus": "hosting-not-cleared",
+    "textRights": {
+      "status": "in-copyright-adaptation-and-underlying-work-review",
+      "licenseVerified": false,
+      "publicFullText": false,
+      "publicDomainClaim": false,
+      "note": "沿用曹禺待审轮次的保护期内标记；本轮只批准元数据卡检索，未取得剧本、扫描本或巴金原著的公共全文托管许可。"
+    },
+    "version": "《剧本选55》所收《家》扫描页段；所据印本、出版社、出版年、印次和作者修订认证均待核",
+    "edition": {
+      "publisher": null,
+      "publicationYear": null,
+      "editionStatement": null,
+      "isbn": null,
+      "copyrightPageSeen": false,
+      "authorRevisionCertification": null,
+      "note": "不以文件名55或PDF创建日期2015年推定版次，不冒充1942初版或未删定本。"
+    },
+    "source": {
+      "title": "剧本选55.pdf",
+      "sourceId": "CY-L016",
+      "candidateId": "CY-L016-JIA",
+      "intakeWorkId": "work-jia",
+      "importEntityId": "obsidian-import-20261101-e035",
+      "sourcePdfPages": 402,
+      "sourceSha256": "ae95bb455bf9591f16093866ea0a7ef53dfc28111b8ffd4ca438cb85fb88c743",
+      "sourceBytes": 14506989,
+      "intakePath": "DiaMotif/private/intake-caoyu-20261101/local-sources.json",
+      "importCatalogPath": "DiaMotif/knowledge/obsidian-import-20261101-catalog.json",
+      "evidencePath": "DiaMotif/private/intake-caoyu-20261101/evidence/local/review-notes.md"
+    },
+    "source_path": "DiaMotif/sources/obsidian-import-20261101/scripts/剧本选55.pdf",
+    "completeness": {
+      "status": "scan-candidate-not-fully-verified",
+      "pdfPageRange": [3, 208],
+      "printedPageRange": [1, 206],
+      "scanPagesInRange": 206,
+      "actStartPdfPages": [6, 78, 146, 185],
+      "endingPdfPage": 208,
+      "printedAttributionVerified": true,
+      "completeFormalVersionVerified": false,
+      "note": "沿用已有关键页抽检：题名、曹禺署名、四幕起页和结尾可见；非独白选段。未逐页校勘，不能据页段或幕场齐全认定无缺页、无删改或已核正式完整本。"
+    },
+    "theatreEvidence": "曹禺署名四幕话剧《家》的独立书目卡；既有本地核图记录定位PDF3题名人物、6／78／146／185四幕起页及208结尾；巴金小说与曹禺剧本分开登记。",
+    "sourceRefs": [
+      {
+        "title": "王风：作为剧作家和作为戏剧家的曹禺（全集前言）｜版本研究参考",
+        "url": "https://www.chinawriter.com.cn/n1/2023/0714/c404064-40035781.html",
+        "locator": "曹禺原待审记录CY-N01：全集编纂及作者改订版系说明；仅作版本研究链接，不证明本扫描具体版次或正文完整性。"
+      },
+      {
+        "title": "《家》本地扫描与分条入库证据",
+        "locator": "DiaMotif/records/intake-caoyu-20261101-local-import.md的CY-L016-JIA；镜像PDF3—208，书内1—206；本轮授权见DiaMotif/records/jia-richu-search-20261101.md。原PDF仅本机保留。"
+      }
+    ],
+    "status": "verified",
+    "reviewStatus": "approved-metadata",
+    "formal": true,
+    "publicSearch": true,
+    "formalScope": "metadata-card-only",
+    "fullText": null,
+    "publicationReview": {
+      "status": "approved",
+      "reviewedAt": "2026-11-01",
+      "evidenceUrl": "https://www.chinawriter.com.cn/n1/2023/0714/c404064-40035781.html",
+      "locator": "本轮用户明确批准曹禺《家》作为独立正式可检索元数据卡写入DiaMotif；结合CY-L016-JIA及导入实体e035的本地证据。此批准仅限卡面，不批准公共全文，不认定扫描版次、完整正式剧本或原著权利已核通过。链接沿用已登记的版本研究参考，本轮未重新联网核验。"
+    }
+  },
+  {
+    "id": "dm-book-caoyu-richu",
+    "work_id": "caoyu-richu",
+    "slug": "caoyu-richu",
+    "title": "日出",
+    "author": "曹禺",
+    "playwright": "曹禺",
+    "underlyingAuthor": null,
+    "workKind": "spoken-drama",
+    "mainlandOriginal": true,
+    "category": "knowledge",
+    "subtopics": [
+      "dramaturgy",
+      "history-theory"
+    ],
+    "recordType": "bibliography",
+    "topics": [
+      "日出",
+      "曹禺",
+      "曹禺《日出》",
+      "日出剧本",
+      "四幕话剧"
+    ],
+    "summary": "曹禺四幕话剧《日出》，作为独立剧本书目卡收录。版本为本机《剧本选55》扫描中的PDF 209—402页（书内207—400页）；出版社、出版年和版次未核。四幕起页、第三幕后附记及结尾已有抽检证据，逐页缺漏及正式底本仍待核。卡面获本轮用户批准进入正式检索；正文处于保护期内，公共全文许可未核，全文仅留本机，不提供公共全文。",
+    "organization": "DiaMotif／曹禺专项元数据整理",
+    "url": "https://www.chinawriter.com.cn/n1/2022/0225/c419387-32359503.html",
+    "verifiedAt": "2026-11-01",
+    "publishedAt": null,
+    "applicableYear": null,
+    "contentRegion": "mainland",
+    "access": "mixed",
+    "rights": "metadata-only",
+    "hosting": "metadata-only",
+    "copyrightStatus": "hosting-not-cleared",
+    "textRights": {
+      "status": "in-copyright",
+      "licenseVerified": false,
+      "publicFullText": false,
+      "publicDomainClaim": false,
+      "note": "沿用曹禺待审轮次的保护期内标记；本轮只批准元数据卡检索，未取得剧本或扫描本的公共全文托管许可。"
+    },
+    "version": "《剧本选55》所收《日出》扫描页段；所据印本、出版社、出版年、印次和作者修订认证均待核",
+    "edition": {
+      "publisher": null,
+      "publicationYear": null,
+      "editionStatement": null,
+      "isbn": null,
+      "copyrightPageSeen": false,
+      "authorRevisionCertification": null,
+      "note": "不以文件名55或PDF创建日期2015年推定版次，不冒充1936初刊、初版或未删定本。"
+    },
+    "source": {
+      "title": "剧本选55.pdf",
+      "sourceId": "CY-L016",
+      "candidateId": "CY-L016-RICHU",
+      "intakeWorkId": "work-richu",
+      "importEntityId": "obsidian-import-20261101-e036",
+      "sourcePdfPages": 402,
+      "sourceSha256": "ae95bb455bf9591f16093866ea0a7ef53dfc28111b8ffd4ca438cb85fb88c743",
+      "sourceBytes": 14506989,
+      "intakePath": "DiaMotif/private/intake-caoyu-20261101/local-sources.json",
+      "importCatalogPath": "DiaMotif/knowledge/obsidian-import-20261101-catalog.json",
+      "evidencePath": "DiaMotif/private/intake-caoyu-20261101/evidence/local/review-notes.md"
+    },
+    "source_path": "DiaMotif/sources/obsidian-import-20261101/scripts/剧本选55.pdf",
+    "completeness": {
+      "status": "scan-candidate-not-fully-verified",
+      "pdfPageRange": [209, 402],
+      "printedPageRange": [207, 400],
+      "scanPagesInRange": 194,
+      "actStartPdfPages": [213, 257, 312, 350],
+      "endingPdfPage": 402,
+      "afterwordPdfPageRange": [348, 349],
+      "printedAttributionVerified": true,
+      "completeFormalVersionVerified": false,
+      "note": "沿用已有关键页抽检：题名、曹禺署名、四幕起页、第三幕后附记和结尾可见；非独白选段。未逐页校勘，不能据页段或幕场齐全认定无缺页、无删改或已核正式完整本。"
+    },
+    "theatreEvidence": "曹禺署名四幕话剧《日出》的独立书目卡；既有本地核图记录定位PDF209题名、213／257／312／350四幕起页、348—349第三幕后附记及402结尾。",
+    "sourceRefs": [
+      {
+        "title": "《日出》版本谱系研究｜中国作家网版本研究参考",
+        "url": "https://www.chinawriter.com.cn/n1/2022/0225/c419387-32359503.html",
+        "locator": "曹禺原待审记录CY-N05：1936初刊及单行本、1951／1954等版系研究；仅作版本研究链接，不证明本扫描具体版次或正文完整性。"
+      },
+      {
+        "title": "《日出》本地扫描与分条入库证据",
+        "locator": "DiaMotif/records/intake-caoyu-20261101-local-import.md的CY-L016-RICHU；镜像PDF209—402，书内207—400；本轮授权见DiaMotif/records/jia-richu-search-20261101.md。原PDF仅本机保留。"
+      }
+    ],
+    "status": "verified",
+    "reviewStatus": "approved-metadata",
+    "formal": true,
+    "publicSearch": true,
+    "formalScope": "metadata-card-only",
+    "fullText": null,
+    "publicationReview": {
+      "status": "approved",
+      "reviewedAt": "2026-11-01",
+      "evidenceUrl": "https://www.chinawriter.com.cn/n1/2022/0225/c419387-32359503.html",
+      "locator": "本轮用户明确批准曹禺《日出》作为独立正式可检索元数据卡写入DiaMotif；结合CY-L016-RICHU及导入实体e036的本地证据。此批准仅限卡面，不批准公共全文，不认定扫描版次或完整正式剧本已核通过。链接沿用已登记的版本研究参考，本轮未重新联网核验。"
+    }
+  }
+]

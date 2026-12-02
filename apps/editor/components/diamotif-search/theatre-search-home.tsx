@@ -25,8 +25,10 @@ import {
 } from '@/lib/diamotif-search/catalog'
 import type { SearchResponse } from '@/lib/diamotif-search/search'
 import { SEARCH_TOPICS, type SearchTopic } from '@/lib/diamotif-search/search-topics'
+import '../stage-entry/coordinate-field.css'
 
 const accessLabels: Record<string, string> = {
+  digital: '打开 PDF',
   public: '公开访问',
   subscription: '订阅访问',
   institution: '机构访问',
@@ -242,6 +244,16 @@ export function TheatreSearchHome({
 
   return (
     <>
+      <div className="motif-coordinate-background" aria-hidden="true">
+        <div className="dia-coordinate-world">
+          <div className="dia-coordinate-wall dia-coordinate-wall-back" />
+          <div className="dia-coordinate-wall dia-coordinate-wall-side" />
+          <div className="dia-coordinate-floor" />
+          <span className="dia-coordinate-axis dia-coordinate-axis-x" />
+          <span className="dia-coordinate-axis dia-coordinate-axis-y" />
+          <span className="dia-coordinate-axis dia-coordinate-axis-z" />
+        </div>
+      </div>
       <a className="motif-skip" href="#motif-query">
         跳到检索
       </a>

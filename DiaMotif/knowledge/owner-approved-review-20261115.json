@@ -1,0 +1,1783 @@
+{
+  "batchId": "owner-approved-review-20261115",
+  "publicSearch": false,
+  "ownerApproval": {
+    "batchId": "owner-approved-review-20261115",
+    "reviewedAt": "2026-11-15",
+    "locator": "所有者2026-11-15审阅19项后明确表示「我觉得没问题 进行上传」；现存疑读原样保留，不是独立学术校定本。"
+  },
+  "cards": [
+    {
+      "id": "pd-script-20261115-xf-s02-lanzhiyuzhongqing",
+      "workId": "XF-S02-LanzhiYuZhongqing",
+      "title": "兰芝与仲卿",
+      "author": "熊佛西",
+      "aliases": [
+        "兰芝与仲卿",
+        "蘭芝與仲卿",
+        "熊佛西《兰芝与仲卿》"
+      ],
+      "edition": "单一底本核审稿 XF-S02-LanzhiYuZhongqing",
+      "language": "zh-Hans",
+      "sourcePaths": [
+        "",
+        ""
+      ],
+      "preferredTextPath": "",
+      "traditionalTextPath": "",
+      "publicSearch": false,
+      "reviewStatus": "OWNER_APPROVED",
+      "rights": "public-domain",
+      "independentHumanReview": false,
+      "doubtCount": 1,
+      "textSha256": "bbffc9066ecf5ffe0fe18aad18d3a7565676db47163b0e389e84c80ec8cb7cc2",
+      "characters": 5560,
+      "text": "",
+      "unresolvedDoubt": "scan8/印4「〔等紗差不例？〕」；保留原标记，不裁定。"
+    },
+    {
+      "id": "pd-script-20261115-ys-s01-tadetianshi",
+      "workId": "YS-S01-TadeTianshi",
+      "title": "他的天使",
+      "author": "杨骚",
+      "aliases": [
+        "他的天使",
+        "杨骚《他的天使》"
+      ],
+      "edition": "单一底本核审稿 YS-S01-TadeTianshi",
+      "language": "zh-Hans",
+      "sourcePaths": [
+        "",
+        ""
+      ],
+      "preferredTextPath": "",
+      "traditionalTextPath": "",
+      "publicSearch": false,
+      "reviewStatus": "OWNER_APPROVED",
+      "rights": "public-domain",
+      "independentHumanReview": false,
+      "doubtCount": 22,
+      "textSha256": "28ca39f033dfeeb7857885596054ccb1d60d6cd490a7222ca50f0e306a593b32",
+      "characters": 10353,
+      "text": ""
+    },
+    {
+      "id": "pd-script-20261115-wdq-s01-yangguifeizhisi",
+      "workId": "WDQ-S01-YangguifeiZhiSi",
+      "title": "杨贵妃之死",
+      "author": "王独清",
+      "aliases": [
+        "杨贵妃之死",
+        "楊貴妃之死",
+        "王独清《杨贵妃之死》"
+      ],
+      "edition": "单一底本核审稿 WDQ-S01-YangguifeiZhiSi",
+      "language": "zh-Hans",
+      "sourcePaths": [
+        "",
+        ""
+      ],
+      "preferredTextPath": "",
+      "traditionalTextPath": "",
+      "publicSearch": false,
+      "reviewStatus": "OWNER_APPROVED",
+      "rights": "public-domain",
+      "independentHumanReview": false,
+      "doubtCount": 12,
+      "textSha256": "527deb15d0b4e1e8f810e3e57b159d9809cd4a79333e50e0110d868f5f8947c0",
+      "characters": 20655,
+      "text": ""
+    }
+  ],
+  "bookRecords": [
+    {
+      "id": "owner-review-20261115-chen-guoen-huaju-mingzuodaodu",
+      "title": "中国现代话剧名作导读",
+      "rights": "metadata-only",
+      "sourcePaths": [
+        "",
+        "",
+        ""
+      ],
+      "records": {
+        "metadata.json": {
+          "id": "BOOK-ChenGuoen-2004-XiandaiHuaju",
+          "title": "中国现代话剧名作导读",
+          "editor": "陈国恩",
+          "editorRole": "主编",
+          "series": "高等学校语言文学名著导读系列教材",
+          "seriesGeneralEditor": "龙泉明",
+          "publisher": "长江文艺出版社",
+          "place": "武汉",
+          "year": 2004,
+          "years": [
+            2004
+          ],
+          "publicationMonth": 8,
+          "publicationDates": [
+            {
+              "value": "2004-01",
+              "sourceIds": [
+                "douban",
+                "queshu",
+                "newton"
+              ]
+            },
+            {
+              "value": "2004-08",
+              "sourceIds": [
+                "cinii",
+                "dangdangSeller"
+              ]
+            },
+            {
+              "value": "2004-08",
+              "sourceIds": [
+                "kongfz-copyright-photo"
+              ],
+              "evidenceType": "original-copyright-page-photo"
+            }
+          ],
+          "publicationDateNote": "本轮公开版权页照片确认该册2004年8月第1版、第1次印刷；保留旧网页2004.1异文，不据此推定存在另一个1月版。",
+          "isbn10": "7535428525",
+          "isbn13": "9787535428523",
+          "isbn10Formatted": "7-5354-2852-5",
+          "isbn13Formatted": "978-7-5354-2852-3",
+          "pages": 459,
+          "physicalExtent": "3, 2, 459p",
+          "heightCm": 21,
+          "price": {
+            "amount": 22,
+            "currency": "CNY",
+            "kind": "纸本目录定价",
+            "sourceIds": [
+              "douban",
+              "queshu"
+            ]
+          },
+          "alternatePrice": {
+            "amount": 5.5,
+            "currency": "CNY",
+            "sourceId": "csmu",
+            "note": "电子书馆藏ISBN价格字段，不作为纸本定价或实时售价。"
+          },
+          "abstract": "面向高校中文专业阅读教学的现代话剧选读教材。馆藏摘要称选21个剧目，以各时期剧作及其风格呈现话剧发展，每剧配导读，讨论作品意义与艺术创新。本次只收书目和可核目录信息。",
+          "abstractSourceIds": [
+            "csmu",
+            "google"
+          ],
+          "coverNotes": {
+            "source": "用户所述封面，未在本轮取得或复核封面照片文件",
+            "description": "顶部系列名；中国现代话剧名作导读；主编陈国恩；长江文艺出版社；花卉边框；拼音Zhongguoxiandaihuaju mingzuodaodu。"
+          },
+          "catalogIdentifiers": {
+            "ncid": "BA6924234X",
+            "csmuSystemNo": "000194530",
+            "googleBooksId": "TCFKAQAAIAAJ"
+          },
+          "discrepancies": [
+            {
+              "field": "publicationMonth",
+              "values": [
+                "2004.1",
+                "2004.8"
+              ],
+              "resolution": "原书版权页照片确认该册2004.8；旧网页2004.1保留为异文，不删除来源。"
+            },
+            {
+              "field": "publisher",
+              "value": "Google Books记“长江文化艺术出版社”",
+              "resolution": "主字段依封面描述、CiNii、中山醫、缺书网及豆瓣保留长江文艺出版社"
+            },
+            {
+              "field": "关汉卿节选",
+              "value": "来源写第六、八扬",
+              "resolution": "原书目录第1页照片核为“第六、八场”；网页“扬”为误字。"
+            },
+            {
+              "field": "一只马蜂私有可审",
+              "value": "既有清单称可审，细项只记边界抽核",
+              "resolution": "不改既有状态；本书卡另标可审待核"
+            },
+            {
+              "field": "tocCount",
+              "values": [
+                "馆藏摘要21",
+                "公开目录去重20"
+              ],
+              "resolution": "原书目录第1页照片核8题；同ISBN公开书商目录延续到后记，共20个去重剧名。馆藏摘要称21，差额1题未知，亦不能排除摘要计数有误；未取得原目录第2页，不能宣称完整。网页共享同一数据，不算多个独立来源。网页的《第一幕 第1、3节》是选段范围，不单列剧名。"
+            }
+          ],
+          "rights": {
+            "status": "IN_COPYRIGHT",
+            "fulltextRefused": true,
+            "reason": "2004年在保教材；无本书全文复制授权，拒绝未经授权PDF下载、复制、OCR及书内在保剧本节选OCR。",
+            "fulltextDownloaded": false,
+            "fulltextRead": false,
+            "ocrPerformed": false,
+            "playExcerptCopied": false,
+            "allowedScope": [
+              "完整书目元数据",
+              "合法公开目录",
+              "合法购买与馆藏入口",
+              "候选剧目来源标记"
+            ],
+            "lawUrl": "http[local-only]",
+            "scopeNote": "个别原作在中国大陆PD，不使本教材导读、编选及在保剧作变为PD；本轮未取任何剧本正文。"
+          },
+          "tocStatus": "TOC_CONTINUED_INCOMPLETE",
+          "tocExpectedWorks": 21,
+          "tocIdentifiedWorks": 20,
+          "tocDirectCatalogWorks": 20,
+          "tocAdditionalInclusions": 0,
+          "tocUnknownWorks": 1,
+          "tocOrderComplete": false,
+          "tocCaveat": "原书目录第1页照片核8题；同ISBN公开书商目录延续到后记，共20个去重剧名。馆藏摘要称21，差额1题未知，亦不能排除摘要计数有误；未取得原目录第2页，不能宣称完整。网页共享同一数据，不算多个独立来源。网页的《第一幕 第1、3节》是选段范围，不单列剧名。",
+          "works": [
+            {
+              "title": "一只马蜂",
+              "author": "丁西林",
+              "death": 1974,
+              "tocOrder": 1,
+              "excerpt": "",
+              "printedText": true,
+              "listedOnly": false,
+              "guide": true,
+              "evidenceIds": [
+                "douban",
+                "newton",
+                "kongfz-8554384248",
+                "kongfz-8429434805",
+                "kongfz-10081850376",
+                "kongfz-toc-photo"
+              ],
+              "privateReady": null,
+              "privateNote": "既有候选清单称“DX 私有可审”；细项元数据仅记篇题及边界抽核，未证实完整校勘，故可审状态待核。",
+              "privateEvidence": "DiaMotif/private/intake-pd-authors-20261101/dingxilin/works-and-versions.json",
+              "pd": true,
+              "pdFrom": "2025-01-01",
+              "pdRule": "中国大陆自然人原作相关财产权：卒年+50年12月31日届满，次年1月1日起；仅据原作独著规则，不扩至教材导读、汇编、现代编校、演出录像。",
+              "formal": false,
+              "publicSearch": false,
+              "webCatalogOrder": 1,
+              "guideEvidence": "原书目录第1页照片与网页目录逐行可见",
+              "inclusionConfidence": "original-toc-photo",
+              "tocGuideLinePage": 1
+            },
+            {
+              "title": "压迫",
+              "author": "丁西林",
+              "death": 1974,
+              "tocOrder": 2,
+              "excerpt": "",
+              "printedText": false,
+              "listedOnly": true,
+              "guide": true,
+              "evidenceIds": [
+                "douban",
+                "newton",
+                "kongfz-8554384248",
+                "kongfz-8429434805",
+                "kongfz-10081850376",
+                "kongfz-toc-photo"
+              ],
+              "privateReady": true,
+              "privateNote": "DX-P06已有另一PD底本的繁简核审稿；私有可审，非本教材OCR。",
+              "privateEvidence": "DiaMotif/private/intake-pd-authors-20261101/dingxilin/formal-candidates/DX-P06.json",
+              "pd": true,
+              "pdFrom": "2025-01-01",
+              "pdRule": "中国大陆自然人原作相关财产权：卒年+50年12月31日届满，次年1月1日起；仅据原作独著规则，不扩至教材导读、汇编、现代编校、演出录像。",
+              "formal": false,
+              "publicSearch": false,
+              "webCatalogOrder": 2,
+              "guideEvidence": "原书目录第1页照片与网页目录逐行可见",
+              "inclusionConfidence": "original-toc-photo",
+              "tocGuideLinePage": 21
+            },
+            {
+              "title": "关汉卿",
+              "author": "田汉",
+              "death": 1968,
+              "tocOrder": 3,
+              "excerpt": "",
+              "printedText": true,
+              "listedOnly": false,
+              "guide": true,
+              "evidenceIds": [
+                "douban",
+                "newton",
+                "kongfz-8554384248",
+                "kongfz-8429434805",
+                "kongfz-10081850376",
+                "kongfz-toc-photo"
+              ],
+              "privateReady": false,
+              "privateNote": "TH-GuanHanqing只有底本访问阻塞证据，无完整校勘稿。",
+              "privateEvidence": "DiaMotif/private/院校课程经典候选/院校课程经典候选.json",
+              "pd": true,
+              "pdFrom": "2019-01-01",
+              "pdRule": "中国大陆自然人原作相关财产权：卒年+50年12月31日届满，次年1月1日起；仅据原作独著规则，不扩至教材导读、汇编、现代编校、演出录像。",
+              "formal": false,
+              "publicSearch": false,
+              "webCatalogOrder": 3,
+              "guideEvidence": "原书目录第1页照片与网页目录逐行可见",
+              "inclusionConfidence": "original-toc-photo",
+              "tocGuideLinePage": 28
+            },
+            {
+              "title": "获虎之夜",
+              "author": "田汉",
+              "death": 1968,
+              "tocOrder": 4,
+              "excerpt": "",
+              "printedText": false,
+              "listedOnly": true,
+              "guide": true,
+              "evidenceIds": [
+                "douban",
+                "newton",
+                "kongfz-8554384248",
+                "kongfz-8429434805",
+                "kongfz-10081850376",
+                "kongfz-toc-photo"
+              ],
+              "privateReady": true,
+              "privateNote": "TH-S05-Huhuzhiye已有1932年另一PD底本的繁简核审稿；18组疑点待人审。",
+              "privateEvidence": "DiaMotif/private/intake-pd-authors-20261101/tianhan/works/huhuzhiye-1932.json",
+              "pd": true,
+              "pdFrom": "2019-01-01",
+              "pdRule": "中国大陆自然人原作相关财产权：卒年+50年12月31日届满，次年1月1日起；仅据原作独著规则，不扩至教材导读、汇编、现代编校、演出录像。",
+              "formal": false,
+              "publicSearch": false,
+              "webCatalogOrder": 4,
+              "guideEvidence": "原书目录第1页照片与网页目录逐行可见",
+              "inclusionConfidence": "original-toc-photo",
+              "tocGuideLinePage": 52
+            },
+            {
+              "title": "雷雨",
+              "author": "曹禺",
+              "death": 1996,
+              "tocOrder": 5,
+              "excerpt": "",
+              "printedText": true,
+              "listedOnly": false,
+              "guide": true,
+              "evidenceIds": [
+                "douban",
+                "newton",
+                "kongfz-8554384248",
+                "kongfz-8429434805",
+                "kongfz-10081850376",
+                "kongfz-toc-photo"
+              ],
+              "privateReady": false,
+              "privateNote": "既有法律分流记录只有合法入口，无授权全文／可审剧本。",
+              "privateEvidence": "DiaMotif/private/intake-caoyu-legal-20261101/fulltext-status.json",
+              "pd": false,
+              "pdFrom": "2047-01-01",
+              "pdRule": "中国大陆自然人原作相关财产权：卒年+50年12月31日届满，次年1月1日起；仅据原作独著规则，不扩至教材导读、汇编、现代编校、演出录像。",
+              "formal": false,
+              "publicSearch": false,
+              "webCatalogOrder": 5,
+              "guideEvidence": "原书目录第1页照片与网页目录逐行可见",
+              "inclusionConfidence": "original-toc-photo",
+              "tocGuideLinePage": 58
+            },
+            {
+              "title": "日出",
+              "author": "曹禺",
+              "death": 1996,
+              "tocOrder": 6,
+              "excerpt": "",
+              "printedText": true,
+              "listedOnly": false,
+              "guide": true,
+              "evidenceIds": [
+                "douban",
+                "newton",
+                "kongfz-8554384248",
+                "kongfz-8429434805",
+                "kongfz-10081850376",
+                "kongfz-toc-photo"
+              ],
+              "privateReady": false,
+              "privateNote": "既有法律分流记录只有合法入口，无授权全文／可审剧本。",
+              "privateEvidence": "DiaMotif/private/intake-caoyu-legal-20261101/fulltext-status.json",
+              "pd": false,
+              "pdFrom": "2047-01-01",
+              "pdRule": "中国大陆自然人原作相关财产权：卒年+50年12月31日届满，次年1月1日起；仅据原作独著规则，不扩至教材导读、汇编、现代编校、演出录像。",
+              "formal": false,
+              "publicSearch": false,
+              "webCatalogOrder": 6,
+              "guideEvidence": "原书目录第1页照片与网页目录逐行可见",
+              "inclusionConfidence": "original-toc-photo",
+              "tocGuideLinePage": 106
+            },
+            {
+              "title": "原野",
+              "author": "曹禺",
+              "death": 1996,
+              "tocOrder": 7,
+              "excerpt": "",
+              "printedText": true,
+              "listedOnly": false,
+              "guide": true,
+              "guideEvidence": "原书目录第1页照片与网页目录逐行可见",
+              "evidenceIds": [
+                "douban",
+                "newton",
+                "csmu",
+                "kongfz-8554384248",
+                "kongfz-8429434805",
+                "kongfz-10081850376",
+                "kongfz-toc-photo"
+              ],
+              "privateReady": false,
+              "privateNote": "既有法律分流记录只有合法入口，无授权全文／可审剧本。",
+              "privateEvidence": "DiaMotif/private/intake-caoyu-legal-20261101/fulltext-status.json",
+              "pd": false,
+              "pdFrom": "2047-01-01",
+              "pdRule": "中国大陆自然人原作相关财产权：卒年+50年12月31日届满，次年1月1日起；仅据原作独著规则，不扩至教材导读、汇编、现代编校、演出录像。",
+              "formal": false,
+              "publicSearch": false,
+              "webCatalogOrder": 7,
+              "inclusionConfidence": "original-toc-photo",
+              "tocGuideLinePage": 127
+            },
+            {
+              "title": "北京人",
+              "author": "曹禺",
+              "death": 1996,
+              "pd": false,
+              "pdFrom": "2047-01-01",
+              "privateReady": false,
+              "privateNote": "沿用既有候选状态：in_copyright；本轮未核新全文或可审包。",
+              "privateEvidence": "DiaMotif/private/院校课程经典候选/院校课程经典候选.json",
+              "tocOrder": 8,
+              "webCatalogOrder": 8,
+              "excerpt": "",
+              "printedText": false,
+              "listedOnly": true,
+              "guide": true,
+              "guideEvidence": "原书目录第1页照片与网页目录逐行可见",
+              "evidenceIds": [
+                "kongfz-8554384248",
+                "kongfz-8429434805",
+                "kongfz-10081850376",
+                "kongfz-toc-photo"
+              ],
+              "inclusionConfidence": "original-toc-photo",
+              "tocGuideLinePage": 182,
+              "formal": false,
+              "publicSearch": false
+            },
+            {
+              "title": "上海屋檐下",
+              "author": "夏衍",
+              "death": 1995,
+              "pd": false,
+              "pdFrom": "2046-01-01",
+              "privateReady": false,
+              "privateNote": "沿用既有候选状态：in_copyright；本轮未核新全文或可审包。",
+              "privateEvidence": "DiaMotif/private/院校课程经典候选/院校课程经典候选.json",
+              "tocOrder": null,
+              "webCatalogOrder": 9,
+              "excerpt": "",
+              "printedText": true,
+              "listedOnly": false,
+              "guide": true,
+              "guideEvidence": "本书ISBN条目的公开网页目录逐行可见；未核原目录第2页",
+              "evidenceIds": [
+                "kongfz-8554384248",
+                "kongfz-8429434805",
+                "kongfz-10081850376"
+              ],
+              "inclusionConfidence": "public-isbn-catalog-toc",
+              "formal": false,
+              "publicSearch": false
+            },
+            {
+              "title": "屈原",
+              "author": "郭沫若",
+              "death": 1978,
+              "pd": false,
+              "pdFrom": "2029-01-01",
+              "privateReady": false,
+              "privateNote": "沿用既有候选状态：in_copyright_until_2028；本轮未核新全文或可审包。",
+              "privateEvidence": "DiaMotif/private/院校课程经典候选/院校课程经典候选.json",
+              "tocOrder": null,
+              "webCatalogOrder": 10,
+              "excerpt": "",
+              "printedText": true,
+              "listedOnly": false,
+              "guide": true,
+              "guideEvidence": "本书ISBN条目的公开网页目录逐行可见；未核原目录第2页",
+              "evidenceIds": [
+                "kongfz-8554384248",
+                "kongfz-8429434805",
+                "kongfz-10081850376"
+              ],
+              "inclusionConfidence": "public-isbn-catalog-toc",
+              "formal": false,
+              "publicSearch": false
+            },
+            {
+              "title": "升官图",
+              "author": "陈白尘",
+              "death": 1994,
+              "pd": false,
+              "pdFrom": "2045-01-01",
+              "privateReady": false,
+              "privateNote": "沿用既有候选状态：in_copyright；本轮未核新全文或可审包。",
+              "privateEvidence": "DiaMotif/private/院校课程经典候选/院校课程经典候选.json",
+              "tocOrder": null,
+              "webCatalogOrder": 11,
+              "excerpt": "",
+              "printedText": true,
+              "listedOnly": false,
+              "guide": true,
+              "guideEvidence": "本书ISBN条目的公开网页目录逐行可见；未核原目录第2页",
+              "evidenceIds": [
+                "kongfz-8554384248",
+                "kongfz-8429434805",
+                "kongfz-10081850376"
+              ],
+              "inclusionConfidence": "public-isbn-catalog-toc",
+              "formal": false,
+              "publicSearch": false
+            },
+            {
+              "title": "龙须沟",
+              "author": "老舍",
+              "death": 1966,
+              "pd": true,
+              "pdFrom": "2017-01-01",
+              "privateReady": null,
+              "privateNote": "本轮仅目录候选；未核私有全文或可审包。",
+              "privateEvidence": null,
+              "tocOrder": null,
+              "webCatalogOrder": 12,
+              "excerpt": "",
+              "printedText": false,
+              "listedOnly": true,
+              "guide": true,
+              "guideEvidence": "本书ISBN条目的公开网页目录逐行可见；未核原目录第2页",
+              "evidenceIds": [
+                "kongfz-8554384248",
+                "kongfz-8429434805",
+                "kongfz-10081850376"
+              ],
+              "inclusionConfidence": "public-isbn-catalog-toc",
+              "formal": false,
+              "publicSearch": false
+            },
+            {
+              "title": "茶馆",
+              "author": "老舍",
+              "death": 1966,
+              "pd": true,
+              "pdFrom": "2017-01-01",
+              "privateReady": null,
+              "privateNote": "沿用既有候选状态：ABORTED_NO_VERIFIABLE_COMPLETE_EDITION；本轮未核新全文或可审包。",
+              "privateEvidence": "DiaMotif/private/院校课程经典候选/院校课程经典候选.json",
+              "tocOrder": null,
+              "webCatalogOrder": 13,
+              "excerpt": "",
+              "printedText": true,
+              "listedOnly": false,
+              "guide": true,
+              "guideEvidence": "本书ISBN条目的公开网页目录逐行可见；未核原目录第2页",
+              "evidenceIds": [
+                "kongfz-8554384248",
+                "kongfz-8429434805",
+                "kongfz-10081850376"
+              ],
+              "inclusionConfidence": "public-isbn-catalog-toc",
+              "formal": false,
+              "publicSearch": false
+            },
+            {
+              "title": "左邻右舍",
+              "author": "苏叔阳",
+              "death": 2019,
+              "tocOrder": null,
+              "excerpt": "",
+              "printedText": true,
+              "listedOnly": false,
+              "guide": true,
+              "guideEvidence": "本书ISBN条目的公开网页目录逐行可见；未核原目录第2页",
+              "evidenceIds": [
+                "newton",
+                "zuolin",
+                "csmu",
+                "kongfz-8554384248",
+                "kongfz-8429434805",
+                "kongfz-10081850376"
+              ],
+              "inclusionConfidence": "public-isbn-catalog-toc",
+              "privateReady": false,
+              "privateNote": "既有候选清单及本轮定向元数据核查未发现可审包；不声称已穷尽所有私有文件。",
+              "privateEvidence": null,
+              "pd": false,
+              "pdFrom": "2070-01-01",
+              "pdRule": "中国大陆自然人原作相关财产权：卒年+50年12月31日届满，次年1月1日起；仅据原作独著规则，不扩至教材导读、汇编、现代编校、演出录像。",
+              "formal": false,
+              "publicSearch": false,
+              "webCatalogOrder": 14
+            },
+            {
+              "title": "陈毅市长",
+              "author": "沙叶新",
+              "death": null,
+              "pd": null,
+              "pdFrom": null,
+              "privateReady": null,
+              "privateNote": "本轮仅目录候选；未核私有全文或可审包。",
+              "privateEvidence": null,
+              "tocOrder": null,
+              "webCatalogOrder": 15,
+              "excerpt": "",
+              "printedText": true,
+              "listedOnly": false,
+              "guide": true,
+              "guideEvidence": "本书ISBN条目的公开网页目录逐行可见；未核原目录第2页",
+              "evidenceIds": [
+                "kongfz-8554384248",
+                "kongfz-8429434805",
+                "kongfz-10081850376"
+              ],
+              "inclusionConfidence": "public-isbn-catalog-toc",
+              "formal": false,
+              "publicSearch": false
+            },
+            {
+              "title": "秦王李世民",
+              "author": "颜海平",
+              "death": null,
+              "tocOrder": null,
+              "excerpt": "",
+              "printedText": true,
+              "listedOnly": false,
+              "guide": true,
+              "guideEvidence": "本书ISBN条目的公开网页目录逐行可见；未核原目录第2页",
+              "evidenceIds": [
+                "qinwang",
+                "csmu",
+                "kongfz-8554384248",
+                "kongfz-8429434805",
+                "kongfz-10081850376"
+              ],
+              "privateReady": false,
+              "privateNote": "既有候选清单及本轮定向元数据核查未发现可审包；不声称已穷尽所有私有文件。",
+              "privateEvidence": null,
+              "pd": false,
+              "pdFrom": null,
+              "pdRule": "中国大陆自然人原作相关财产权：卒年+50年12月31日届满，次年1月1日起；仅据原作独著规则，不扩至教材导读、汇编、现代编校、演出录像。",
+              "formal": false,
+              "publicSearch": false,
+              "webCatalogOrder": 16,
+              "inclusionConfidence": "public-isbn-catalog-toc"
+            },
+            {
+              "title": "野人",
+              "author": "高行健",
+              "death": null,
+              "pd": null,
+              "pdFrom": null,
+              "privateReady": null,
+              "privateNote": "本轮仅目录候选；未核私有全文或可审包。",
+              "privateEvidence": null,
+              "tocOrder": null,
+              "webCatalogOrder": 17,
+              "excerpt": "",
+              "printedText": true,
+              "listedOnly": false,
+              "guide": true,
+              "guideEvidence": "本书ISBN条目的公开网页目录逐行可见；未核原目录第2页",
+              "evidenceIds": [
+                "kongfz-8554384248",
+                "kongfz-8429434805",
+                "kongfz-10081850376"
+              ],
+              "inclusionConfidence": "public-isbn-catalog-toc",
+              "formal": false,
+              "publicSearch": false
+            },
+            {
+              "title": "街上流行红裙子",
+              "author": "马中骏、贾鸿源",
+              "death": null,
+              "pd": null,
+              "pdFrom": null,
+              "privateReady": null,
+              "privateNote": "本轮仅目录候选；未核私有全文或可审包。",
+              "privateEvidence": null,
+              "tocOrder": null,
+              "webCatalogOrder": 18,
+              "excerpt": "",
+              "printedText": true,
+              "listedOnly": false,
+              "guide": true,
+              "guideEvidence": "本书ISBN条目的公开网页目录逐行可见；未核原目录第2页",
+              "evidenceIds": [
+                "kongfz-8554384248",
+                "kongfz-8429434805",
+                "kongfz-10081850376"
+              ],
+              "inclusionConfidence": "public-isbn-catalog-toc",
+              "formal": false,
+              "publicSearch": false,
+              "authorRaw": "马中逡 贾鸿源",
+              "authorNormalizationEvidence": "evidence/continue-author-normalization.json",
+              "excerptRaw": "《街上流行红裙子》《第一幕  第1、3节》"
+            },
+            {
+              "title": "红房间 白房间 黑房间",
+              "author": "马中骏、秦培春",
+              "death": null,
+              "pd": null,
+              "pdFrom": null,
+              "privateReady": null,
+              "privateNote": "本轮仅目录候选；未核私有全文或可审包。",
+              "privateEvidence": null,
+              "tocOrder": null,
+              "webCatalogOrder": 19,
+              "excerpt": "",
+              "printedText": true,
+              "listedOnly": false,
+              "guide": true,
+              "guideEvidence": "本书ISBN条目的公开网页目录逐行可见；未核原目录第2页",
+              "evidenceIds": [
+                "kongfz-8554384248",
+                "kongfz-8429434805",
+                "kongfz-10081850376"
+              ],
+              "inclusionConfidence": "public-isbn-catalog-toc",
+              "formal": false,
+              "publicSearch": false,
+              "titleAliases": [
+                "红房间·白房间·黑房间"
+              ]
+            },
+            {
+              "title": "狗儿爷涅槃",
+              "author": "刘锦云",
+              "death": null,
+              "pd": false,
+              "pdFrom": null,
+              "privateReady": false,
+              "privateNote": "沿用既有候选状态：in_copyright；本轮未核新全文或可审包。",
+              "privateEvidence": "DiaMotif/private/院校课程经典候选/院校课程经典候选.json",
+              "tocOrder": null,
+              "webCatalogOrder": 20,
+              "excerpt": "",
+              "printedText": true,
+              "listedOnly": false,
+              "guide": true,
+              "guideEvidence": "本书ISBN条目的公开网页目录逐行可见；未核原目录第2页",
+              "evidenceIds": [
+                "kongfz-8554384248",
+                "kongfz-8429434805",
+                "kongfz-10081850376"
+              ],
+              "inclusionConfidence": "public-isbn-catalog-toc",
+              "formal": false,
+              "publicSearch": false,
+              "authorAliases": [
+                "锦云"
+              ]
+            }
+          ],
+          "unknownSlots": [
+            {
+              "id": "TOC-UNKNOWN-01",
+              "status": "TOC_INCOMPLETE",
+              "author": null,
+              "title": null,
+              "tocOrder": null,
+              "note": "21减20的差额；实际位置未知。可能是网页目录漏项或馆藏摘要计数差异，现有证据不足以裁定，不生成假标题。",
+              "evidenceIds": [
+                "csmu",
+                "google",
+                "kongfz-8554384248",
+                "kongfz-8429434805",
+                "kongfz-10081850376"
+              ]
+            }
+          ],
+          "fourCell": {
+            "discovered": 1,
+            "read": 0,
+            "pendingReview": 0,
+            "formalPublicNew": 0
+          },
+          "fourCellLabels": [
+            "发现",
+            "已读",
+            "待审",
+            "正式公共新增"
+          ],
+          "fourCellUnit": "本书书卡；已读指完整书正文实读，待审指完整剧本校勘包；书目网页实读不改变这两格。",
+          "sourceTag": "陈国恩2004名作导读",
+          "packagePath": "[local-only]",
+          "checkedAt": "2026-11-02T05:17:36.148Z",
+          "formal": true,
+          "publicSearch": false,
+          "independentHumanReview": false,
+          "textCollationComplete": false,
+          "sources": [
+            {
+              "id": "douban",
+              "name": "豆瓣读书",
+              "url": "http[local-only]",
+              "checkedAt": "2026-11-02T05:02:40.127Z",
+              "result": "实读公开书目；展开后的目录本身止于《原野》，不是浏览器折叠问题。",
+              "evidence": "evidence/douban-catalog.html"
+            },
+            {
+              "id": "newton",
+              "name": "Newton 中文百科全书",
+              "url": "http[local-only]",
+              "checkedAt": "2026-11-02T05:02:40.127Z",
+              "result": "实读书目；目录与豆瓣相同，在《原野》处截断。相关词条引注《左邻右舍》及本书第293页。",
+              "evidence": "evidence/newton-catalog.html"
+            },
+            {
+              "id": "csmu",
+              "name": "中山醫學大學館藏",
+              "url": "http[local-only]",
+              "checkedAt": "2026-11-02T05:02:40.127Z",
+              "result": "实读馆藏000194530；武汉、2004、陈国恩、龙泉明总主编、21剧目及每剧附导读。人民币5.50为电子书馆藏记录字段，不取代纸本定价。",
+              "evidence": "evidence/csmu-catalog.html"
+            },
+            {
+              "id": "cinii",
+              "name": "CiNii / NII 联合目录",
+              "url": "http[local-only]",
+              "checkedAt": "2026-11-02T05:02:40.127Z",
+              "result": "实读BA6924234X：2004.8，武汉，3, 2, 459p，21cm，ISBN7535428525；列神户学院大学和新潟大学馆藏。",
+              "evidence": "evidence/cinii-catalog.html"
+            },
+            {
+              "id": "queshu",
+              "name": "缺书网",
+              "url": "htt[local-only]",
+              "checkedAt": "2026-11-02T05:02:40.127Z",
+              "result": "HTTP公开书目实读：2004.1、459页、22.00元及两种ISBN；HTTPS连接失败。",
+              "evidence": "evidence/queshu-http.html"
+            },
+            {
+              "id": "niigata",
+              "name": "新潟大学 OPAC",
+              "url": "http[local-only]",
+              "checkedAt": "2026-11-02T05:02:40.127Z",
+              "result": "直接访问HTTP403，停止；馆藏由CiNii旁证，索书号922.7//C46，登录号1300659699。",
+              "evidence": null
+            },
+            {
+              "id": "google",
+              "name": "Google Books",
+              "url": "http[local-only]",
+              "checkedAt": "2026-11-02T05:02:40.127Z",
+              "result": "只读公开元数据页：459页、2004、两种ISBN及21剧目摘要；无完整目录，不打开正文snippet或扫描。出版社被记成长江文化艺术出版社，与其他来源不一致。",
+              "evidence": "evidence/googlebooks-catalog.html"
+            },
+            {
+              "id": "dangdang",
+              "name": "当当自营书目",
+              "url": "http[local-only]",
+              "checkedAt": "2026-11-02T05:02:40.127Z",
+              "result": "实读书目与ISBN；页面标无商品详情，未提供目录；库存不作保证。",
+              "evidence": "evidence/dangdang-main-catalog.html"
+            },
+            {
+              "id": "dangdangSeller",
+              "name": "当当纸本商家入口",
+              "url": "http[local-only]",
+              "checkedAt": "2026-11-02T05:02:40.127Z",
+              "result": "实读同ISBN纸本商品页，2004年08月；无商品详情。商家划线价不采为原定价。",
+              "evidence": "evidence/dangdang1-catalog.html"
+            },
+            {
+              "id": "kongfz",
+              "name": "孔夫子 ISBN 检索",
+              "url": "http[local-only]",
+              "checkedAt": "2026-11-02T05:02:40.127Z",
+              "result": "仅取得JavaScript应用壳，未核到具体商品；只列检索入口，未声称有货。另测ISBN目录路径404。",
+              "evidence": "evidence/kongfz-catalog.html"
+            },
+            {
+              "id": "worldcat",
+              "name": "WorldCat ISBN 检索",
+              "url": "http[local-only]",
+              "checkedAt": "2026-11-02T05:02:40.127Z",
+              "result": "HTTP429后停止；搜索未找到可核本书OCLC记录，不编造OCLC号。",
+              "evidence": null
+            },
+            {
+              "id": "bookschina",
+              "name": "中图网",
+              "url": "http[local-only]",
+              "checkedAt": "2026-11-02T05:02:40.127Z",
+              "result": "从缺书网比价链接解析到本书路径；打开后进入用户登录页，停止。",
+              "evidence": null
+            },
+            {
+              "id": "apabi",
+              "name": "方正阿帕比 / 中华数字书苑",
+              "url": "http[local-only]",
+              "checkedAt": "2026-11-02T05:02:40.127Z",
+              "result": "中山醫馆藏所列电子书合法授权入口；当前跳转登录，未进入借阅、未下载阅读器或正文。",
+              "evidence": null
+            },
+            {
+              "id": "icourses",
+              "name": "爱课程课程线索",
+              "url": "http[local-only]",
+              "checkedAt": "2026-11-02T05:02:40.127Z",
+              "result": "用户提供的辅助教材线索；直接页面仅应用壳，未核出ISBN教材文字，不能当本轮已验证目录。",
+              "evidence": "evidence/icourses-catalog.html"
+            },
+            {
+              "id": "qinwang",
+              "name": "江苏作家网《钟山》大事记",
+              "url": "http[local-only]",
+              "checkedAt": "2026-11-02T05:02:40.127Z",
+              "result": "实读1981年条目：颜海平《秦王李世民》2004年收入本书；未提供本书目录次序或节选幕场。",
+              "evidence": "evidence/web-verified-claims.json"
+            },
+            {
+              "id": "zuolin",
+              "name": "Newton《左邻右舍》书目引注",
+              "url": "http[local-only]",
+              "checkedAt": "2026-11-02T05:02:40.127Z",
+              "result": "本书Newton页面的相关词条明确给出苏叔阳《左邻右舍》及本书2004年08月第1版第293页；目标词条只保留简介，缺引注展开。证据为二手书目引注，非原书目录核图。",
+              "evidence": "evidence/newton-catalog.html"
+            },
+            {
+              "id": "kongfz-8554384248",
+              "name": "孔夫子公开ISBN书目目录（商品8554384248）",
+              "url": "http[local-only]",
+              "checkedAt": "2026-11-02T05:17:36.148Z",
+              "result": "公开无需登录，书名、编者、ISBN及459页一致；目录至后记，去重20题。与其他孔网商品共享目录数据，不能当独立来源。",
+              "evidence": "evidence/continue-kong-8554384248.html"
+            },
+            {
+              "id": "kongfz-8429434805",
+              "name": "孔夫子公开ISBN书目目录（商品8429434805）",
+              "url": "http[local-only]",
+              "checkedAt": "2026-11-02T05:17:36.148Z",
+              "result": "公开无需登录，书名、编者、ISBN及459页一致；目录至后记，去重20题。与其他孔网商品共享目录数据，不能当独立来源。",
+              "evidence": "evidence/continue-kong-8429434805.html"
+            },
+            {
+              "id": "kongfz-10081850376",
+              "name": "孔夫子公开ISBN书目目录（商品10081850376）",
+              "url": "http[local-only]",
+              "checkedAt": "2026-11-02T05:17:36.148Z",
+              "result": "公开无需登录，书名、编者、ISBN及459页一致；目录至后记，去重20题。与其他孔网商品共享目录数据，不能当独立来源。",
+              "evidence": "evidence/continue-kong-10081850376.html"
+            },
+            {
+              "id": "kongfz-toc-photo",
+              "name": "孔夫子卖家原书目录第1页照片",
+              "url": "http[local-only]",
+              "parentUrl": "http[local-only]",
+              "checkedAt": "2026-11-02T05:17:36.148Z",
+              "result": "人工视觉读取目录，核8题及压迫存目；没有OCR剧本或导读正文。仅保存已识别为目录的照片。",
+              "evidence": "evidence/kongfz-8554384248-toc-page1.jpg"
+            },
+            {
+              "id": "kongfz-copyright-photo",
+              "name": "孔夫子卖家版权页照片",
+              "url": "http[local-only]",
+              "parentUrl": "http[local-only]",
+              "checkedAt": "2026-11-02T05:17:36.148Z",
+              "result": "2004年8月第1版、2004年8月第1次印刷，ISBN7-5354-2852-5，长江文艺出版社，定价22.00元。",
+              "evidence": "evidence/kongfz-8554384248-copyright.jpg"
+            },
+            {
+              "id": "google-preview",
+              "name": "Google Books frontcover公开预览入口",
+              "url": "http[local-only]",
+              "result": "web工具不可访问；本机fetch网络失败，没有取得预览目录。",
+              "checkedAt": "2026-11-02T05:17:36.148Z",
+              "evidence": "evidence/continue-source-log.json"
+            },
+            {
+              "id": "google-viewapi",
+              "name": "Google Books公开预览权限元数据",
+              "url": "http[local-only]",
+              "result": "本机fetch网络失败；没有取得目录或正文。",
+              "checkedAt": "2026-11-02T05:17:36.148Z",
+              "evidence": "evidence/continue-source-log.json"
+            },
+            {
+              "id": "google-books-api",
+              "name": "Google Books公开书目API",
+              "url": "http[local-only]",
+              "result": "本机fetch网络失败。",
+              "checkedAt": "2026-11-02T05:17:36.148Z",
+              "evidence": "evidence/continue-source-log.json"
+            },
+            {
+              "id": "google-tw",
+              "name": "Google Books台湾域预览入口",
+              "url": "http[local-only]",
+              "result": "本机fetch网络失败。",
+              "checkedAt": "2026-11-02T05:17:36.148Z",
+              "evidence": "evidence/continue-source-log.json"
+            },
+            {
+              "id": "google-hk",
+              "name": "Google Books香港域预览入口",
+              "url": "http[local-only]",
+              "result": "本机fetch网络失败。",
+              "checkedAt": "2026-11-02T05:17:36.148Z",
+              "evidence": "evidence/continue-source-log.json"
+            },
+            {
+              "id": "cinii-recheck",
+              "name": "CiNii书目复查",
+              "url": "http[local-only]",
+              "result": "本轮web不可访问、本机fetch失败；沿用原包书目，不声称本轮取得新目录。",
+              "checkedAt": "2026-11-02T05:17:36.148Z",
+              "evidence": "evidence/continue-source-log.json"
+            },
+            {
+              "id": "jendow-recheck",
+              "name": "Jendow目录复查",
+              "url": "http[local-only]",
+              "result": "本轮web不可访问、本机fetch失败。",
+              "checkedAt": "2026-11-02T05:17:36.148Z",
+              "evidence": "evidence/continue-source-log.json"
+            },
+            {
+              "id": "knowcat-recheck",
+              "name": "知猫公开检索入口",
+              "url": "http[local-only]",
+              "result": "超时／网络失败；定向搜索未得本书新的可核收录证据，未采集长篇节选。",
+              "checkedAt": "2026-11-02T05:17:36.148Z",
+              "evidence": "evidence/continue-source-log.json"
+            },
+            {
+              "id": "uibe-search",
+              "name": "对外经贸大学OPAC线索",
+              "url": "http[local-only]",
+              "result": "检索摘要只显示书名、编者与2004.8；原页不可访问，没有取得详细目录。",
+              "checkedAt": "2026-11-02T05:17:36.148Z",
+              "evidence": "evidence/continue-source-log.json"
+            },
+            {
+              "id": "bookschina-recheck",
+              "name": "中图网目录复查",
+              "url": "http[local-only]",
+              "result": "跳转登录页，停止。",
+              "checkedAt": "2026-11-02T05:17:36.148Z",
+              "evidence": "evidence/continue-source-log.json"
+            },
+            {
+              "id": "douban-recheck",
+              "name": "豆瓣公开书目复查",
+              "url": "http[local-only]",
+              "result": "本机HTTP200，展开目录仍止于原野，无新题名。",
+              "checkedAt": "2026-11-02T05:17:36.148Z",
+              "evidence": "evidence/continue-source-log.json"
+            },
+            {
+              "id": "newton-recheck",
+              "name": "Newton公开目录复查",
+              "url": "http[local-only]",
+              "result": "本机HTTP200，目录仍止于原野；只保留目录书目摘录。",
+              "checkedAt": "2026-11-02T05:17:36.148Z",
+              "evidence": "evidence/continue-source-log.json"
+            }
+          ],
+          "tocContinuation": {
+            "checkedAt": "2026-11-02T05:17:36.148Z",
+            "before": 9,
+            "identified": 20,
+            "expected": 21,
+            "newlyConfirmed": [
+              "北京人",
+              "上海屋檐下",
+              "屈原",
+              "升官图",
+              "龙须沟",
+              "茶馆",
+              "陈毅市长",
+              "野人",
+              "街上流行红裙子",
+              "红房间 白房间 黑房间",
+              "狗儿爷涅槃"
+            ],
+            "stillMissing": 1,
+            "stopReason": "本轮可核公开来源已查；可读目录只有20题，原目录第2页未得。最后孔网商品请求返回503访问次数上限，停止该站后续请求，不绕过限制。",
+            "remainingQuestions": [
+              "未知1题或摘要计数差异，需独立目录证据裁定",
+              "第9项以后的原书绝对目录序号及页码未核",
+              "马中逡／马中骏原书字形未核，选段错括号按范围记录"
+            ],
+            "fulltextRefused": true,
+            "formal": false,
+            "publicSearch": false,
+            "fourCell": {
+              "discovered": 1,
+              "read": 0,
+              "pendingReview": 0,
+              "formalPublicNew": 0
+            }
+          },
+          "reviewStatus": "OWNER_APPROVED",
+          "ownerApproval": {
+            "batchId": "owner-approved-review-20261115",
+            "reviewedAt": "2026-11-15",
+            "locator": "所有者2026-11-15审阅19项后明确表示「我觉得没问题 进行上传」；现存疑读原样保留，不是独立学术校定本。"
+          },
+          "publicationScope": "metadata-only",
+          "publicCardId": "owner-review-20261115-chen-guoen-huaju-mingzuodaodu"
+        },
+        "legal-entries.md": "",
+        "toc.md": ""
+      },
+      "tocStatus": "TOC_CONTINUED_INCOMPLETE",
+      "tocIdentifiedWorks": 20,
+      "tocExpectedWorks": 21
+    },
+    {
+      "id": "owner-review-20261115-zhongguo-dabaike-yingshixue-3rd",
+      "title": "中国大百科全书·影视学（第三版）",
+      "rights": "metadata-only",
+      "sourcePaths": [
+        "",
+        "",
+        ""
+      ],
+      "records": {
+        "metadata.json": {
+          "schemaVersion": 1,
+          "packageId": "zhongguo-dabaike-yingshixue-3rd",
+          "title": "中国大百科全书·影视学",
+          "edition": "第三版",
+          "isbn13": "9787520212854",
+          "isbnDisplay": "978-7-5202-1285-4",
+          "publisher": "中国大百科全书出版社",
+          "publicationPlace": "北京",
+          "publicationDate": "2022-12",
+          "publicationDatePrecision": "month",
+          "chiefEditor": "丁亚平",
+          "corporateAuthors": [
+            "中国大百科全书总编辑委员会",
+            "中国大百科全书（第3版）影视学编辑委员会"
+          ],
+          "bibliographySources": [
+            "opac",
+            "cinii",
+            "series",
+            "launch"
+          ],
+          "extent": {
+            "catalogueStatement": "V, 36, 706p",
+            "romanPreliminaryPages": 5,
+            "separatelyNumberedPages": 36,
+            "mainPaginationPages": 706,
+            "arithmeticLeafPageTotal": 747,
+            "totalNote": "747仅为分段页码算术和，不是核图扫描页数；各前置段落名称未核",
+            "heightCm": 30,
+            "illustrations": true,
+            "portraits": true,
+            "chronologyPages": "597-628"
+          },
+          "price": {
+            "listPriceCNY": null,
+            "listPriceStatus": "封底定价未核",
+            "observedCampaignPriceCNY": 578,
+            "sourceId": "purchase",
+            "note": "京东专区可见报价；不等于封底定价、可下单库存或本机实时结算价"
+          },
+          "reportedScale": {
+            "approxEntries": 1800,
+            "approxChineseCharacters": 2210000,
+            "source": "用户提供的优先核验线索",
+            "independentlyVerified": false,
+            "note": "未找到可核单卷产品页／版权页，不能把这两个数写成实采或已核总量"
+          },
+          "editorialBoard": {
+            "complete": false,
+            "historicalEvidenceYear": 2021,
+            "sourceIds": [
+              "meeting",
+              "mct"
+            ],
+            "chiefEditor": "丁亚平",
+            "deputyEditors": [
+              "尹鸿",
+              "赵卫防"
+            ],
+            "advisor": "章柏青",
+            "namedCommitteeMember": "祝晓风",
+            "branchesMentioned": [
+              {
+                "name": "外国影视",
+                "chiefEditor": "秦喜清",
+                "deputyEditors": [
+                  "张慧瑜"
+                ]
+              },
+              {
+                "name": "影视声音",
+                "chiefEditor": "姚国强",
+                "deputyEditors": []
+              },
+              {
+                "name": "纪录片科教片",
+                "chiefEditor": "刘乃康",
+                "deputyEditors": [
+                  "赵远"
+                ]
+              },
+              {
+                "name": "影视戏曲",
+                "chiefEditor": "高小健",
+                "deputyEditors": []
+              },
+              {
+                "name": "影视编剧",
+                "chiefEditor": "张智华",
+                "deputyEditors": [
+                  "胡晋",
+                  "王乙涵"
+                ]
+              },
+              {
+                "name": "影视表演",
+                "chiefEditor": "许婧",
+                "deputyEditors": [
+                  "孙萌"
+                ]
+              },
+              {
+                "name": "影视导演",
+                "chiefEditor": "孙承健",
+                "deputyEditors": []
+              },
+              {
+                "name": "中国影视（含港澳台）",
+                "chiefEditor": null,
+                "deputyEditors": [
+                  "储双月",
+                  "徐建华"
+                ]
+              },
+              {
+                "name": "影视数字媒体",
+                "chiefEditor": null,
+                "deputyEditors": [
+                  "类成云"
+                ]
+              },
+              {
+                "name": "影视产业",
+                "chiefEditor": null,
+                "deputyEditors": [
+                  "支菲娜"
+                ]
+              },
+              {
+                "name": "影视技术",
+                "chiefEditor": null,
+                "deputyEditors": [
+                  "徐智鹏"
+                ]
+              },
+              {
+                "name": "影视美术摄影",
+                "chiefEditor": null,
+                "deputyEditors": [
+                  "宋东葵",
+                  "王真"
+                ]
+              }
+            ],
+            "note": "会议报道所列角色；未取得2022纸书完整编委会名单，不将参会者补成完整版权页名单"
+          },
+          "editionIdentification": {
+            "conclusion": "封面题名“影视学”对应第三版分册品牌，按第三版影视学卷建立本包；不与第一版《电影》或《戏曲 曲艺》等旧卷合并。",
+            "coverDescriptionFromUser": "深蓝皮纹，金色回纹边框，烫金“中国大百科全书”“影视学”“中国大百科全书出版社”",
+            "coverEvidence": "本轮仅收到用户文字描述，未获得可供独立查看的照片文件；没有假称已目验封面或版权页",
+            "support": [
+              "series",
+              "opac",
+              "launch"
+            ],
+            "possibleConfusionWithOlderVolumes": true,
+            "confusionReason": "旧卷也使用中国大百科全书品牌和装帧；辨识以影视学题名、第三版分卷书目与本卷ISBN为准",
+            "physicalCopyIsbnChecked": false
+          },
+          "formal": true,
+          "publicSearch": false,
+          "trainingUse": false,
+          "humanValidation": false,
+          "captureStatus": "bibliography_and_news_outline_complete_for_verified_sources; entry_index_blocked_pending_rights",
+          "counts": {
+            "entriesIndexed": 0,
+            "cardsSeeded": 0,
+            "entryBodiesCaptured": 0,
+            "bookFulltextsCaptured": 0,
+            "licensedSampleExcerptsCaptured": 0,
+            "newsBranchesRecorded": 12,
+            "temporaryFilmHeaderCandidatesDiscarded": 125
+          },
+          "classification": {
+            "kind": "2021会议报道分支大纲",
+            "sourceIds": [
+              "meeting"
+            ],
+            "branchesRecorded": 12,
+            "completePrintToc": false,
+            "completeOnlineTree": false,
+            "note": "不是纸本分类目录复刻；不据网络版的后续更新推断纸本收录关系"
+          },
+          "legalScope": {
+            "bookInCopyright": true,
+            "unlicensedPdfDownloaded": false,
+            "ocrPerformed": false,
+            "entryTextRetained": false,
+            "unauthorizedWebsiteTitleDatasetRetained": false,
+            "licensedSampleFound": false,
+            "permissionNeeded": [
+              "官方网络版目录与题名的批量提取、存储及AI相关用途",
+              "受保护条目正文的复制与再利用"
+            ],
+            "rightsSourceId": "rights",
+            "rightsDecision": "发现官方限制声明后，停止官方目录采集并删除本轮临时候选数据；不以公开可见、私有存储或formal=false替代许可",
+            "permissionContact": {
+              "telephone": "010-88390786",
+              "email": "support@bkzx.cn",
+              "contacted": false
+            }
+          },
+          "onlineAccess": {
+            "free": "官方公告非付费用户每日可查询3个条目；未登录可见站点入口及部分题名，不等于允许批量抓取或用于AI",
+            "gated": "更多全文需个人会员或机构使用权益；分类API匿名返回401，本轮停止此接口",
+            "effectivePolicySince": "2025-11",
+            "sourceIds": [
+              "online",
+              "rights"
+            ],
+            "titleIndexAuthorized": false
+          },
+          "gaps": [
+            "封底定价未核",
+            "约1800条／221万字尚无独立单卷证据",
+            "纸本完整分类目录及逐条题名未取得",
+            "纸书完整编委会名单未取得",
+            "出版社单卷产品页未取得",
+            "未获官网批量题名及AI用途书面许可"
+          ],
+          "reportPrefix": {
+            "bytes": 513266,
+            "sha256": "9DBDD957BC473C6FFEDBC625D25DFBCE22A69B2B12B673DF176FEF52F5481542",
+            "backup": "follow-up/intake-pd-full-report-prefix.bin"
+          },
+          "sources": [
+            {
+              "id": "opac",
+              "title": "京都产业大学图书馆单卷书目 BB01078705",
+              "url": "http[local-only]",
+              "access": "free_metadata; gated_borrowing",
+              "verification": "live_http_200",
+              "supports": [
+                "ISBN",
+                "2022.12",
+                "V, 36, 706p",
+                "30cm",
+                "大事年表597-628",
+                "编者署名",
+                "参考书馆藏"
+              ],
+              "checkedOn": "2026-11-02"
+            },
+            {
+              "id": "cinii",
+              "title": "CiNii Books 单卷书目 BD18222813",
+              "url": "http[local-only]",
+              "access": "free_metadata",
+              "verification": "live_http_200_with_python",
+              "supports": [
+                "ISBN",
+                "出版年月",
+                "页数结构",
+                "馆藏链接"
+              ],
+              "checkedOn": "2026-11-02"
+            },
+            {
+              "id": "series",
+              "title": "CiNii Books 第三版丛书记录 BD18221322",
+              "url": "http[local-only]",
+              "access": "free_metadata",
+              "verification": "live_http_200_with_python",
+              "supports": [
+                "第3版",
+                "影视学为第三版分卷"
+              ],
+              "checkedOn": "2026-11-02"
+            },
+            {
+              "id": "launch",
+              "title": "中国全民阅读网：第三版纸质版首批图书亮相",
+              "url": "http[local-only]",
+              "access": "free_news",
+              "verification": "web_read",
+              "supports": [
+                "影视学为第三版纸质分卷",
+                "主编丁亚平",
+                "2024-01发布活动不是出版年月"
+              ],
+              "checkedOn": "2026-11-02"
+            },
+            {
+              "id": "meeting",
+              "title": "中国社会科学网：第三版影视学科工作会议",
+              "url": "http[local-only]",
+              "access": "free_news",
+              "verification": "web_read",
+              "supports": [
+                "2021年编纂人员角色",
+                "12个被点名的分支名称；不是完整目录"
+              ],
+              "checkedOn": "2026-11-02"
+            },
+            {
+              "id": "mct",
+              "title": "文化和旅游部／中国艺术研究院：影视学科工作会议",
+              "url": "http[local-only]",
+              "access": "free_news",
+              "verification": "web_read",
+              "supports": [
+                "2021-03-31会议",
+                "第三版影视学科",
+                "顾问章柏青"
+              ],
+              "checkedOn": "2026-11-02"
+            },
+            {
+              "id": "online",
+              "title": "中国百科网／第三版官方网络版",
+              "url": "http[local-only]",
+              "access": "free_limited_3_entries_per_day; gated_extended_fulltext",
+              "verification": "live_http_200_and_web_read",
+              "supports": [
+                "2025-11起分级会员",
+                "非付费每日3条",
+                "机构授权",
+                "官方纸书购买入口"
+              ],
+              "checkedOn": "2026-11-02"
+            },
+            {
+              "id": "rights",
+              "title": "中国百科网版权声明",
+              "url": "http[local-only]",
+              "access": "free_notice; reuse_requires_permission",
+              "verification": "web_read",
+              "supports": [
+                "限制未经书面许可的抓取存储及AI用途",
+                "授权联络入口"
+              ],
+              "checkedOn": "2026-11-02"
+            },
+            {
+              "id": "purchase",
+              "title": "由中国百科网链接的京东第三版纸书专区",
+              "url": "http[local-only]",
+              "access": "free_listing; gated_paid_purchase",
+              "verification": "web_read; direct_python_page_did_not_expose_product_data",
+              "supports": [
+                "列有中国大百科全书（第三版）影视学",
+                "页面标价578元，非已核封底定价"
+              ],
+              "checkedOn": "2026-11-02"
+            },
+            {
+              "id": "publisher",
+              "title": "中国大百科全书出版社官网候选入口",
+              "url": "http[local-only]",
+              "access": "unverified_connection_failure",
+              "verification": "web_timeout; python_ssl_eof",
+              "supports": [
+                "只保留访问受阻记录；未取得单卷出版社产品页"
+              ],
+              "checkedOn": "2026-11-02"
+            },
+            {
+              "id": "legacy",
+              "title": "中国大百科全书第一版／第二版数据库",
+              "url": "http[local-only]",
+              "access": "free_catalogue; fulltext_access_not_tested",
+              "verification": "web_search_discovery",
+              "supports": [
+                "旧版数据库与第三版网络版分开",
+                "旧卷名电影、戏曲曲艺不能混入第三版影视学"
+              ],
+              "checkedOn": "2026-11-02"
+            }
+          ],
+          "createdOn": "2026-11-02",
+          "reviewStatus": "OWNER_APPROVED",
+          "ownerApproval": {
+            "batchId": "owner-approved-review-20261115",
+            "reviewedAt": "2026-11-15",
+            "locator": "所有者2026-11-15审阅19项后明确表示「我觉得没问题 进行上传」；现存疑读原样保留，不是独立学术校定本。"
+          },
+          "publicationScope": "metadata-only",
+          "publicCardId": "owner-review-20261115-zhongguo-dabaike-yingshixue-3rd"
+        },
+        "legal-entries.md": "",
+        "classification-toc.md": ""
+      }
+    }
+  ],
+  "searchResources": [
+    {
+      "id": "pd-script-20261115-xf-s02-lanzhiyuzhongqing",
+      "title": "兰芝与仲卿",
+      "author": "熊佛西",
+      "aliases": [
+        "兰芝与仲卿",
+        "蘭芝與仲卿",
+        "熊佛西《兰芝与仲卿》"
+      ],
+      "publicSearch": false,
+      "reviewStatus": "OWNER_APPROVED",
+      "category": "scripts",
+      "topics": [
+        "兰芝与仲卿",
+        "蘭芝與仲卿",
+        "熊佛西《兰芝与仲卿》",
+        "熊佛西"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "熊佛西《兰芝与仲卿》完整核审稿；2026-11-15所有者批准剩余1处疑点原样公开，保留〔〕标记；未经独立人工复审，不是独立学术校定本。",
+      "organization": "熊佛西",
+      "url": "/api/diamotif/script-text/pd-script-20261115-xf-s02-lanzhiyuzhongqing",
+      "verifiedAt": "2026-11-15",
+      "access": "public",
+      "rights": "public-domain",
+      "recordType": "resource",
+      "status": "verified",
+      "contentRegion": "mainland",
+      "theatreEvidence": "戏剧完整剧本；熊佛西《兰芝与仲卿》；现有繁简核审稿，保留全部疑点。",
+      "ownerApproval": {
+        "batchId": "owner-approved-review-20261115",
+        "reviewedAt": "2026-11-15",
+        "locator": "所有者2026-11-15审阅19项后明确表示「我觉得没问题 进行上传」；现存疑读原样保留，不是独立学术校定本。"
+      },
+      "sourceRefs": [
+        {
+          "title": "熊佛西《兰芝与仲卿》底本及核审记录",
+          "locator": "XF-S02-LanzhiYuZhongqing；SHA256 bbffc9066ecf5ffe0fe18aad18d3a7565676db47163b0e389e84c80ec8cb7cc2"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "熊佛西:兰芝与仲卿",
+        "versionKey": "XF-S02-LanzhiYuZhongqing",
+        "author": "熊佛西",
+        "language": "zh-Hans",
+        "edition": "单一底本核审稿 XF-S02-LanzhiYuZhongqing",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "pd-script-20261115-ys-s01-tadetianshi",
+      "title": "他的天使",
+      "author": "杨骚",
+      "aliases": [
+        "他的天使",
+        "杨骚《他的天使》"
+      ],
+      "publicSearch": false,
+      "reviewStatus": "OWNER_APPROVED",
+      "category": "scripts",
+      "topics": [
+        "他的天使",
+        "杨骚《他的天使》",
+        "杨骚"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "杨骚《他的天使》完整核审稿；2026-11-15所有者批准剩余22处疑点原样公开，保留〔〕标记；未经独立人工复审，不是独立学术校定本。",
+      "organization": "杨骚",
+      "url": "/api/diamotif/script-text/pd-script-20261115-ys-s01-tadetianshi",
+      "verifiedAt": "2026-11-15",
+      "access": "public",
+      "rights": "public-domain",
+      "recordType": "resource",
+      "status": "verified",
+      "contentRegion": "mainland",
+      "theatreEvidence": "戏剧完整剧本；杨骚《他的天使》；现有繁简核审稿，保留全部疑点。",
+      "ownerApproval": {
+        "batchId": "owner-approved-review-20261115",
+        "reviewedAt": "2026-11-15",
+        "locator": "所有者2026-11-15审阅19项后明确表示「我觉得没问题 进行上传」；现存疑读原样保留，不是独立学术校定本。"
+      },
+      "sourceRefs": [
+        {
+          "title": "杨骚《他的天使》底本及核审记录",
+          "locator": "YS-S01-TadeTianshi；SHA256 28ca39f033dfeeb7857885596054ccb1d60d6cd490a7222ca50f0e306a593b32"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "杨骚:他的天使",
+        "versionKey": "YS-S01-TadeTianshi",
+        "author": "杨骚",
+        "language": "zh-Hans",
+        "edition": "单一底本核审稿 YS-S01-TadeTianshi",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "pd-script-20261115-wdq-s01-yangguifeizhisi",
+      "title": "杨贵妃之死",
+      "author": "王独清",
+      "aliases": [
+        "杨贵妃之死",
+        "楊貴妃之死",
+        "王独清《杨贵妃之死》"
+      ],
+      "publicSearch": false,
+      "reviewStatus": "OWNER_APPROVED",
+      "category": "scripts",
+      "topics": [
+        "杨贵妃之死",
+        "楊貴妃之死",
+        "王独清《杨贵妃之死》",
+        "王独清"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "王独清《杨贵妃之死》完整核审稿；2026-11-15所有者批准剩余12处疑点原样公开，保留〔〕标记；未经独立人工复审，不是独立学术校定本。",
+      "organization": "王独清",
+      "url": "/api/diamotif/script-text/pd-script-20261115-wdq-s01-yangguifeizhisi",
+      "verifiedAt": "2026-11-15",
+      "access": "public",
+      "rights": "public-domain",
+      "recordType": "resource",
+      "status": "verified",
+      "contentRegion": "mainland",
+      "theatreEvidence": "戏剧完整剧本；王独清《杨贵妃之死》；现有繁简核审稿，保留全部疑点。",
+      "ownerApproval": {
+        "batchId": "owner-approved-review-20261115",
+        "reviewedAt": "2026-11-15",
+        "locator": "所有者2026-11-15审阅19项后明确表示「我觉得没问题 进行上传」；现存疑读原样保留，不是独立学术校定本。"
+      },
+      "sourceRefs": [
+        {
+          "title": "王独清《杨贵妃之死》底本及核审记录",
+          "locator": "WDQ-S01-YangguifeiZhiSi；SHA256 527deb15d0b4e1e8f810e3e57b159d9809cd4a79333e50e0110d868f5f8947c0"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "王独清:杨贵妃之死",
+        "versionKey": "WDQ-S01-YangguifeiZhiSi",
+        "author": "王独清",
+        "language": "zh-Hans",
+        "edition": "单一底本核审稿 WDQ-S01-YangguifeiZhiSi",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "owner-review-20261115-chen-guoen-huaju-mingzuodaodu",
+      "title": "中国现代话剧名作导读",
+      "author": "陈国恩",
+      "aliases": [
+        "名作导读",
+        "陈国恩",
+        "中国现代话剧名作导读"
+      ],
+      "publicSearch": false,
+      "reviewStatus": "OWNER_APPROVED",
+      "category": "knowledge",
+      "topics": [
+        "名作导读",
+        "陈国恩",
+        "中国现代话剧名作导读",
+        "陈国恩"
+      ],
+      "summary": "陈国恩主编，长江文艺出版社，2004年。仅书目、公开目录与合法入口，全文拒收。TOC_CONTINUED_INCOMPLETE：20/21，仍缺1题，未取得原目录第2页；不含书内正文或剧本选段。",
+      "organization": "长江文艺出版社",
+      "url": "http[local-only]",
+      "verifiedAt": "2026-11-15",
+      "access": "public",
+      "rights": "metadata-only",
+      "recordType": "bibliography",
+      "status": "verified",
+      "contentRegion": "mainland",
+      "theatreEvidence": "戏剧与影视专业参考书目；陈国恩主编，长江文艺出版社，2004年。仅书目、公开目录与合法入口，全文拒收。TOC_CONTINUED_INCOMPLETE：20/21，仍缺1题，未取得原目录第2页；不含书内正文或剧本选段。",
+      "ownerApproval": {
+        "batchId": "owner-approved-review-20261115",
+        "reviewedAt": "2026-11-15",
+        "locator": "所有者2026-11-15审阅19项后明确表示「我觉得没问题 进行上传」；现存疑读原样保留，不是独立学术校定本。"
+      },
+      "sourceRefs": [
+        {
+          "title": "中国现代话剧名作导读书目及合法入口",
+          "url": "http[local-only]",
+          "locator": "来源包 DiaMotif/private/intake-books-20261102/chen-guoen-huaju-mingzuodaodu；仅元数据与目录，未收正文。"
+        }
+      ]
+    },
+    {
+      "id": "owner-review-20261115-zhongguo-dabaike-yingshixue-3rd",
+      "title": "中国大百科全书·影视学（第三版）",
+      "author": "丁亚平",
+      "aliases": [
+        "影视学",
+        "中国大百科全书·影视学",
+        "第三版",
+        "中国大百科全书第三版影视学"
+      ],
+      "publicSearch": false,
+      "reviewStatus": "OWNER_APPROVED",
+      "category": "knowledge",
+      "topics": [
+        "影视学",
+        "中国大百科全书·影视学",
+        "第三版",
+        "中国大百科全书第三版影视学",
+        "丁亚平"
+      ],
+      "summary": "丁亚平主编，中国大百科全书出版社，第三版影视学分卷。仅书目元数据、部分分类大纲及合法入口；不是整部百科全书，不含书体、条目正文或条目题名数据集。分类来自会议报道，非完整纸本目录。",
+      "organization": "中国大百科全书出版社",
+      "url": "http[local-only]",
+      "verifiedAt": "2026-11-15",
+      "access": "public",
+      "rights": "metadata-only",
+      "recordType": "bibliography",
+      "status": "verified",
+      "contentRegion": "mainland",
+      "theatreEvidence": "戏剧与影视专业参考书目；丁亚平主编，中国大百科全书出版社，第三版影视学分卷。仅书目元数据、部分分类大纲及合法入口；不是整部百科全书，不含书体、条目正文或条目题名数据集。分类来自会议报道，非完整纸本目录。",
+      "ownerApproval": {
+        "batchId": "owner-approved-review-20261115",
+        "reviewedAt": "2026-11-15",
+        "locator": "所有者2026-11-15审阅19项后明确表示「我觉得没问题 进行上传」；现存疑读原样保留，不是独立学术校定本。"
+      },
+      "sourceRefs": [
+        {
+          "title": "中国大百科全书·影视学（第三版）书目及合法入口",
+          "url": "http[local-only]",
+          "locator": "来源包 DiaMotif/private/intake-books-20261102/zhongguo-dabaike-yingshixue-3rd；仅元数据与目录，未收正文。"
+        }
+      ]
+    }
+  ]
+}

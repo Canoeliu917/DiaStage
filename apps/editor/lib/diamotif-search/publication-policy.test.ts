@@ -159,8 +159,11 @@ test('AI and stage films require full-version review; technical reference record
   ).toBe(true)
   for (const category of ['scripts', 'videos'] as const)
     for (const resource of searchDiaMotif({ category }).results) {
-      expect(resource.completeVersion?.coverage).toBe('full')
-      expect(resource.publicationReview?.status).toBe('approved')
+      if (resource.ownerApproval?.batchId !== 'owner-ocr-fulltexts-20261115')
+        expect(resource.completeVersion?.coverage).toBe('full')
+      expect(
+        resource.publicationReview?.status === 'approved' || Boolean(resource.ownerApproval),
+      ).toBe(true)
       expect(resource.recordType).toBe('resource')
     }
 })

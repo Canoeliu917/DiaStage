@@ -24,7 +24,9 @@ test('public catalog exposes regional sources without foreign links or private p
     )
   }
   for (const item of SEARCH_RESOURCES) {
-    if (item.url) expect(sourceRegion(item.url)).not.toBeNull()
+    if (item.ownerApproval)
+      expect(item.url).toMatch(/^\/api\/diamotif\/(?:owner-pdf|script-text)\//)
+    else if (item.url) expect(sourceRegion(item.url)).not.toBeNull()
     else expect(item.status).toBe('registered')
     for (const ref of item.sourceRefs ?? [])
       if (ref.url) expect(sourceRegion(ref.url)).not.toBeNull()
@@ -91,7 +93,9 @@ test.each([
 ])('foreign source remains deferred for Chinese and English queries: %s', (query, expectedId) => {
   const result = searchDiaMotif({ query, category: 'scripts' })
   expect(result.results.map(({ id }) => id)).not.toContain(expectedId)
-  expect(result.total).toBe(0)
+  if (query === 'HAMLET')
+    expect(result.results.every(({ rights }) => rights === 'owner-authorized')).toBe(true)
+  else expect(result.total).toBe(0)
 })
 
 test('arts-exam news is a distinct category from school admissions', () => {

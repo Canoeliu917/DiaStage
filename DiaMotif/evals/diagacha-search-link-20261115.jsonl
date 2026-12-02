@@ -1,0 +1,12 @@
+{"id":"dg-01","query":"间离术","category":"knowledge","hit":"htk-20261108-directing-theory","source":"synthetic_regression_from_user_constraints","boundary":"已审课程案例可作知识出处，非完整词典定义"}
+{"id":"dg-02","query":"李香君","category":"scripts","hit":"pd-script-20261108-ths-s01-taohuashan","source":"synthetic_regression_from_user_constraints","boundary":"姓名取自对应公开正文"}
+{"id":"dg-03","query":"雷雨 繁漪","category":"scripts","empty":true,"source":"synthetic_regression_from_user_constraints","boundary":"父剧元数据不能冒充人物详细出处"}
+{"id":"dg-04","query":"原野 焦母","category":"scripts","empty":true,"source":"synthetic_regression_from_user_constraints","boundary":"不能串到兰芝与仲卿同名人物"}
+{"id":"dg-05","query":"请帮我查一下间离术是什么","category":"knowledge","hit":"htk-20261108-directing-theory","source":"synthetic_regression_from_user_constraints","boundary":"礼貌改写保留同一检索实体"}
+{"id":"dg-06","query":"关汉卿","category":"knowledge","hit":"htc-20261108-guanhanqing","source":"synthetic_regression_from_user_constraints","boundary":"田汉话剧仅现有书目；不混同作者关汉卿的窦娥冤"}
+{"id":"dg-07","query":"关汉卿","category":"scripts","empty":true,"source":"synthetic_regression_from_user_constraints","boundary":"已知作者歧义不绕过作品全文禁令"}
+{"id":"dg-08","query":"赵氏孤儿","category":"scripts","empty":true,"source":"synthetic_regression_from_user_constraints","boundary":"纪君祥原作不以金海曙改编替代"}
+{"id":"dg-09","query":"周公馆","category":"knowledge","empty":true,"source":"synthetic_regression_from_user_constraints","boundary":"未审空间正文和私有PDF不得补公开索引"}
+{"id":"dg-10","query":"西厢记","category":"scripts","empty":true,"source":"synthetic_regression_from_user_constraints","boundary":"FIRSTPASS_PARTIAL仍不公开"}
+{"id":"dg-11","query":"间离效果","category":"knowledge","hit":"htk-20261108-directing-theory","source":"synthetic_regression_from_user_constraints","boundary":"有来源的检索别名；不泛化到陌生化"}
+{"id":"dg-12","query":"桃花扇 李香君","category":"scripts","hit":"pd-script-20261108-ths-s01-taohuashan","source":"synthetic_regression_from_user_constraints","boundary":"剧名与人物组合必须指向同一正文"}

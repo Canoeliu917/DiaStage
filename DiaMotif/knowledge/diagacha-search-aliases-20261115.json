@@ -1,0 +1,26 @@
+[
+  {
+    "resourceId": "htk-20261108-directing-theory",
+    "aliases": ["间离术", "间离效果", "写意戏剧"],
+    "evidence": {
+      "source": "https://dy.sta.edu.cn/ec/7f/c891a126079/page.htm",
+      "locator": "2026-05-15课程报道；理论研习段及本科作品《我的父亲》段。原页说明写意、创作距离与布莱希特间离思想，并以独白、多媒体、开放式结尾为创作实例。2026-11-15复核；沿用已公开课程案例，不作为完整流派定义，不扩大到一般陌生化概念，不摘录其他训练段。"
+    }
+  },
+  {
+    "resourceId": "pd-script-20261108-ths-s01-taohuashan",
+    "aliases": ["李香君", "侯方域", "媚香楼"],
+    "evidence": {
+      "source": "/api/diamotif/script-text/pd-script-20261108-ths-s01-taohuashan",
+      "locator": "既有已公开正文：李香君见scan035/印13/第二出传歌；侯方域见scan045/印23/第五出访翠；媚香楼见scan033/印11/第二出传歌。仅补同一作品的人物及空间检索名称，不改正文或疑读。"
+    }
+  },
+  {
+    "resourceId": "pd-script-20261108-ghq-s01-doueyuan",
+    "aliases": ["窦娥"],
+    "evidence": {
+      "source": "/api/diamotif/script-text/pd-script-20261108-ghq-s01-doueyuan",
+      "locator": "既有已公开正文楔子及各折角色台词；扫描189起/印179起。仅补同一作品的人物检索名称，不改正文，不为田汉话剧《关汉卿》提供替代命中。"
+    }
+  }
+]

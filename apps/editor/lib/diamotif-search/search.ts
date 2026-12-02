@@ -1,5 +1,15 @@
 import { z } from 'zod'
+import caoyuPlayCards from '../../../../DiaMotif/knowledge/caoyu-play-cards-20261101.json'
+import classicWebIntake from '../../../../DiaMotif/knowledge/classic-web-intake-20261108.json'
+import diagachaAliases from '../../../../DiaMotif/knowledge/diagacha-search-aliases-20261115.json'
+import diagachaIndex from '../../../../DiaMotif/knowledge/diagacha-search-index-20261115.json'
 import discoveryResources from '../../../../DiaMotif/knowledge/domestic-discovery.json'
+import highThroughputClassics from '../../../../DiaMotif/knowledge/high-throughput-classics-20261108.json'
+import highThroughputKnowledge from '../../../../DiaMotif/knowledge/high-throughput-knowledge-20261108.json'
+import ownerApprovedLibrary from '../../../../DiaMotif/knowledge/owner-approved-fdrive-20261108.json'
+import ownerApprovedReview from '../../../../DiaMotif/knowledge/owner-approved-review-20261115.json'
+import ownerOcrFulltexts from '../../../../DiaMotif/knowledge/owner-ocr-fulltexts-20261115.json'
+import scriptFulltexts from '../../../../DiaMotif/knowledge/pd-script-fulltexts-20261108.json'
 import publicationReviews from '../../../../DiaMotif/knowledge/search-publication-reviews.json'
 import regionalResources from '../../../../DiaMotif/knowledge/theatre-regional-intake-20261030.json'
 import resources from '../../../../DiaMotif/knowledge/theatre-resources.json'
@@ -115,10 +125,23 @@ const registered: SearchResource[] = [
 export const SEARCH_RESOURCES = selectPublicationResources(
   SearchResourceSchema.array()
     .parse([
-      ...[...resources, ...regionalResources, ...discoveryResources].filter((resource) =>
-        sourceRegion(resource.url),
+      ...[...resources, ...regionalResources, ...discoveryResources].filter(
+        (resource) => resource.url !== null && sourceRegion(resource.url),
       ),
+      ...caoyuPlayCards.filter((resource) => sourceRegion(resource.url)),
+      ...classicWebIntake.searchResources.filter((resource) => sourceRegion(resource.url)),
+      ...highThroughputClassics.searchResources.filter((resource) => sourceRegion(resource.url)),
+      ...highThroughputKnowledge.searchResources.filter((resource) => sourceRegion(resource.url)),
+      ...ownerApprovedLibrary.searchResources.map((resource) => {
+        const classification = highThroughputKnowledge.ownerClassifications.find(
+          (item) => item.ownerCardId === resource.id,
+        )
+        return classification ? { ...resource, subtopics: classification.subtopics } : resource
+      }),
+      ...scriptFulltexts.searchResources,
+      ...ownerApprovedReview.searchResources,
       ...registered,
+      ...ownerOcrFulltexts.searchResources,
     ])
     .map((resource) =>
       SearchResourceSchema.parse({
@@ -136,12 +159,57 @@ export const SEARCH_RESOURCES = selectPublicationResources(
           : {}),
       }),
     ),
-)
+).map((resource) => {
+  const entry = diagachaAliases.find(({ resourceId }) => resourceId === resource.id)
+  return entry
+    ? { ...resource, aliases: [...new Set([...(resource.aliases ?? []), ...entry.aliases])] }
+    : resource
+})
 const normalize = (value: string) =>
   value
     .normalize('NFKC')
     .toLowerCase()
     .replace(/[\s\p{P}]/gu, '')
+
+const cardTargets = new Map<string, Set<string>>()
+const cardTerms = new Map<string, Set<string>>()
+for (const card of diagachaIndex) {
+  const categories = new Set([
+    'all',
+    card.diastageCategory,
+    card.sourceKind === 'play' || card.sourceKind === 'role' ? 'scripts' : 'knowledge',
+  ])
+  // A parent work query is not evidence that its individual character has been indexed.
+  const queries = card.searchQueries.filter(
+    (query) => query === card.name || query !== card.sourceTitle,
+  )
+  for (const category of categories)
+    for (const query of queries) {
+      const key = `${category}\0${normalize(query)}`
+      const ids = cardTargets.get(key) ?? new Set<string>()
+      for (const id of card.resourceIds) ids.add(id)
+      cardTargets.set(key, ids)
+      const terms = cardTerms.get(key) ?? new Set<string>()
+      for (const term of queries) terms.add(normalize(term))
+      cardTerms.set(key, terms)
+    }
+}
+
+const fulltexts = new Map(
+  [...scriptFulltexts.cards, ...ownerApprovedReview.cards, ...ownerOcrFulltexts.cards].map(
+    ({ id, text }) => [id, normalize(text)],
+  ),
+)
+const ownerPages = new Map(
+  ownerOcrFulltexts.cards.map(({ id, pages, sourceFilename }) => [
+    id,
+    pages.map((page) => ({
+      ...page,
+      normalized: normalize(page.text),
+      locationUnit: sourceFilename.toLowerCase().endsWith('.pdf') ? '页' : '逻辑段',
+    })),
+  ]),
+)
 
 function normalizeQuery(value: string) {
   const subject = value
@@ -156,9 +224,13 @@ function normalizeQuery(value: string) {
 
 function relevance(resource: SearchResource, query: string, workTitles: string[]) {
   const title = normalize(resource.title)
-  const terms = [title, ...resource.topics.map(normalize)].filter((term) => term.length >= 2)
+  const terms = [
+    title,
+    ...resource.topics.map(normalize),
+    ...(resource.aliases ?? []).map(normalize),
+  ].filter((term) => term.length >= 2)
   const text = normalize(
-    `${resource.title} ${resource.topics.join(' ')} ${resource.summary} ${resource.organization}`,
+    `${resource.title} ${resource.topics.join(' ')} ${(resource.aliases ?? []).join(' ')} ${resource.author ?? ''} ${resource.summary} ${resource.organization}`,
   )
   if (workTitles.length && !workTitles.some((workTitle) => text.includes(workTitle))) return 0
   const englishWork = query.match(/^(.+?)(?:的)?英文(?:剧本|劇本|译本|譯本|文本)$/u)?.[1]
@@ -169,6 +241,7 @@ function relevance(resource: SearchResource, query: string, workTitles: string[]
   )
     return 0
   const matchedTerms = terms.filter((term) => query.includes(term))
+  const fulltextMatch = query.length >= 2 && Boolean(fulltexts.get(resource.id)?.includes(query))
   const grams = [
     ...new Set(
       Array.from({ length: Math.max(0, query.length - 1) }, (_, i) => query.slice(i, i + 2)),
@@ -181,11 +254,12 @@ function relevance(resource: SearchResource, query: string, workTitles: string[]
     !matchedTerms.some((term) => term.length >= 3) &&
     matchedGrams < Math.ceil(grams.length * 0.6)
   )
-    return 0
-  let score = title === query ? 100 : 0
+    return fulltextMatch ? 40 : 0
+  let score = title === query ? 100 : terms.includes(query) ? 75 : 0
   for (const term of matchedTerms) score += 15 + Math.min(30, term.length)
   if (text.includes(query)) score += 25
   score += matchedGrams
+  if (fulltextMatch) score += 40
   return score
 }
 
@@ -214,6 +288,7 @@ export function searchDiaMotif(raw: unknown): SearchResponse {
         'Dia 不收录采访、排练探班、宣传视频与预告片。可查剧本、实际演出、专业教学或正式公告。',
     }
   const normalized = normalizeQuery(query)
+  const targets = cardTargets.get(`${category}\0${normalized}`)
   const workTitles = [...query.matchAll(/《([^》]+)》/g)].map((match) => normalize(match[1]!))
   const ranked = SEARCH_RESOURCES.filter(
     (resource) =>
@@ -223,7 +298,21 @@ export function searchDiaMotif(raw: unknown): SearchResponse {
       resource,
       index,
       score: normalized
-        ? relevance(resource, normalized, workTitles)
+        ? targets && category !== 'all'
+          ? targets.has(resource.id)
+            ? resource.rights === 'owner-authorized'
+              ? 200
+              : 150
+            : category === 'knowledge' &&
+                resource.rights === 'owner-authorized' &&
+                normalized.length >= 2 &&
+                fulltexts.get(resource.id)?.includes(normalized)
+              ? 40
+              : 0
+          : Math.max(
+              targets?.has(resource.id) ? (resource.rights === 'owner-authorized' ? 200 : 150) : 0,
+              relevance(resource, normalized, workTitles),
+            )
         : resource.status === 'registered'
           ? 0
           : 1,
@@ -232,7 +321,30 @@ export function searchDiaMotif(raw: unknown): SearchResponse {
     .sort((a, b) => b.score - a.score || a.index - b.index)
   return {
     ...base,
-    results: ranked.slice(offset, offset + 24).map(({ resource }) => resource),
+    results: ranked.slice(offset, offset + 24).map(({ resource }) => {
+      const terms = [
+        normalized,
+        ...(cardTerms.get(`${category}\0${normalized}`) ?? []),
+        ...query.split(/\s+/u).reverse().map(normalize),
+      ].filter((term) => term.length >= 2)
+      const pages = ownerPages.get(resource.id)
+      const page = terms
+        .map((term) => pages?.find((page) => page.normalized.includes(term)))
+        .find(Boolean)
+      if (!page) return resource
+      const term = terms.find((term) => page.normalized.includes(term))!
+      const pattern = Array.from(term, (character) =>
+        character.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'),
+      ).join('[\\s\\p{P}]*')
+      const position = Math.max(0, page.text.search(new RegExp(pattern, 'iu')))
+      const excerpt = page.text.slice(Math.max(0, position - 60), position + 180)
+      return {
+        ...resource,
+        matchedPage: page.page,
+        excerpt,
+        summary: `${resource.summary}\n第 ${page.page} ${page.locationUnit}：${excerpt}`,
+      }
+    }),
     total: ranked.length,
     notice: ranked.length
       ? null

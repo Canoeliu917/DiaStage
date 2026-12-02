@@ -97,18 +97,40 @@ export const SearchResourceSchema = z
   .object({
     id: z.string().min(1),
     title: z.string().min(1),
+    author: z.string().min(1).optional(),
+    aliases: z.array(z.string().min(1)).optional(),
+    publicSearch: z.boolean().optional(),
+    formal: z.boolean().optional(),
+    reviewStatus: z.string().optional(),
+    sourceDocumentId: z.string().optional(),
+    coverage: z.enum(['full', 'partial']).optional(),
+    matchedPage: z.number().int().positive().optional(),
+    excerpt: z.string().optional(),
     category: SearchCategorySchema.exclude(['all']).nullable(),
     topics: z.array(z.string()),
     subtopics: z.array(SearchTopicSchema.exclude(['all'])).optional(),
     summary: z.string().min(1),
     organization: z.string().min(1),
-    url: sourceUrl.nullable(),
+    url: z
+      .union([
+        z
+          .string()
+          .regex(/^\/api\/diamotif\/owner-pdf\/owner-fdrive-20261108-(?:book|play)-[a-f0-9]{16}$/),
+        z
+          .string()
+          .regex(/^\/api\/diamotif\/script-text\/pd-script-(?:20261108|20261115)-[a-z0-9-]+$/),
+        z
+          .string()
+          .regex(/^\/api\/diamotif\/script-text\/owner-ocr-(?:20261115|20261116)-[a-z0-9-]+$/),
+        sourceUrl,
+      ])
+      .nullable(),
     verifiedAt: z
       .string()
       .regex(/^\d{4}-\d{2}-\d{2}$/)
       .nullable(),
-    access: z.enum(['public', 'subscription', 'institution', 'onsite', 'mixed']),
-    rights: z.enum(['metadata-only', 'open-license']),
+    access: z.enum(['public', 'subscription', 'institution', 'onsite', 'mixed', 'digital']),
+    rights: z.enum(['metadata-only', 'open-license', 'public-domain', 'owner-authorized']),
     recordType: z.enum([
       'resource',
       'directory',
@@ -147,6 +169,19 @@ export const SearchResourceSchema = z
       )
       .optional(),
     definitionStatus: z.string().optional(),
+    ownerApproval: z
+      .object({
+        batchId: z.enum([
+          'intake-owner-approved-fdrive-20261108',
+          'intake-pd-script-fulltexts-20261108',
+          'owner-approved-review-20261115',
+          'owner-approved-review-20261116',
+          'owner-ocr-fulltexts-20261115',
+        ]),
+        reviewedAt: z.enum(['2026-11-08', '2026-11-15', '2026-11-16']),
+        locator: z.string().min(8),
+      })
+      .optional(),
     publicationReview: z
       .object({
         status: z.enum(['approved', 'pending-user']),

@@ -1,0 +1,5018 @@
+{
+  "schema": "diamotif.owner-approved-library/1",
+  "batchId": "intake-owner-approved-fdrive-20261108",
+  "publicSearch": false,
+  "cards": [
+    {
+      "id": "owner-fdrive-20261108-book-6b1bf6bded9915dc",
+      "title": "编剧理论与技巧",
+      "authors": [
+        "顾仲彝"
+      ],
+      "playwrights": [],
+      "aliases": [
+        "编剧理论与技巧-20190219号重修",
+        "编剧理论与技巧",
+        "顾仲彝 编剧理论与技巧"
+      ],
+      "category": "theory-book",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/books-中国戏剧理论/编剧理论与技巧-20190219号重修.pdf",
+      "filename": "编剧理论与技巧-20190219号重修.pdf",
+      "bytes": 68450556,
+      "sha256": "81ed6cbb60c2bc3cb00dc5cbee4f88580b765737ba238449c701b69266be052b",
+      "pageCount": 411,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 411
+      },
+      "metadataSource": "local PDF cover/title page + PDF Info",
+      "authorLocator": "本地PDF封面／题名页；作者非编辑软件Author字段",
+      "filenamePageHint": null,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-book-b6ed96e824872ca1",
+      "title": "二十世纪中国戏剧整体观",
+      "authors": [
+        "丁罗男"
+      ],
+      "playwrights": [],
+      "aliases": [
+        "二十世纪中国戏剧整体观 百家艺术课堂文库系列-2009-封-高-重修",
+        "二十世纪中国戏剧整体观",
+        "丁罗男 二十世纪中国戏剧整体观"
+      ],
+      "category": "theory-book",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/books-中国戏剧理论/二十世纪中国戏剧整体观 百家艺术课堂文库系列-2009-封-高-重修.pdf",
+      "filename": "二十世纪中国戏剧整体观 百家艺术课堂文库系列-2009-封-高-重修.pdf",
+      "bytes": 43775433,
+      "sha256": "2bfb13e735e610fe02ae59e0ee70fe1a7c10247913a5f38b41df7a973a206d91",
+      "pageCount": 311,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 311
+      },
+      "metadataSource": "local PDF cover/title page + PDF Info",
+      "authorLocator": "本地PDF封面／题名页；作者非编辑软件Author字段",
+      "filenamePageHint": null,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-book-e085a3c223e55e6c",
+      "title": "话剧艺术概论",
+      "authors": [],
+      "playwrights": [],
+      "aliases": [
+        "话剧艺术概论-20170913号重修正式版",
+        "话剧艺术概论"
+      ],
+      "category": "theory-book",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/books-中国戏剧理论/话剧艺术概论-20170913号重修正式版.pdf",
+      "filename": "话剧艺术概论-20170913号重修正式版.pdf",
+      "bytes": 31406864,
+      "sha256": "ce228fb6864c23b27eec9004eeb5e0b9de0bdfe3d2cb03862acb30d35fa35c27",
+      "pageCount": 535,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 535
+      },
+      "metadataSource": "filename + PDF Info; author not established",
+      "authorLocator": null,
+      "filenamePageHint": null,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-book-e294679551c803b7",
+      "title": "论戏剧性",
+      "authors": [
+        "谭霈生"
+      ],
+      "playwrights": [],
+      "aliases": [
+        "论戏剧性 修订版-20230525号20修",
+        "论戏剧性",
+        "论戏剧性 修订版",
+        "谭霈生 论戏剧性"
+      ],
+      "category": "theory-book",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/books-中国戏剧理论/论戏剧性 修订版-20230525号20修.pdf",
+      "filename": "论戏剧性 修订版-20230525号20修.pdf",
+      "bytes": 21344388,
+      "sha256": "c0f15eccc4864518bcb443683c7597c814de88751eb3942457ecba04254bdb4b",
+      "pageCount": 324,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 324
+      },
+      "metadataSource": "local PDF cover/title page + PDF Info",
+      "authorLocator": "本地PDF封面／题名页；作者非编辑软件Author字段",
+      "filenamePageHint": null,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-book-e00399d9b3f9e734",
+      "title": "罗锦鳞文集 上集",
+      "authors": [
+        "罗锦鳞"
+      ],
+      "playwrights": [],
+      "aliases": [
+        "罗锦鳞文集 上集-20250324号20修",
+        "罗锦鳞文集 上集",
+        "罗锦鳞 罗锦鳞文集 上集",
+        "罗锦鳞文集"
+      ],
+      "category": "theory-book",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/books-中国戏剧理论/罗锦鳞文集 上集-20250324号20修.pdf",
+      "filename": "罗锦鳞文集 上集-20250324号20修.pdf",
+      "bytes": 45066417,
+      "sha256": "0aa2d1aaad98b2a751e0bb8081354b9dcb6bc8c44d809073dcdbbefe21676470",
+      "pageCount": 433,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 433
+      },
+      "metadataSource": "filename + PDF Info",
+      "authorLocator": "原始文件名署名",
+      "filenamePageHint": null,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-book-f2bcfc366ba2b087",
+      "title": "罗锦鳞文集 下集",
+      "authors": [
+        "罗锦鳞"
+      ],
+      "playwrights": [],
+      "aliases": [
+        "罗锦鳞文集 下集-20250324号20修",
+        "罗锦鳞文集 下集",
+        "罗锦鳞 罗锦鳞文集 下集",
+        "罗锦鳞文集"
+      ],
+      "category": "theory-book",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/books-中国戏剧理论/罗锦鳞文集 下集-20250324号20修.pdf",
+      "filename": "罗锦鳞文集 下集-20250324号20修.pdf",
+      "bytes": 54408536,
+      "sha256": "37e6bc40a999fa889fe2871da19c218b1169faca35c12a7e1aadb91fde6720cd",
+      "pageCount": 417,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 417
+      },
+      "metadataSource": "filename + PDF Info",
+      "authorLocator": "原始文件名署名",
+      "filenamePageHint": null,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-book-8fe056c12448acfa",
+      "title": "戏剧本体论",
+      "authors": [
+        "谭霈生"
+      ],
+      "playwrights": [],
+      "aliases": [
+        "戏剧本体论 修订版-20230913号20修",
+        "戏剧本体论",
+        "戏剧本体论 修订版",
+        "谭霈生 戏剧本体论"
+      ],
+      "category": "theory-book",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/books-中国戏剧理论/戏剧本体论 修订版-20230913号20修.pdf",
+      "filename": "戏剧本体论 修订版-20230913号20修.pdf",
+      "bytes": 20612232,
+      "sha256": "19de3835eabedbba5a5daae3bcc3cc9ec195e74e8ef264c9089ba332d50d0826",
+      "pageCount": 323,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 323
+      },
+      "metadataSource": "local PDF cover/title page + PDF Info",
+      "authorLocator": "本地PDF封面／题名页；作者非编辑软件Author字段",
+      "filenamePageHint": null,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-book-c91a7b54da2714a9",
+      "title": "戏剧鉴赏",
+      "authors": [
+        "傅谨"
+      ],
+      "playwrights": [],
+      "aliases": [
+        "戏剧鉴赏 傅谨-20231127号20修",
+        "戏剧鉴赏",
+        "戏剧鉴赏 傅谨",
+        "傅谨 戏剧鉴赏"
+      ],
+      "category": "theory-book",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/books-中国戏剧理论/戏剧鉴赏 傅谨-20231127号20修.pdf",
+      "filename": "戏剧鉴赏 傅谨-20231127号20修.pdf",
+      "bytes": 25497066,
+      "sha256": "30fd94146fc8f81b28e9471c6596fa9d572254354bcf5fb1f725e07b04fed4ec",
+      "pageCount": 314,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 314
+      },
+      "metadataSource": "filename + PDF Info",
+      "authorLocator": "原始文件名署名",
+      "filenamePageHint": null,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-book-38de5936e0d7180b",
+      "title": "戏剧鉴赏",
+      "authors": [
+        "杨占坤"
+      ],
+      "playwrights": [],
+      "aliases": [
+        "戏剧鉴赏-杨占坤-20190104号精修",
+        "戏剧鉴赏",
+        "戏剧鉴赏-杨占坤",
+        "杨占坤 戏剧鉴赏"
+      ],
+      "category": "theory-book",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/books-中国戏剧理论/戏剧鉴赏-杨占坤-20190104号精修.pdf",
+      "filename": "戏剧鉴赏-杨占坤-20190104号精修.pdf",
+      "bytes": 104947940,
+      "sha256": "69812107a56d3d6213ee87a8133101c61c74591827e784d786c87e1d30c4b5d1",
+      "pageCount": 422,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 422
+      },
+      "metadataSource": "filename + PDF Info",
+      "authorLocator": "原始文件名署名",
+      "filenamePageHint": null,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-book-392c1b31751fda68",
+      "title": "戏剧教育教学法及实用教程 编剧导演管理 中级至高级阶段",
+      "authors": [
+        "陈珂"
+      ],
+      "playwrights": [],
+      "aliases": [
+        "戏剧教育教学法及实用教程 编剧导演管理 中级至高级阶段-2022-封-高",
+        "戏剧教育教学法及实用教程 编剧导演管理 中级至高级阶段",
+        "陈珂 戏剧教育教学法及实用教程 编剧导演管理 中级至高级阶段",
+        "戏剧教育教学法及实用教程"
+      ],
+      "category": "theory-book",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/books-中国戏剧理论/戏剧教育教学法及实用教程 编剧导演管理 中级至高级阶段-2022-封-高.pdf",
+      "filename": "戏剧教育教学法及实用教程 编剧导演管理 中级至高级阶段-2022-封-高.pdf",
+      "bytes": 260060877,
+      "sha256": "6bf889e81d90ed6fd0ad4faa9c61d470bb6759815c0e7eae5bc7b67c213dc56a",
+      "pageCount": 317,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 317
+      },
+      "metadataSource": "local PDF cover/title page + PDF Info",
+      "authorLocator": "本地PDF封面／题名页；作者非编辑软件Author字段",
+      "filenamePageHint": null,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-book-22c3b556f844a884",
+      "title": "戏剧教育教学法及实用教程 假装模仿扮演 启蒙至高级阶段 上",
+      "authors": [
+        "陈珂"
+      ],
+      "playwrights": [],
+      "aliases": [
+        "戏剧教育教学法及实用教程 假装模仿扮演 启蒙至高级阶段 上-2022-封-高",
+        "戏剧教育教学法及实用教程 假装模仿扮演 启蒙至高级阶段 上",
+        "陈珂 戏剧教育教学法及实用教程 假装模仿扮演 启蒙至高级阶段 上",
+        "戏剧教育教学法及实用教程"
+      ],
+      "category": "theory-book",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/books-中国戏剧理论/戏剧教育教学法及实用教程 假装模仿扮演 启蒙至高级阶段 上-2022-封-高.pdf",
+      "filename": "戏剧教育教学法及实用教程 假装模仿扮演 启蒙至高级阶段 上-2022-封-高.pdf",
+      "bytes": 205476167,
+      "sha256": "3062e434fb0f5aa402580432a6b48a7691105feebb38c3e5d8a76c92f6bfedfa",
+      "pageCount": 292,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 292
+      },
+      "metadataSource": "local PDF cover/title page + PDF Info",
+      "authorLocator": "本地PDF封面／题名页；作者非编辑软件Author字段",
+      "filenamePageHint": null,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-book-f757b1d8c74c7de7",
+      "title": "戏剧教育教学法及实用教程 假装模仿扮演 启蒙至高级阶段 下",
+      "authors": [
+        "陈珂"
+      ],
+      "playwrights": [],
+      "aliases": [
+        "戏剧教育教学法及实用教程 假装模仿扮演 启蒙至高级阶段 下-2022-封-高",
+        "戏剧教育教学法及实用教程 假装模仿扮演 启蒙至高级阶段 下",
+        "陈珂 戏剧教育教学法及实用教程 假装模仿扮演 启蒙至高级阶段 下",
+        "戏剧教育教学法及实用教程"
+      ],
+      "category": "theory-book",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/books-中国戏剧理论/戏剧教育教学法及实用教程 假装模仿扮演 启蒙至高级阶段 下-2022-封-高.pdf",
+      "filename": "戏剧教育教学法及实用教程 假装模仿扮演 启蒙至高级阶段 下-2022-封-高.pdf",
+      "bytes": 416853326,
+      "sha256": "56ee58b76a782998ba189a6bd26de26d497172f2e14a7ab40473c77e61a9a65d",
+      "pageCount": 305,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 305
+      },
+      "metadataSource": "local PDF cover/title page + PDF Info",
+      "authorLocator": "本地PDF封面／题名页；作者非编辑软件Author字段",
+      "filenamePageHint": null,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-book-bca3a293f30ab5e3",
+      "title": "戏剧教育教学法及实用教程 声音与形体 小学至高中阶段",
+      "authors": [
+        "陈珂"
+      ],
+      "playwrights": [],
+      "aliases": [
+        "戏剧教育教学法及实用教程 声音与形体 小学至高中阶段-2022-封-高",
+        "戏剧教育教学法及实用教程 声音与形体 小学至高中阶段",
+        "陈珂 戏剧教育教学法及实用教程 声音与形体 小学至高中阶段",
+        "戏剧教育教学法及实用教程"
+      ],
+      "category": "theory-book",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/books-中国戏剧理论/戏剧教育教学法及实用教程 声音与形体 小学至高中阶段-2022-封-高.pdf",
+      "filename": "戏剧教育教学法及实用教程 声音与形体 小学至高中阶段-2022-封-高.pdf",
+      "bytes": 110817964,
+      "sha256": "099f472d6ab66cbe9185c0480758e0326b2a3646684818a11404393ac48490a0",
+      "pageCount": 149,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 149
+      },
+      "metadataSource": "local PDF cover/title page + PDF Info",
+      "authorLocator": "本地PDF封面／题名页；作者非编辑软件Author字段",
+      "filenamePageHint": null,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-book-408e52602da87abf",
+      "title": "戏剧艺术十五讲",
+      "authors": [
+        "董健",
+        "马俊山"
+      ],
+      "playwrights": [],
+      "aliases": [
+        "戏剧艺术十五讲-20190421号精修",
+        "戏剧艺术十五讲",
+        "董健 戏剧艺术十五讲",
+        "马俊山 戏剧艺术十五讲"
+      ],
+      "category": "theory-book",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/books-中国戏剧理论/戏剧艺术十五讲-20190421号精修.pdf",
+      "filename": "戏剧艺术十五讲-20190421号精修.pdf",
+      "bytes": 118423895,
+      "sha256": "2dfac6a157db2369415f494f7f56b157ef8a6e2b457ae4fd363da3449b5a5a6d",
+      "pageCount": 403,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 403
+      },
+      "metadataSource": "local PDF cover/title page + PDF Info",
+      "authorLocator": "本地PDF封面／题名页；作者非编辑软件Author字段",
+      "filenamePageHint": null,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-book-a2075e3edae908d4",
+      "title": "小学戏剧课堂课程教材四至六年级",
+      "authors": [
+        "中央戏剧学院戏剧教育系"
+      ],
+      "playwrights": [],
+      "aliases": [
+        "小学戏剧课堂课程教材四至六年级-20180801号精修",
+        "小学戏剧课堂课程教材四至六年级",
+        "中央戏剧学院戏剧教育系 小学戏剧课堂课程教材四至六年级",
+        "小学戏剧课堂课程教材",
+        "小学戏剧课堂课程教材（4—6年级）"
+      ],
+      "category": "theory-book",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/books-中国戏剧理论/小学戏剧课堂课程教材四至六年级-20180801号精修.pdf",
+      "filename": "小学戏剧课堂课程教材四至六年级-20180801号精修.pdf",
+      "bytes": 69752576,
+      "sha256": "9c5d86616b9cdc479e3b12b204d59b7213e559d9ede6962246527b62aea265aa",
+      "pageCount": 220,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 220
+      },
+      "metadataSource": "local PDF cover/title page + PDF Info",
+      "authorLocator": "本地PDF封面／题名页；作者非编辑软件Author字段",
+      "filenamePageHint": null,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-book-785a9ac3a1d2039d",
+      "title": "中国话剧通史",
+      "authors": [
+        "葛一虹",
+        "左莱"
+      ],
+      "playwrights": [],
+      "aliases": [
+        "中国话剧通史-2015-封-高",
+        "中国话剧通史",
+        "葛一虹 中国话剧通史",
+        "左莱 中国话剧通史"
+      ],
+      "category": "theory-book",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/books-中国戏剧理论/中国话剧通史-2015-封-高.pdf",
+      "filename": "中国话剧通史-2015-封-高.pdf",
+      "bytes": 90106006,
+      "sha256": "595f3ba9c64394b55b109c2f38f3cf0754cd784b794d863792989d2b93a8ce7f",
+      "pageCount": 428,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 428
+      },
+      "metadataSource": "local PDF cover/title page + PDF Info",
+      "authorLocator": "本地PDF封面／题名页；作者非编辑软件Author字段",
+      "filenamePageHint": null,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-book-f8b301cd26f01539",
+      "title": "中国话剧艺术史第1卷",
+      "authors": [
+        "田本相"
+      ],
+      "playwrights": [],
+      "aliases": [
+        "中国话剧艺术史第1卷-2016-封-高",
+        "中国话剧艺术史第1卷",
+        "田本相 中国话剧艺术史第1卷",
+        "中国话剧艺术史"
+      ],
+      "category": "theory-book",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/books-中国戏剧理论/中国话剧艺术史第1卷-2016-封-高.pdf",
+      "filename": "中国话剧艺术史第1卷-2016-封-高.pdf",
+      "bytes": 90826079,
+      "sha256": "cf02e7c01262081b09baa4b7cf6414ef0503b4c69c5e711c264aa75ee7f6549d",
+      "pageCount": 531,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": "中国话剧艺术史  第1卷=A history of Chinese drama",
+        "author": "田本相主编",
+        "pageCount": 531
+      },
+      "metadataSource": "local PDF cover/title page + PDF Info",
+      "authorLocator": "本地PDF封面／题名页；作者非编辑软件Author字段",
+      "filenamePageHint": null,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-book-9258349f0122d14c",
+      "title": "中国话剧艺术史第2卷",
+      "authors": [
+        "田本相"
+      ],
+      "playwrights": [],
+      "aliases": [
+        "中国话剧艺术史第2卷-2016-封-高",
+        "中国话剧艺术史第2卷",
+        "田本相 中国话剧艺术史第2卷",
+        "中国话剧艺术史"
+      ],
+      "category": "theory-book",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/books-中国戏剧理论/中国话剧艺术史第2卷-2016-封-高.pdf",
+      "filename": "中国话剧艺术史第2卷-2016-封-高.pdf",
+      "bytes": 81742717,
+      "sha256": "fb00859dc13d284bdc8c68e6849988c17f3186d7fb24f2220c4d2d4ec4399cf6",
+      "pageCount": 478,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": "中国话剧艺术史  第2卷=A history of Chinese drama",
+        "author": "田本相主编",
+        "pageCount": 478
+      },
+      "metadataSource": "local PDF cover/title page + PDF Info",
+      "authorLocator": "本地PDF封面／题名页；作者非编辑软件Author字段",
+      "filenamePageHint": null,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-book-058b7efebe321f76",
+      "title": "中国话剧艺术史第3卷",
+      "authors": [
+        "田本相"
+      ],
+      "playwrights": [],
+      "aliases": [
+        "中国话剧艺术史第3卷-2016-封-高",
+        "中国话剧艺术史第3卷",
+        "田本相 中国话剧艺术史第3卷",
+        "中国话剧艺术史"
+      ],
+      "category": "theory-book",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/books-中国戏剧理论/中国话剧艺术史第3卷-2016-封-高.pdf",
+      "filename": "中国话剧艺术史第3卷-2016-封-高.pdf",
+      "bytes": 99364475,
+      "sha256": "2de2862507b7ee86e53e0c6f7d1e39696bd1484a90aa8aa861c8ae40cf3ca0d7",
+      "pageCount": 471,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 471
+      },
+      "metadataSource": "local PDF cover/title page + PDF Info",
+      "authorLocator": "本地PDF封面／题名页；作者非编辑软件Author字段",
+      "filenamePageHint": null,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-book-665d9aa9369b5a93",
+      "title": "中国话剧艺术史第4卷",
+      "authors": [
+        "田本相"
+      ],
+      "playwrights": [],
+      "aliases": [
+        "中国话剧艺术史第4卷-2016-封-高",
+        "中国话剧艺术史第4卷",
+        "田本相 中国话剧艺术史第4卷",
+        "中国话剧艺术史"
+      ],
+      "category": "theory-book",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/books-中国戏剧理论/中国话剧艺术史第4卷-2016-封-高.pdf",
+      "filename": "中国话剧艺术史第4卷-2016-封-高.pdf",
+      "bytes": 109214144,
+      "sha256": "2ecf45725db9a72dae103b32319036506a2ebc1d0a0afb2e4651225be6062f78",
+      "pageCount": 510,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": "中国话剧艺术史  第4卷=A history of Chinese drama",
+        "author": "田本相主编",
+        "pageCount": 510
+      },
+      "metadataSource": "local PDF cover/title page + PDF Info",
+      "authorLocator": "本地PDF封面／题名页；作者非编辑软件Author字段",
+      "filenamePageHint": null,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-book-f6d346ecf7b2e8f3",
+      "title": "中国话剧艺术史第5卷",
+      "authors": [
+        "田本相"
+      ],
+      "playwrights": [],
+      "aliases": [
+        "中国话剧艺术史第5卷-2016-封-高",
+        "中国话剧艺术史第5卷",
+        "田本相 中国话剧艺术史第5卷",
+        "中国话剧艺术史"
+      ],
+      "category": "theory-book",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/books-中国戏剧理论/中国话剧艺术史第5卷-2016-封-高.pdf",
+      "filename": "中国话剧艺术史第5卷-2016-封-高.pdf",
+      "bytes": 93892053,
+      "sha256": "df8fee4154059b8d93a44ad2072b6422471d385bd2348bd762a7843a57a5f1af",
+      "pageCount": 489,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": "中国话剧艺术史  第5卷=A history of Chinese drama",
+        "author": "田本相主编",
+        "pageCount": 489
+      },
+      "metadataSource": "local PDF cover/title page + PDF Info",
+      "authorLocator": "本地PDF封面／题名页；作者非编辑软件Author字段",
+      "filenamePageHint": null,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-book-82a20d33ede9532a",
+      "title": "中国话剧艺术史第6卷",
+      "authors": [
+        "田本相"
+      ],
+      "playwrights": [],
+      "aliases": [
+        "中国话剧艺术史第6卷-2016-封-高",
+        "中国话剧艺术史第6卷",
+        "田本相 中国话剧艺术史第6卷",
+        "中国话剧艺术史"
+      ],
+      "category": "theory-book",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/books-中国戏剧理论/中国话剧艺术史第6卷-2016-封-高.pdf",
+      "filename": "中国话剧艺术史第6卷-2016-封-高.pdf",
+      "bytes": 105544960,
+      "sha256": "a95a3d6966cee2d91826279da1aca3c1970dc610b4acd56e431c7795ed30efa3",
+      "pageCount": 514,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": "中国话剧艺术史  第6卷=A history of Chinese drama",
+        "author": "田本相主编",
+        "pageCount": 514
+      },
+      "metadataSource": "local PDF cover/title page + PDF Info",
+      "authorLocator": "本地PDF封面／题名页；作者非编辑软件Author字段",
+      "filenamePageHint": null,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-book-fa8ec94f557fd960",
+      "title": "中国话剧艺术史第7卷",
+      "authors": [
+        "田本相"
+      ],
+      "playwrights": [],
+      "aliases": [
+        "中国话剧艺术史第7卷-2016-封-高",
+        "中国话剧艺术史第7卷",
+        "田本相 中国话剧艺术史第7卷",
+        "中国话剧艺术史"
+      ],
+      "category": "theory-book",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/books-中国戏剧理论/中国话剧艺术史第7卷-2016-封-高.pdf",
+      "filename": "中国话剧艺术史第7卷-2016-封-高.pdf",
+      "bytes": 85442688,
+      "sha256": "a5aed31ca8f5557cc70285fd67df20cf7eddb575d78766f3fc224b093bc867fa",
+      "pageCount": 434,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 434
+      },
+      "metadataSource": "local PDF cover/title page + PDF Info",
+      "authorLocator": "本地PDF封面／题名页；作者非编辑软件Author字段",
+      "filenamePageHint": null,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-book-f4bba5f622a8b43c",
+      "title": "中国话剧艺术史第8卷",
+      "authors": [
+        "田本相"
+      ],
+      "playwrights": [],
+      "aliases": [
+        "中国话剧艺术史第8卷-2016-封-高",
+        "中国话剧艺术史第8卷",
+        "田本相 中国话剧艺术史第8卷",
+        "中国话剧艺术史"
+      ],
+      "category": "theory-book",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/books-中国戏剧理论/中国话剧艺术史第8卷-2016-封-高.pdf",
+      "filename": "中国话剧艺术史第8卷-2016-封-高.pdf",
+      "bytes": 64726118,
+      "sha256": "aa3aeda0b230c02cc732447a1f14f4a52b0f69148b548be5088cf76b25f411a5",
+      "pageCount": 405,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 405
+      },
+      "metadataSource": "local PDF cover/title page + PDF Info",
+      "authorLocator": "本地PDF封面／题名页；作者非编辑软件Author字段",
+      "filenamePageHint": null,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-book-b196ac6904b62ab6",
+      "title": "中国话剧艺术史第9卷",
+      "authors": [
+        "田本相"
+      ],
+      "playwrights": [],
+      "aliases": [
+        "中国话剧艺术史第9卷-2016-封-高",
+        "中国话剧艺术史第9卷",
+        "田本相 中国话剧艺术史第9卷",
+        "中国话剧艺术史"
+      ],
+      "category": "theory-book",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/books-中国戏剧理论/中国话剧艺术史第9卷-2016-封-高.pdf",
+      "filename": "中国话剧艺术史第9卷-2016-封-高.pdf",
+      "bytes": 61944936,
+      "sha256": "ee4634c534a9845e97634638a9b1f0bcf36936a1ad71f58cab373e75bea22deb",
+      "pageCount": 317,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 317
+      },
+      "metadataSource": "local PDF cover/title page + PDF Info",
+      "authorLocator": "本地PDF封面／题名页；作者非编辑软件Author字段",
+      "filenamePageHint": null,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-play-0f618cc772165e54",
+      "title": "暗恋桃花源",
+      "authors": [
+        "赖声川"
+      ],
+      "playwrights": [
+        "赖声川"
+      ],
+      "aliases": [
+        "暗恋桃花源-144赖声川-20201013号20修",
+        "暗恋桃花源",
+        "暗恋桃花源-144赖声川",
+        "赖声川 暗恋桃花源"
+      ],
+      "category": "modern-play",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/scripts-中国现代多幕剧独幕剧/暗恋桃花源-144赖声川-20201013号20修.pdf",
+      "filename": "暗恋桃花源-144赖声川-20201013号20修.pdf",
+      "bytes": 9427235,
+      "sha256": "19f6e4b383b2bf9d61240e9cb8ca947274b78cb333ae3100a929f45abcab39c4",
+      "pageCount": 144,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 144
+      },
+      "metadataSource": "filename + PDF Info",
+      "authorLocator": "原始文件名署名",
+      "filenamePageHint": 144,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-play-f20ac03b88170c47",
+      "title": "北京人",
+      "authors": [
+        "曹禺"
+      ],
+      "playwrights": [
+        "曹禺"
+      ],
+      "aliases": [
+        "北京人-184曹禺-20230408号21修",
+        "北京人",
+        "北京人-184曹禺",
+        "曹禺 北京人"
+      ],
+      "category": "modern-play",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/scripts-中国现代多幕剧独幕剧/北京人-184曹禺-20230408号21修.pdf",
+      "filename": "北京人-184曹禺-20230408号21修.pdf",
+      "bytes": 12171419,
+      "sha256": "a0e7d368411023a8beeb768bcc5e434fe3e0876d1e2fb05b90b4435c02bc7cea",
+      "pageCount": 184,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 184
+      },
+      "metadataSource": "filename + PDF Info",
+      "authorLocator": "原始文件名署名",
+      "filenamePageHint": 184,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-play-5847c726bf03a155",
+      "title": "茶馆",
+      "authors": [
+        "老舍"
+      ],
+      "playwrights": [
+        "老舍"
+      ],
+      "aliases": [
+        "茶馆-71老舍-20230408号21修",
+        "茶馆",
+        "茶馆-71老舍",
+        "老舍 茶馆"
+      ],
+      "category": "modern-play",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/scripts-中国现代多幕剧独幕剧/茶馆-71老舍-20230408号21修.pdf",
+      "filename": "茶馆-71老舍-20230408号21修.pdf",
+      "bytes": 2153641,
+      "sha256": "47586e6650b35ad6bb7790a0ce60ee260bd5f18d065b2ac770fa9f7aa24dcebd",
+      "pageCount": 71,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 71
+      },
+      "metadataSource": "filename + PDF Info",
+      "authorLocator": "原始文件名署名",
+      "filenamePageHint": 71,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-play-61cafd82ee01b24b",
+      "title": "搭积木",
+      "authors": [
+        "沈虹光"
+      ],
+      "playwrights": [
+        "沈虹光"
+      ],
+      "aliases": [
+        "搭积木-50沈虹光-20170722号重修",
+        "搭积木",
+        "搭积木-50沈虹光",
+        "沈虹光 搭积木"
+      ],
+      "category": "modern-play",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/scripts-中国现代多幕剧独幕剧/搭积木-50沈虹光-20170722号重修.pdf",
+      "filename": "搭积木-50沈虹光-20170722号重修.pdf",
+      "bytes": 1506345,
+      "sha256": "2aef451f7cf4efebcd68a84bfda3f79bbdc5bd805856a697c5f4350ffd9677cd",
+      "pageCount": 50,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 50
+      },
+      "metadataSource": "filename + PDF Info",
+      "authorLocator": "原始文件名署名",
+      "filenamePageHint": 50,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-play-5fb5e0a9d3faf205",
+      "title": "大雪地",
+      "authors": [
+        "杨利民"
+      ],
+      "playwrights": [
+        "杨利民"
+      ],
+      "aliases": [
+        "大雪地-87杨利民-20170823号重修",
+        "大雪地",
+        "大雪地-87杨利民",
+        "杨利民 大雪地"
+      ],
+      "category": "modern-play",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/scripts-中国现代多幕剧独幕剧/大雪地-87杨利民-20170823号重修.pdf",
+      "filename": "大雪地-87杨利民-20170823号重修.pdf",
+      "bytes": 2069314,
+      "sha256": "20fc8c1ed1d69485a5c32b32fa0f056e787f28dfb1739e11331acd49a72600b1",
+      "pageCount": 87,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 87
+      },
+      "metadataSource": "filename + PDF Info",
+      "authorLocator": "原始文件名署名",
+      "filenamePageHint": 87,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-play-fc5016ff5f68bfb6",
+      "title": "地质师",
+      "authors": [
+        "杨利民"
+      ],
+      "playwrights": [
+        "杨利民"
+      ],
+      "aliases": [
+        "地质师-67杨利民-20230408号21修",
+        "地质师",
+        "地质师-67杨利民",
+        "杨利民 地质师"
+      ],
+      "category": "modern-play",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/scripts-中国现代多幕剧独幕剧/地质师-67杨利民-20230408号21修.pdf",
+      "filename": "地质师-67杨利民-20230408号21修.pdf",
+      "bytes": 1735149,
+      "sha256": "f9ff07c589f74ade56c6ed69a1e9aadda6816927b18eba99a2bd9240ac72a88f",
+      "pageCount": 67,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 67
+      },
+      "metadataSource": "filename + PDF Info",
+      "authorLocator": "原始文件名署名",
+      "filenamePageHint": 67,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-play-c4170b7affb55688",
+      "title": "非常麻将",
+      "authors": [
+        "李六乙"
+      ],
+      "playwrights": [
+        "李六乙"
+      ],
+      "aliases": [
+        "非常麻将-65李六乙-20181207号重修",
+        "非常麻将",
+        "非常麻将-65李六乙",
+        "李六乙 非常麻将"
+      ],
+      "category": "modern-play",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/scripts-中国现代多幕剧独幕剧/非常麻将-65李六乙-20181207号重修.pdf",
+      "filename": "非常麻将-65李六乙-20181207号重修.pdf",
+      "bytes": 1599060,
+      "sha256": "fdf2e823b163ec9d2e6399d4a9c43a215128339b0ce9543e9948fe3c42b0ddd8",
+      "pageCount": 65,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 65
+      },
+      "metadataSource": "filename + PDF Info",
+      "authorLocator": "原始文件名署名",
+      "filenamePageHint": 65,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-play-0a1963cd543056a4",
+      "title": "风雪夜归人",
+      "authors": [
+        "吴祖光"
+      ],
+      "playwrights": [
+        "吴祖光"
+      ],
+      "aliases": [
+        "风雪夜归人-144吴祖光-20200313号20修",
+        "风雪夜归人",
+        "风雪夜归人-144吴祖光",
+        "吴祖光 风雪夜归人"
+      ],
+      "category": "modern-play",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/scripts-中国现代多幕剧独幕剧/风雪夜归人-144吴祖光-20200313号20修.pdf",
+      "filename": "风雪夜归人-144吴祖光-20200313号20修.pdf",
+      "bytes": 2583676,
+      "sha256": "71ebfbf5ba8a92b379cd091cabfd766e4a2ef778b3b6eec324cdc7ffa776d26b",
+      "pageCount": 144,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 144
+      },
+      "metadataSource": "filename + PDF Info",
+      "authorLocator": "原始文件名署名",
+      "filenamePageHint": 144,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-play-7302c02690f4d888",
+      "title": "狗儿爷涅槃",
+      "authors": [
+        "刘锦云"
+      ],
+      "playwrights": [
+        "刘锦云"
+      ],
+      "aliases": [
+        "狗儿爷涅槃-64刘锦云-20230408号21修",
+        "狗儿爷涅槃",
+        "狗儿爷涅槃-64刘锦云",
+        "刘锦云 狗儿爷涅槃"
+      ],
+      "category": "modern-play",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/scripts-中国现代多幕剧独幕剧/狗儿爷涅槃-64刘锦云-20230408号21修.pdf",
+      "filename": "狗儿爷涅槃-64刘锦云-20230408号21修.pdf",
+      "bytes": 3372614,
+      "sha256": "c800bcf7d802a968aa05bb57cda5ed7fa33d8623e8eafbf04fe2039d90c493f7",
+      "pageCount": 64,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 64
+      },
+      "metadataSource": "filename + PDF Info",
+      "authorLocator": "原始文件名署名",
+      "filenamePageHint": 64,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-play-941f1e5cb0f84856",
+      "title": "红白喜事",
+      "authors": [
+        "孟冰"
+      ],
+      "playwrights": [
+        "孟冰"
+      ],
+      "aliases": [
+        "红白喜事-91孟冰-20201001号20修",
+        "红白喜事",
+        "红白喜事-91孟冰",
+        "孟冰 红白喜事"
+      ],
+      "category": "modern-play",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/scripts-中国现代多幕剧独幕剧/红白喜事-91孟冰-20201001号20修.pdf",
+      "filename": "红白喜事-91孟冰-20201001号20修.pdf",
+      "bytes": 2407635,
+      "sha256": "18f83e7a889ce008c0bef7f3d133f6e80a08c23fe2c9ab5615b35c3f9ecacb66",
+      "pageCount": 91,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 91
+      },
+      "metadataSource": "filename + PDF Info",
+      "authorLocator": "原始文件名署名",
+      "filenamePageHint": 91,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-play-f9934506f36a83d1",
+      "title": "红鼻子",
+      "authors": [
+        "姚一苇"
+      ],
+      "playwrights": [
+        "姚一苇"
+      ],
+      "aliases": [
+        "红鼻子-93姚一苇-20170823号3修",
+        "红鼻子",
+        "红鼻子-93姚一苇",
+        "姚一苇 红鼻子"
+      ],
+      "category": "modern-play",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/scripts-中国现代多幕剧独幕剧/红鼻子-93姚一苇-20170823号3修.pdf",
+      "filename": "红鼻子-93姚一苇-20170823号3修.pdf",
+      "bytes": 2063922,
+      "sha256": "a560e5629d4faab2e4b02d1f4533c9767fe3ee0e171ce75a44b51803249aa33e",
+      "pageCount": 93,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 93
+      },
+      "metadataSource": "filename + PDF Info",
+      "authorLocator": "原始文件名署名",
+      "filenamePageHint": 93,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-play-7fc1e6c9850640b1",
+      "title": "获虎之夜",
+      "authors": [
+        "田汉"
+      ],
+      "playwrights": [
+        "田汉"
+      ],
+      "aliases": [
+        "获虎之夜-29田汉-20200323号20修",
+        "获虎之夜",
+        "获虎之夜-29田汉",
+        "田汉 获虎之夜"
+      ],
+      "category": "modern-play",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/scripts-中国现代多幕剧独幕剧/获虎之夜-29田汉-20200323号20修.pdf",
+      "filename": "获虎之夜-29田汉-20200323号20修.pdf",
+      "bytes": 825805,
+      "sha256": "28ad27e3b9e3ea8a9723e19ebda207138559559902a99061ef155a92e5b3814d",
+      "pageCount": 28,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 28
+      },
+      "metadataSource": "filename + PDF Info",
+      "authorLocator": "原始文件名署名",
+      "filenamePageHint": 29,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-play-6e2e3cb955f59f6c",
+      "title": "家",
+      "authors": [
+        "曹禺"
+      ],
+      "playwrights": [
+        "曹禺"
+      ],
+      "aliases": [
+        "家-206曹禺-20200224号20修",
+        "家",
+        "家-206曹禺",
+        "曹禺 家"
+      ],
+      "category": "modern-play",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/scripts-中国现代多幕剧独幕剧/家-206曹禺-20200224号20修.pdf",
+      "filename": "家-206曹禺-20200224号20修.pdf",
+      "bytes": 7813054,
+      "sha256": "15f5b9b42d29498a37045b909efc96bac1ac9eeac6d6d55884882924d10e612b",
+      "pageCount": 206,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 206
+      },
+      "metadataSource": "filename + PDF Info",
+      "authorLocator": "原始文件名署名",
+      "filenamePageHint": 206,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-play-41c48a365c2a9c55",
+      "title": "绝对信号",
+      "authors": [
+        "刘会远"
+      ],
+      "playwrights": [
+        "刘会远"
+      ],
+      "aliases": [
+        "绝对信号-60刘会远-20210218号20修",
+        "绝对信号",
+        "绝对信号-60刘会远",
+        "刘会远 绝对信号"
+      ],
+      "category": "modern-play",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/scripts-中国现代多幕剧独幕剧/绝对信号-60刘会远-20210218号20修.pdf",
+      "filename": "绝对信号-60刘会远-20210218号20修.pdf",
+      "bytes": 1644303,
+      "sha256": "8c32a0181555bd10efd1a92260706b186e5247d9c7497794dd1977ff7d7b8d4c",
+      "pageCount": 60,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 60
+      },
+      "metadataSource": "filename + PDF Info",
+      "authorLocator": "原始文件名署名",
+      "filenamePageHint": 60,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-play-15f7d08802843e43",
+      "title": "雷雨",
+      "authors": [
+        "曹禺"
+      ],
+      "playwrights": [
+        "曹禺"
+      ],
+      "aliases": [
+        "雷雨-181曹禺-20230408号21修",
+        "雷雨",
+        "雷雨-181曹禺",
+        "曹禺 雷雨"
+      ],
+      "category": "modern-play",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/scripts-中国现代多幕剧独幕剧/雷雨-181曹禺-20230408号21修.pdf",
+      "filename": "雷雨-181曹禺-20230408号21修.pdf",
+      "bytes": 11074396,
+      "sha256": "49001f98b0577ab694db666d836cc94442415a2cc8dc184852dce789ca341135",
+      "pageCount": 181,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 181
+      },
+      "metadataSource": "filename + PDF Info",
+      "authorLocator": "原始文件名署名",
+      "filenamePageHint": 181,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-play-2e05c1887c3877d1",
+      "title": "李白",
+      "authors": [
+        "郭启宏"
+      ],
+      "playwrights": [
+        "郭启宏"
+      ],
+      "aliases": [
+        "李白-80郭启宏-20200223号20修",
+        "李白",
+        "李白-80郭启宏",
+        "郭启宏 李白"
+      ],
+      "category": "modern-play",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/scripts-中国现代多幕剧独幕剧/李白-80郭启宏-20200223号20修.pdf",
+      "filename": "李白-80郭启宏-20200223号20修.pdf",
+      "bytes": 1914427,
+      "sha256": "a0954278a0ef028971e474cb2d18cb6a8f17dc1fd91bbf2ce66b5ef94adf28a3",
+      "pageCount": 80,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 80
+      },
+      "metadataSource": "filename + PDF Info",
+      "authorLocator": "原始文件名署名",
+      "filenamePageHint": 80,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-play-1e9440f876492783",
+      "title": "恋爱的犀牛",
+      "authors": [
+        "廖一梅"
+      ],
+      "playwrights": [
+        "廖一梅"
+      ],
+      "aliases": [
+        "恋爱的犀牛-89廖一梅-20230408号21修",
+        "恋爱的犀牛",
+        "恋爱的犀牛-89廖一梅",
+        "廖一梅 恋爱的犀牛"
+      ],
+      "category": "modern-play",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/scripts-中国现代多幕剧独幕剧/恋爱的犀牛-89廖一梅-20230408号21修.pdf",
+      "filename": "恋爱的犀牛-89廖一梅-20230408号21修.pdf",
+      "bytes": 4948452,
+      "sha256": "4f51209c6a4ba712c340c2d93e1be233b97bbd0bef973ce9f62d84b67da83b09",
+      "pageCount": 89,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 89
+      },
+      "metadataSource": "filename + PDF Info",
+      "authorLocator": "原始文件名署名",
+      "filenamePageHint": 89,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-play-f32162b7c11758e3",
+      "title": "绿荫里的红塑料桶",
+      "authors": [
+        "孟冰"
+      ],
+      "playwrights": [
+        "孟冰"
+      ],
+      "aliases": [
+        "绿荫里的红塑料桶-66孟冰-20170806号精修",
+        "绿荫里的红塑料桶",
+        "绿荫里的红塑料桶-66孟冰",
+        "孟冰 绿荫里的红塑料桶"
+      ],
+      "category": "modern-play",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/scripts-中国现代多幕剧独幕剧/绿荫里的红塑料桶-66孟冰-20170806号精修.pdf",
+      "filename": "绿荫里的红塑料桶-66孟冰-20170806号精修.pdf",
+      "bytes": 1677823,
+      "sha256": "09da2e6119f1798c8a77d2a0c1c86934474d39702162eff5d59f8d4ea3bddda7",
+      "pageCount": 66,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 66
+      },
+      "metadataSource": "filename + PDF Info",
+      "authorLocator": "原始文件名署名",
+      "filenamePageHint": 66,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-play-a7c2bca8af0f7262",
+      "title": "骆驼祥子",
+      "authors": [
+        "梅阡"
+      ],
+      "playwrights": [
+        "梅阡"
+      ],
+      "aliases": [
+        "骆驼祥子-103梅阡-20230408号21修",
+        "骆驼祥子",
+        "骆驼祥子-103梅阡",
+        "梅阡 骆驼祥子"
+      ],
+      "category": "modern-play",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/scripts-中国现代多幕剧独幕剧/骆驼祥子-103梅阡-20230408号21修.pdf",
+      "filename": "骆驼祥子-103梅阡-20230408号21修.pdf",
+      "bytes": 2638793,
+      "sha256": "3493e20544bd8155483c7164d9bdf21c19e5d22f61cb009e62e765d361178d00",
+      "pageCount": 103,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 103
+      },
+      "metadataSource": "filename + PDF Info",
+      "authorLocator": "原始文件名署名",
+      "filenamePageHint": 103,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-play-ccb1412c354f14c5",
+      "title": "霓红灯下的哨兵",
+      "authors": [
+        "沈西蒙"
+      ],
+      "playwrights": [
+        "沈西蒙"
+      ],
+      "aliases": [
+        "霓红灯下的哨兵-95沈西蒙-20190316号重修",
+        "霓红灯下的哨兵",
+        "霓红灯下的哨兵-95沈西蒙",
+        "沈西蒙 霓红灯下的哨兵",
+        "霓虹灯下的哨兵"
+      ],
+      "category": "modern-play",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/scripts-中国现代多幕剧独幕剧/霓红灯下的哨兵-95沈西蒙-20190316号重修.pdf",
+      "filename": "霓红灯下的哨兵-95沈西蒙-20190316号重修.pdf",
+      "bytes": 2356573,
+      "sha256": "408e1e8ccc344d3d0eb775a90d009b70d2f2fd89c1811f3c8aa991b19ecc5ab6",
+      "pageCount": 95,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 95
+      },
+      "metadataSource": "filename + PDF Info",
+      "authorLocator": "原始文件名署名",
+      "filenamePageHint": 95,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-play-9df350eef726bec5",
+      "title": "棋人",
+      "authors": [
+        "过士行"
+      ],
+      "playwrights": [
+        "过士行"
+      ],
+      "aliases": [
+        "棋人-68过士行-20200302号20修",
+        "棋人",
+        "棋人-68过士行",
+        "过士行 棋人"
+      ],
+      "category": "modern-play",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/scripts-中国现代多幕剧独幕剧/棋人-68过士行-20200302号20修.pdf",
+      "filename": "棋人-68过士行-20200302号20修.pdf",
+      "bytes": 5839846,
+      "sha256": "0dfe382a121eae7dbfb7e43b839dc559ceab3498ff345c65c2d63767c1c3e06d",
+      "pageCount": 68,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 68
+      },
+      "metadataSource": "filename + PDF Info",
+      "authorLocator": "原始文件名署名",
+      "filenamePageHint": 68,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-play-7179b4ee15bf2f8f",
+      "title": "日出",
+      "authors": [
+        "曹禺"
+      ],
+      "playwrights": [
+        "曹禺"
+      ],
+      "aliases": [
+        "日出-194曹禺-20230408号21修",
+        "日出",
+        "日出-194曹禺",
+        "曹禺 日出"
+      ],
+      "category": "modern-play",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/scripts-中国现代多幕剧独幕剧/日出-194曹禺-20230408号21修.pdf",
+      "filename": "日出-194曹禺-20230408号21修.pdf",
+      "bytes": 6919719,
+      "sha256": "430a285cb164a4a194f8c46b9ee59df0cb33c4341360952c0abcc4987f7919ea",
+      "pageCount": 194,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 194
+      },
+      "metadataSource": "filename + PDF Info",
+      "authorLocator": "原始文件名署名",
+      "filenamePageHint": 194,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-play-78aecdca933c7179",
+      "title": "阮玲玉",
+      "authors": [
+        "刘锦云"
+      ],
+      "playwrights": [
+        "刘锦云"
+      ],
+      "aliases": [
+        "阮玲玉-56刘锦云-20200225号20修",
+        "阮玲玉",
+        "阮玲玉-56刘锦云",
+        "刘锦云 阮玲玉"
+      ],
+      "category": "modern-play",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/scripts-中国现代多幕剧独幕剧/阮玲玉-56刘锦云-20200225号20修.pdf",
+      "filename": "阮玲玉-56刘锦云-20200225号20修.pdf",
+      "bytes": 1310129,
+      "sha256": "1f04f7cab7f65d961063d378384f6f638eb2c340662b4dd8e60d903fd49f0feb",
+      "pageCount": 56,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 56
+      },
+      "metadataSource": "filename + PDF Info",
+      "authorLocator": "原始文件名署名",
+      "filenamePageHint": 56,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-play-4493f7f73f969eb2",
+      "title": "洒满月光的荒原",
+      "authors": [
+        "李龙云"
+      ],
+      "playwrights": [
+        "李龙云"
+      ],
+      "aliases": [
+        "洒满月光的荒原-102李龙云-20230408号21修",
+        "洒满月光的荒原",
+        "洒满月光的荒原-102李龙云",
+        "李龙云 洒满月光的荒原"
+      ],
+      "category": "modern-play",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/scripts-中国现代多幕剧独幕剧/洒满月光的荒原-102李龙云-20230408号21修.pdf",
+      "filename": "洒满月光的荒原-102李龙云-20230408号21修.pdf",
+      "bytes": 7650403,
+      "sha256": "9d495d98c8f21ee28642667046555562d95e1ae898513a9f91d24b04325b8ec6",
+      "pageCount": 102,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 102
+      },
+      "metadataSource": "filename + PDF Info",
+      "authorLocator": "原始文件名署名",
+      "filenamePageHint": 102,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-play-ea16c9b9ed937f4c",
+      "title": "桑树坪纪事",
+      "authors": [
+        "陈子度"
+      ],
+      "playwrights": [
+        "陈子度"
+      ],
+      "aliases": [
+        "桑树坪纪事-69陈子度等-20160511号精修",
+        "桑树坪纪事",
+        "桑树坪纪事-69陈子度等",
+        "陈子度 桑树坪纪事"
+      ],
+      "category": "modern-play",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/scripts-中国现代多幕剧独幕剧/桑树坪纪事-69陈子度等-20160511号精修.pdf",
+      "filename": "桑树坪纪事-69陈子度等-20160511号精修.pdf",
+      "bytes": 2075080,
+      "sha256": "8574b3703e7e4a317aeba88c143d6332215b09a0b11cc2ae466998fe33f9c0a6",
+      "pageCount": 69,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 69
+      },
+      "metadataSource": "filename + PDF Info",
+      "authorLocator": "原始文件名署名",
+      "filenamePageHint": 69,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-play-c170ae1ffac6f80b",
+      "title": "上海屋檐下",
+      "authors": [
+        "夏衍"
+      ],
+      "playwrights": [
+        "夏衍"
+      ],
+      "aliases": [
+        "上海屋檐下-74夏衍-20230408号21修",
+        "上海屋檐下",
+        "上海屋檐下-74夏衍",
+        "夏衍 上海屋檐下"
+      ],
+      "category": "modern-play",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/scripts-中国现代多幕剧独幕剧/上海屋檐下-74夏衍-20230408号21修.pdf",
+      "filename": "上海屋檐下-74夏衍-20230408号21修.pdf",
+      "bytes": 2412234,
+      "sha256": "37c3a7507c4a7269c20622e027cd9aa0963c42f9719fc98b4acec6db8cc41bf0",
+      "pageCount": 74,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 74
+      },
+      "metadataSource": "filename + PDF Info",
+      "authorLocator": "原始文件名署名",
+      "filenamePageHint": 74,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-play-bfdfe6f827813aae",
+      "title": "升官图",
+      "authors": [
+        "陈白尘"
+      ],
+      "playwrights": [
+        "陈白尘"
+      ],
+      "aliases": [
+        "升官图-87陈白尘-20191224号20修",
+        "升官图",
+        "升官图-87陈白尘",
+        "陈白尘 升官图"
+      ],
+      "category": "modern-play",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/scripts-中国现代多幕剧独幕剧/升官图-87陈白尘-20191224号20修.pdf",
+      "filename": "升官图-87陈白尘-20191224号20修.pdf",
+      "bytes": 1542710,
+      "sha256": "a1c4425a82104aa1bab3733495bd84ef7073f426a64c95fc7092464b1c2e6f33",
+      "pageCount": 87,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 87
+      },
+      "metadataSource": "filename + PDF Info",
+      "authorLocator": "原始文件名署名",
+      "filenamePageHint": 87,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-play-30ff0c0ce3b9e4b3",
+      "title": "十五桩离婚案的调查剖析",
+      "authors": [
+        "刘树纲"
+      ],
+      "playwrights": [
+        "刘树纲"
+      ],
+      "aliases": [
+        "十五桩离婚案的调查剖析-85刘树纲-20200228号20修",
+        "十五桩离婚案的调查剖析",
+        "十五桩离婚案的调查剖析-85刘树纲",
+        "刘树纲 十五桩离婚案的调查剖析"
+      ],
+      "category": "modern-play",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/scripts-中国现代多幕剧独幕剧/十五桩离婚案的调查剖析-85刘树纲-20200228号20修.pdf",
+      "filename": "十五桩离婚案的调查剖析-85刘树纲-20200228号20修.pdf",
+      "bytes": 2546375,
+      "sha256": "ef208940bb830d796d797d13a165d3dc5075afb31c6cae14f6e8d9e6c73abb71",
+      "pageCount": 85,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 85
+      },
+      "metadataSource": "filename + PDF Info",
+      "authorLocator": "原始文件名署名",
+      "filenamePageHint": 85,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-play-e9e75b69b62ef7e4",
+      "title": "同船过渡",
+      "authors": [
+        "沈虹光"
+      ],
+      "playwrights": [
+        "沈虹光"
+      ],
+      "aliases": [
+        "同船过渡-53沈虹光-20210218号20修",
+        "同船过渡",
+        "同船过渡-53沈虹光",
+        "沈虹光 同船过渡"
+      ],
+      "category": "modern-play",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/scripts-中国现代多幕剧独幕剧/同船过渡-53沈虹光-20210218号20修.pdf",
+      "filename": "同船过渡-53沈虹光-20210218号20修.pdf",
+      "bytes": 1359460,
+      "sha256": "414b9546a7b185de502a64639fb0218c1674f9209f60c9e6ff4bb9ed366ab3b3",
+      "pageCount": 53,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 53
+      },
+      "metadataSource": "filename + PDF Info",
+      "authorLocator": "原始文件名署名",
+      "filenamePageHint": 53,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-play-b2e4bbc0bc249c9b",
+      "title": "小井胡同",
+      "authors": [
+        "李龙云"
+      ],
+      "playwrights": [
+        "李龙云"
+      ],
+      "aliases": [
+        "小井胡同-96李龙云-20200512号20修",
+        "小井胡同",
+        "小井胡同-96李龙云",
+        "李龙云 小井胡同"
+      ],
+      "category": "modern-play",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/scripts-中国现代多幕剧独幕剧/小井胡同-96李龙云-20200512号20修.pdf",
+      "filename": "小井胡同-96李龙云-20200512号20修.pdf",
+      "bytes": 2728240,
+      "sha256": "a67780646c3b65d6aca6be6c02dc3996fc118d9c31fdc6e600bcde05f16624d8",
+      "pageCount": 96,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 96
+      },
+      "metadataSource": "filename + PDF Info",
+      "authorLocator": "原始文件名署名",
+      "filenamePageHint": 96,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-play-0305bd87d2fa0ad3",
+      "title": "夜店",
+      "authors": [
+        "柯灵",
+        "朱梵",
+        "师陀"
+      ],
+      "playwrights": [
+        "柯灵",
+        "朱梵",
+        "师陀"
+      ],
+      "aliases": [
+        "夜店-98柯灵朱梵师陀-20210219号20修",
+        "夜店",
+        "夜店-98柯灵朱梵师陀",
+        "柯灵 夜店",
+        "朱梵 夜店",
+        "师陀 夜店"
+      ],
+      "category": "modern-play",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/scripts-中国现代多幕剧独幕剧/夜店-98柯灵朱梵师陀-20210219号20修.pdf",
+      "filename": "夜店-98柯灵朱梵师陀-20210219号20修.pdf",
+      "bytes": 3487090,
+      "sha256": "17f88288a888c84339a4a07646d7b701429b980a0eb6ae99a3c588039c2194b7",
+      "pageCount": 126,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 126
+      },
+      "metadataSource": "filename + PDF Info",
+      "authorLocator": "原始文件名署名",
+      "filenamePageHint": 98,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-play-c4d1fe41a2f19502",
+      "title": "一只马蜂",
+      "authors": [
+        "丁西林"
+      ],
+      "playwrights": [
+        "丁西林"
+      ],
+      "aliases": [
+        "一只马蜂-22丁西林-20210207号20修",
+        "一只马蜂",
+        "一只马蜂-22丁西林",
+        "丁西林 一只马蜂"
+      ],
+      "category": "modern-play",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/scripts-中国现代多幕剧独幕剧/一只马蜂-22丁西林-20210207号20修.pdf",
+      "filename": "一只马蜂-22丁西林-20210207号20修.pdf",
+      "bytes": 2002325,
+      "sha256": "a4e4c410cadb4fed16bd51ca6e45e0a584e6ce5bf18a30aeff20fab0ea23b0d9",
+      "pageCount": 22,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 22
+      },
+      "metadataSource": "filename + PDF Info",
+      "authorLocator": "原始文件名署名",
+      "filenamePageHint": 22,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-play-1d94d3fad1a4408a",
+      "title": "有一种毒药",
+      "authors": [
+        "万方"
+      ],
+      "playwrights": [
+        "万方"
+      ],
+      "aliases": [
+        "有一种毒药-64万方-20230408号21修",
+        "有一种毒药",
+        "有一种毒药-64万方",
+        "万方 有一种毒药"
+      ],
+      "category": "modern-play",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/scripts-中国现代多幕剧独幕剧/有一种毒药-64万方-20230408号21修.pdf",
+      "filename": "有一种毒药-64万方-20230408号21修.pdf",
+      "bytes": 2083226,
+      "sha256": "1ad183161975037dc7172ae0c90cc68ee307a4c03b4fc1c77e45114fc6cec3d0",
+      "pageCount": 64,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": "中国话剧百年剧作选  2000-2007年  第十九卷",
+        "author": "刘厚生，胡可，徐晓钟主编",
+        "pageCount": 64
+      },
+      "metadataSource": "filename + PDF Info",
+      "authorLocator": "原始文件名署名",
+      "filenamePageHint": 64,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-play-eacca8cbdcbd78b5",
+      "title": "原野",
+      "authors": [
+        "曹禺"
+      ],
+      "playwrights": [
+        "曹禺"
+      ],
+      "aliases": [
+        "原野-186曹禺-20230408号21修",
+        "原野",
+        "原野-186曹禺",
+        "曹禺 原野"
+      ],
+      "category": "modern-play",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/scripts-中国现代多幕剧独幕剧/原野-186曹禺-20230408号21修.pdf",
+      "filename": "原野-186曹禺-20230408号21修.pdf",
+      "bytes": 3302030,
+      "sha256": "ef880dddbc0f39d1d418cebd2fdf08a995d05cfff153c5bfc02d4346c3983ecb",
+      "pageCount": 186,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 186
+      },
+      "metadataSource": "filename + PDF Info",
+      "authorLocator": "原始文件名署名",
+      "filenamePageHint": 186,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-play-8c6b0358f31614a2",
+      "title": "赵氏孤儿",
+      "authors": [
+        "金海曙"
+      ],
+      "playwrights": [
+        "金海曙"
+      ],
+      "aliases": [
+        "赵氏孤儿-98金海曙-20170216号重精修",
+        "赵氏孤儿",
+        "赵氏孤儿-98金海曙",
+        "金海曙 赵氏孤儿"
+      ],
+      "category": "modern-play",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/scripts-中国现代多幕剧独幕剧/赵氏孤儿-98金海曙-20170216号重精修.pdf",
+      "filename": "赵氏孤儿-98金海曙-20170216号重精修.pdf",
+      "bytes": 1798407,
+      "sha256": "4dccd0e19b9e592f5d884b5e12ca95ef1d82e6db74c97cbb3dc0cd72a6a19618",
+      "pageCount": 98,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 98
+      },
+      "metadataSource": "filename + PDF Info",
+      "authorLocator": "原始文件名署名",
+      "filenamePageHint": 98,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-play-34ed44bdb8bac404",
+      "title": "WM我们",
+      "authors": [
+        "王培公"
+      ],
+      "playwrights": [
+        "王培公"
+      ],
+      "aliases": [
+        "WM我们-53王培公-20191217号20修",
+        "WM我们",
+        "WM我们-53王培公",
+        "王培公 WM我们",
+        "我们",
+        "WM"
+      ],
+      "category": "modern-play",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/scripts-中国现代多幕剧独幕剧/WM我们-53王培公-20191217号20修.pdf",
+      "filename": "WM我们-53王培公-20191217号20修.pdf",
+      "bytes": 1266121,
+      "sha256": "cb1f6dc994498df41f9bc14c7f5396582ad9c741edb143523e8b966035e0f6e2",
+      "pageCount": 53,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 53
+      },
+      "metadataSource": "filename + PDF Info",
+      "authorLocator": "原始文件名署名",
+      "filenamePageHint": 53,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    },
+    {
+      "id": "owner-fdrive-20261108-play-f4966393558bb084",
+      "title": "www.com",
+      "authors": [
+        "喻荣军"
+      ],
+      "playwrights": [
+        "喻荣军"
+      ],
+      "aliases": [
+        "www.com-44喻荣军-20230408号21修",
+        "www.com",
+        "www.com-44喻荣军",
+        "喻荣军 www.com"
+      ],
+      "category": "modern-play",
+      "sourcePath": "",
+      "localRelPath": "private/intake-owner-approved-fdrive-20261108/scripts-中国现代多幕剧独幕剧/www.com-44喻荣军-20230408号21修.pdf",
+      "filename": "www.com-44喻荣军-20230408号21修.pdf",
+      "bytes": 5428486,
+      "sha256": "d1ed647da62831ec1b01198160e6eb816c9135d6e897df89b50cac395741c182",
+      "pageCount": 44,
+      "reviewStatus": "OWNER_APPROVED",
+      "formal": true,
+      "publicSearch": false,
+      "rightsNote": "业主于2026-11-08明确审核通过并授权入库和公共精准检索；卡片元数据公开可搜，PDF保留本机私有托管；不标记为公版或开放许可。",
+      "hosting": "private-local-pdf",
+      "pdfInfo": {
+        "title": null,
+        "author": null,
+        "pageCount": 44
+      },
+      "metadataSource": "filename + PDF Info",
+      "authorLocator": "原始文件名署名",
+      "filenamePageHint": 44,
+      "reviewedAt": "2026-11-08",
+      "approvalBasis": "2026-11-08 14:13 Asia/Shanghai：已通过审核；直接放入搜索引擎与 DiaMotif 库；直接可精准搜索",
+      "batchId": "intake-owner-approved-fdrive-20261108"
+    }
+  ],
+  "searchResources": [
+    {
+      "id": "owner-fdrive-20261108-book-6b1bf6bded9915dc",
+      "title": "编剧理论与技巧",
+      "category": "knowledge",
+      "topics": [
+        "编剧理论与技巧-20190219号重修",
+        "编剧理论与技巧",
+        "顾仲彝 编剧理论与技巧",
+        "顾仲彝",
+        "编剧理论与技巧-20190219号重修.pdf",
+        "戏剧书目"
+      ],
+      "subtopics": [
+        "dramaturgy"
+      ],
+      "summary": "戏剧理论书目；署名：顾仲彝；原文件：编剧理论与技巧-20190219号重修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "顾仲彝",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-book-6b1bf6bded9915dc",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "bibliography",
+      "theatreEvidence": "业主审核通过的戏剧理论书目；原文件 编剧理论与技巧-20190219号重修.pdf；SHA256 81ed6cbb60c2bc3cb00dc5cbee4f88580b765737ba238449c701b69266be052b。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 编剧理论与技巧-20190219号重修.pdf；SHA256 81ed6cbb60c2bc3cb00dc5cbee4f88580b765737ba238449c701b69266be052b"
+      },
+      "sourceRefs": [
+        {
+          "title": "编剧理论与技巧-20190219号重修.pdf",
+          "locator": "业主提供的本机PDF；411页；SHA256 81ed6cbb60c2bc3cb00dc5cbee4f88580b765737ba238449c701b69266be052b；hosting=private-local-pdf"
+        }
+      ]
+    },
+    {
+      "id": "owner-fdrive-20261108-book-b6ed96e824872ca1",
+      "title": "二十世纪中国戏剧整体观",
+      "category": "knowledge",
+      "topics": [
+        "二十世纪中国戏剧整体观 百家艺术课堂文库系列-2009-封-高-重修",
+        "二十世纪中国戏剧整体观",
+        "丁罗男 二十世纪中国戏剧整体观",
+        "丁罗男",
+        "二十世纪中国戏剧整体观 百家艺术课堂文库系列-2009-封-高-重修.pdf",
+        "戏剧书目"
+      ],
+      "subtopics": [
+        "history-theory"
+      ],
+      "summary": "戏剧理论书目；署名：丁罗男；原文件：二十世纪中国戏剧整体观 百家艺术课堂文库系列-2009-封-高-重修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "丁罗男",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-book-b6ed96e824872ca1",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "bibliography",
+      "theatreEvidence": "业主审核通过的戏剧理论书目；原文件 二十世纪中国戏剧整体观 百家艺术课堂文库系列-2009-封-高-重修.pdf；SHA256 2bfb13e735e610fe02ae59e0ee70fe1a7c10247913a5f38b41df7a973a206d91。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 二十世纪中国戏剧整体观 百家艺术课堂文库系列-2009-封-高-重修.pdf；SHA256 2bfb13e735e610fe02ae59e0ee70fe1a7c10247913a5f38b41df7a973a206d91"
+      },
+      "sourceRefs": [
+        {
+          "title": "二十世纪中国戏剧整体观 百家艺术课堂文库系列-2009-封-高-重修.pdf",
+          "locator": "业主提供的本机PDF；311页；SHA256 2bfb13e735e610fe02ae59e0ee70fe1a7c10247913a5f38b41df7a973a206d91；hosting=private-local-pdf"
+        }
+      ]
+    },
+    {
+      "id": "owner-fdrive-20261108-book-e085a3c223e55e6c",
+      "title": "话剧艺术概论",
+      "category": "knowledge",
+      "topics": [
+        "话剧艺术概论-20170913号重修正式版",
+        "话剧艺术概论",
+        "话剧艺术概论-20170913号重修正式版.pdf",
+        "戏剧书目"
+      ],
+      "subtopics": [
+        "history-theory"
+      ],
+      "summary": "戏剧理论书目；原文件：话剧艺术概论-20170913号重修正式版.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "业主提供的戏剧资料",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-book-e085a3c223e55e6c",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "bibliography",
+      "theatreEvidence": "业主审核通过的戏剧理论书目；原文件 话剧艺术概论-20170913号重修正式版.pdf；SHA256 ce228fb6864c23b27eec9004eeb5e0b9de0bdfe3d2cb03862acb30d35fa35c27。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 话剧艺术概论-20170913号重修正式版.pdf；SHA256 ce228fb6864c23b27eec9004eeb5e0b9de0bdfe3d2cb03862acb30d35fa35c27"
+      },
+      "sourceRefs": [
+        {
+          "title": "话剧艺术概论-20170913号重修正式版.pdf",
+          "locator": "业主提供的本机PDF；535页；SHA256 ce228fb6864c23b27eec9004eeb5e0b9de0bdfe3d2cb03862acb30d35fa35c27；hosting=private-local-pdf"
+        }
+      ]
+    },
+    {
+      "id": "owner-fdrive-20261108-book-e294679551c803b7",
+      "title": "论戏剧性",
+      "category": "knowledge",
+      "topics": [
+        "论戏剧性 修订版-20230525号20修",
+        "论戏剧性",
+        "论戏剧性 修订版",
+        "谭霈生 论戏剧性",
+        "谭霈生",
+        "论戏剧性 修订版-20230525号20修.pdf",
+        "戏剧书目"
+      ],
+      "subtopics": [
+        "history-theory"
+      ],
+      "summary": "戏剧理论书目；署名：谭霈生；原文件：论戏剧性 修订版-20230525号20修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "谭霈生",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-book-e294679551c803b7",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "bibliography",
+      "theatreEvidence": "业主审核通过的戏剧理论书目；原文件 论戏剧性 修订版-20230525号20修.pdf；SHA256 c0f15eccc4864518bcb443683c7597c814de88751eb3942457ecba04254bdb4b。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 论戏剧性 修订版-20230525号20修.pdf；SHA256 c0f15eccc4864518bcb443683c7597c814de88751eb3942457ecba04254bdb4b"
+      },
+      "sourceRefs": [
+        {
+          "title": "论戏剧性 修订版-20230525号20修.pdf",
+          "locator": "业主提供的本机PDF；324页；SHA256 c0f15eccc4864518bcb443683c7597c814de88751eb3942457ecba04254bdb4b；hosting=private-local-pdf"
+        }
+      ]
+    },
+    {
+      "id": "owner-fdrive-20261108-book-e00399d9b3f9e734",
+      "title": "罗锦鳞文集 上集",
+      "category": "knowledge",
+      "topics": [
+        "罗锦鳞文集 上集-20250324号20修",
+        "罗锦鳞文集 上集",
+        "罗锦鳞 罗锦鳞文集 上集",
+        "罗锦鳞文集",
+        "罗锦鳞",
+        "罗锦鳞文集 上集-20250324号20修.pdf",
+        "戏剧书目"
+      ],
+      "subtopics": [
+        "history-theory"
+      ],
+      "summary": "戏剧理论书目；署名：罗锦鳞；原文件：罗锦鳞文集 上集-20250324号20修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "罗锦鳞",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-book-e00399d9b3f9e734",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "bibliography",
+      "theatreEvidence": "业主审核通过的戏剧理论书目；原文件 罗锦鳞文集 上集-20250324号20修.pdf；SHA256 0aa2d1aaad98b2a751e0bb8081354b9dcb6bc8c44d809073dcdbbefe21676470。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 罗锦鳞文集 上集-20250324号20修.pdf；SHA256 0aa2d1aaad98b2a751e0bb8081354b9dcb6bc8c44d809073dcdbbefe21676470"
+      },
+      "sourceRefs": [
+        {
+          "title": "罗锦鳞文集 上集-20250324号20修.pdf",
+          "locator": "业主提供的本机PDF；433页；SHA256 0aa2d1aaad98b2a751e0bb8081354b9dcb6bc8c44d809073dcdbbefe21676470；hosting=private-local-pdf"
+        }
+      ]
+    },
+    {
+      "id": "owner-fdrive-20261108-book-f2bcfc366ba2b087",
+      "title": "罗锦鳞文集 下集",
+      "category": "knowledge",
+      "topics": [
+        "罗锦鳞文集 下集-20250324号20修",
+        "罗锦鳞文集 下集",
+        "罗锦鳞 罗锦鳞文集 下集",
+        "罗锦鳞文集",
+        "罗锦鳞",
+        "罗锦鳞文集 下集-20250324号20修.pdf",
+        "戏剧书目"
+      ],
+      "subtopics": [
+        "history-theory"
+      ],
+      "summary": "戏剧理论书目；署名：罗锦鳞；原文件：罗锦鳞文集 下集-20250324号20修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "罗锦鳞",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-book-f2bcfc366ba2b087",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "bibliography",
+      "theatreEvidence": "业主审核通过的戏剧理论书目；原文件 罗锦鳞文集 下集-20250324号20修.pdf；SHA256 37e6bc40a999fa889fe2871da19c218b1169faca35c12a7e1aadb91fde6720cd。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 罗锦鳞文集 下集-20250324号20修.pdf；SHA256 37e6bc40a999fa889fe2871da19c218b1169faca35c12a7e1aadb91fde6720cd"
+      },
+      "sourceRefs": [
+        {
+          "title": "罗锦鳞文集 下集-20250324号20修.pdf",
+          "locator": "业主提供的本机PDF；417页；SHA256 37e6bc40a999fa889fe2871da19c218b1169faca35c12a7e1aadb91fde6720cd；hosting=private-local-pdf"
+        }
+      ]
+    },
+    {
+      "id": "owner-fdrive-20261108-book-8fe056c12448acfa",
+      "title": "戏剧本体论",
+      "category": "knowledge",
+      "topics": [
+        "戏剧本体论 修订版-20230913号20修",
+        "戏剧本体论",
+        "戏剧本体论 修订版",
+        "谭霈生 戏剧本体论",
+        "谭霈生",
+        "戏剧本体论 修订版-20230913号20修.pdf",
+        "戏剧书目"
+      ],
+      "subtopics": [
+        "history-theory"
+      ],
+      "summary": "戏剧理论书目；署名：谭霈生；原文件：戏剧本体论 修订版-20230913号20修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "谭霈生",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-book-8fe056c12448acfa",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "bibliography",
+      "theatreEvidence": "业主审核通过的戏剧理论书目；原文件 戏剧本体论 修订版-20230913号20修.pdf；SHA256 19de3835eabedbba5a5daae3bcc3cc9ec195e74e8ef264c9089ba332d50d0826。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 戏剧本体论 修订版-20230913号20修.pdf；SHA256 19de3835eabedbba5a5daae3bcc3cc9ec195e74e8ef264c9089ba332d50d0826"
+      },
+      "sourceRefs": [
+        {
+          "title": "戏剧本体论 修订版-20230913号20修.pdf",
+          "locator": "业主提供的本机PDF；323页；SHA256 19de3835eabedbba5a5daae3bcc3cc9ec195e74e8ef264c9089ba332d50d0826；hosting=private-local-pdf"
+        }
+      ]
+    },
+    {
+      "id": "owner-fdrive-20261108-book-c91a7b54da2714a9",
+      "title": "戏剧鉴赏",
+      "category": "knowledge",
+      "topics": [
+        "戏剧鉴赏 傅谨-20231127号20修",
+        "戏剧鉴赏",
+        "戏剧鉴赏 傅谨",
+        "傅谨 戏剧鉴赏",
+        "傅谨",
+        "戏剧鉴赏 傅谨-20231127号20修.pdf",
+        "戏剧书目"
+      ],
+      "subtopics": [
+        "history-theory"
+      ],
+      "summary": "戏剧理论书目；署名：傅谨；原文件：戏剧鉴赏 傅谨-20231127号20修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "傅谨",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-book-c91a7b54da2714a9",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "bibliography",
+      "theatreEvidence": "业主审核通过的戏剧理论书目；原文件 戏剧鉴赏 傅谨-20231127号20修.pdf；SHA256 30fd94146fc8f81b28e9471c6596fa9d572254354bcf5fb1f725e07b04fed4ec。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 戏剧鉴赏 傅谨-20231127号20修.pdf；SHA256 30fd94146fc8f81b28e9471c6596fa9d572254354bcf5fb1f725e07b04fed4ec"
+      },
+      "sourceRefs": [
+        {
+          "title": "戏剧鉴赏 傅谨-20231127号20修.pdf",
+          "locator": "业主提供的本机PDF；314页；SHA256 30fd94146fc8f81b28e9471c6596fa9d572254354bcf5fb1f725e07b04fed4ec；hosting=private-local-pdf"
+        }
+      ]
+    },
+    {
+      "id": "owner-fdrive-20261108-book-38de5936e0d7180b",
+      "title": "戏剧鉴赏",
+      "category": "knowledge",
+      "topics": [
+        "戏剧鉴赏-杨占坤-20190104号精修",
+        "戏剧鉴赏",
+        "戏剧鉴赏-杨占坤",
+        "杨占坤 戏剧鉴赏",
+        "杨占坤",
+        "戏剧鉴赏-杨占坤-20190104号精修.pdf",
+        "戏剧书目"
+      ],
+      "subtopics": [
+        "history-theory"
+      ],
+      "summary": "戏剧理论书目；署名：杨占坤；原文件：戏剧鉴赏-杨占坤-20190104号精修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "杨占坤",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-book-38de5936e0d7180b",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "bibliography",
+      "theatreEvidence": "业主审核通过的戏剧理论书目；原文件 戏剧鉴赏-杨占坤-20190104号精修.pdf；SHA256 69812107a56d3d6213ee87a8133101c61c74591827e784d786c87e1d30c4b5d1。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 戏剧鉴赏-杨占坤-20190104号精修.pdf；SHA256 69812107a56d3d6213ee87a8133101c61c74591827e784d786c87e1d30c4b5d1"
+      },
+      "sourceRefs": [
+        {
+          "title": "戏剧鉴赏-杨占坤-20190104号精修.pdf",
+          "locator": "业主提供的本机PDF；422页；SHA256 69812107a56d3d6213ee87a8133101c61c74591827e784d786c87e1d30c4b5d1；hosting=private-local-pdf"
+        }
+      ]
+    },
+    {
+      "id": "owner-fdrive-20261108-book-392c1b31751fda68",
+      "title": "戏剧教育教学法及实用教程 编剧导演管理 中级至高级阶段",
+      "category": "knowledge",
+      "topics": [
+        "戏剧教育教学法及实用教程 编剧导演管理 中级至高级阶段-2022-封-高",
+        "戏剧教育教学法及实用教程 编剧导演管理 中级至高级阶段",
+        "陈珂 戏剧教育教学法及实用教程 编剧导演管理 中级至高级阶段",
+        "戏剧教育教学法及实用教程",
+        "陈珂",
+        "戏剧教育教学法及实用教程 编剧导演管理 中级至高级阶段-2022-封-高.pdf",
+        "戏剧书目"
+      ],
+      "subtopics": [
+        "dramaturgy",
+        "directing",
+        "production"
+      ],
+      "summary": "戏剧理论书目；署名：陈珂；原文件：戏剧教育教学法及实用教程 编剧导演管理 中级至高级阶段-2022-封-高.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "陈珂",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-book-392c1b31751fda68",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "bibliography",
+      "theatreEvidence": "业主审核通过的戏剧理论书目；原文件 戏剧教育教学法及实用教程 编剧导演管理 中级至高级阶段-2022-封-高.pdf；SHA256 6bf889e81d90ed6fd0ad4faa9c61d470bb6759815c0e7eae5bc7b67c213dc56a。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 戏剧教育教学法及实用教程 编剧导演管理 中级至高级阶段-2022-封-高.pdf；SHA256 6bf889e81d90ed6fd0ad4faa9c61d470bb6759815c0e7eae5bc7b67c213dc56a"
+      },
+      "sourceRefs": [
+        {
+          "title": "戏剧教育教学法及实用教程 编剧导演管理 中级至高级阶段-2022-封-高.pdf",
+          "locator": "业主提供的本机PDF；317页；SHA256 6bf889e81d90ed6fd0ad4faa9c61d470bb6759815c0e7eae5bc7b67c213dc56a；hosting=private-local-pdf"
+        }
+      ]
+    },
+    {
+      "id": "owner-fdrive-20261108-book-22c3b556f844a884",
+      "title": "戏剧教育教学法及实用教程 假装模仿扮演 启蒙至高级阶段 上",
+      "category": "knowledge",
+      "topics": [
+        "戏剧教育教学法及实用教程 假装模仿扮演 启蒙至高级阶段 上-2022-封-高",
+        "戏剧教育教学法及实用教程 假装模仿扮演 启蒙至高级阶段 上",
+        "陈珂 戏剧教育教学法及实用教程 假装模仿扮演 启蒙至高级阶段 上",
+        "戏剧教育教学法及实用教程",
+        "陈珂",
+        "戏剧教育教学法及实用教程 假装模仿扮演 启蒙至高级阶段 上-2022-封-高.pdf",
+        "戏剧书目"
+      ],
+      "subtopics": [
+        "performance"
+      ],
+      "summary": "戏剧理论书目；署名：陈珂；原文件：戏剧教育教学法及实用教程 假装模仿扮演 启蒙至高级阶段 上-2022-封-高.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "陈珂",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-book-22c3b556f844a884",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "bibliography",
+      "theatreEvidence": "业主审核通过的戏剧理论书目；原文件 戏剧教育教学法及实用教程 假装模仿扮演 启蒙至高级阶段 上-2022-封-高.pdf；SHA256 3062e434fb0f5aa402580432a6b48a7691105feebb38c3e5d8a76c92f6bfedfa。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 戏剧教育教学法及实用教程 假装模仿扮演 启蒙至高级阶段 上-2022-封-高.pdf；SHA256 3062e434fb0f5aa402580432a6b48a7691105feebb38c3e5d8a76c92f6bfedfa"
+      },
+      "sourceRefs": [
+        {
+          "title": "戏剧教育教学法及实用教程 假装模仿扮演 启蒙至高级阶段 上-2022-封-高.pdf",
+          "locator": "业主提供的本机PDF；292页；SHA256 3062e434fb0f5aa402580432a6b48a7691105feebb38c3e5d8a76c92f6bfedfa；hosting=private-local-pdf"
+        }
+      ]
+    },
+    {
+      "id": "owner-fdrive-20261108-book-f757b1d8c74c7de7",
+      "title": "戏剧教育教学法及实用教程 假装模仿扮演 启蒙至高级阶段 下",
+      "category": "knowledge",
+      "topics": [
+        "戏剧教育教学法及实用教程 假装模仿扮演 启蒙至高级阶段 下-2022-封-高",
+        "戏剧教育教学法及实用教程 假装模仿扮演 启蒙至高级阶段 下",
+        "陈珂 戏剧教育教学法及实用教程 假装模仿扮演 启蒙至高级阶段 下",
+        "戏剧教育教学法及实用教程",
+        "陈珂",
+        "戏剧教育教学法及实用教程 假装模仿扮演 启蒙至高级阶段 下-2022-封-高.pdf",
+        "戏剧书目"
+      ],
+      "subtopics": [
+        "performance"
+      ],
+      "summary": "戏剧理论书目；署名：陈珂；原文件：戏剧教育教学法及实用教程 假装模仿扮演 启蒙至高级阶段 下-2022-封-高.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "陈珂",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-book-f757b1d8c74c7de7",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "bibliography",
+      "theatreEvidence": "业主审核通过的戏剧理论书目；原文件 戏剧教育教学法及实用教程 假装模仿扮演 启蒙至高级阶段 下-2022-封-高.pdf；SHA256 56ee58b76a782998ba189a6bd26de26d497172f2e14a7ab40473c77e61a9a65d。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 戏剧教育教学法及实用教程 假装模仿扮演 启蒙至高级阶段 下-2022-封-高.pdf；SHA256 56ee58b76a782998ba189a6bd26de26d497172f2e14a7ab40473c77e61a9a65d"
+      },
+      "sourceRefs": [
+        {
+          "title": "戏剧教育教学法及实用教程 假装模仿扮演 启蒙至高级阶段 下-2022-封-高.pdf",
+          "locator": "业主提供的本机PDF；305页；SHA256 56ee58b76a782998ba189a6bd26de26d497172f2e14a7ab40473c77e61a9a65d；hosting=private-local-pdf"
+        }
+      ]
+    },
+    {
+      "id": "owner-fdrive-20261108-book-bca3a293f30ab5e3",
+      "title": "戏剧教育教学法及实用教程 声音与形体 小学至高中阶段",
+      "category": "knowledge",
+      "topics": [
+        "戏剧教育教学法及实用教程 声音与形体 小学至高中阶段-2022-封-高",
+        "戏剧教育教学法及实用教程 声音与形体 小学至高中阶段",
+        "陈珂 戏剧教育教学法及实用教程 声音与形体 小学至高中阶段",
+        "戏剧教育教学法及实用教程",
+        "陈珂",
+        "戏剧教育教学法及实用教程 声音与形体 小学至高中阶段-2022-封-高.pdf",
+        "戏剧书目"
+      ],
+      "subtopics": [
+        "voice",
+        "performance"
+      ],
+      "summary": "戏剧理论书目；署名：陈珂；原文件：戏剧教育教学法及实用教程 声音与形体 小学至高中阶段-2022-封-高.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "陈珂",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-book-bca3a293f30ab5e3",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "bibliography",
+      "theatreEvidence": "业主审核通过的戏剧理论书目；原文件 戏剧教育教学法及实用教程 声音与形体 小学至高中阶段-2022-封-高.pdf；SHA256 099f472d6ab66cbe9185c0480758e0326b2a3646684818a11404393ac48490a0。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 戏剧教育教学法及实用教程 声音与形体 小学至高中阶段-2022-封-高.pdf；SHA256 099f472d6ab66cbe9185c0480758e0326b2a3646684818a11404393ac48490a0"
+      },
+      "sourceRefs": [
+        {
+          "title": "戏剧教育教学法及实用教程 声音与形体 小学至高中阶段-2022-封-高.pdf",
+          "locator": "业主提供的本机PDF；149页；SHA256 099f472d6ab66cbe9185c0480758e0326b2a3646684818a11404393ac48490a0；hosting=private-local-pdf"
+        }
+      ]
+    },
+    {
+      "id": "owner-fdrive-20261108-book-408e52602da87abf",
+      "title": "戏剧艺术十五讲",
+      "category": "knowledge",
+      "topics": [
+        "戏剧艺术十五讲-20190421号精修",
+        "戏剧艺术十五讲",
+        "董健 戏剧艺术十五讲",
+        "马俊山 戏剧艺术十五讲",
+        "董健",
+        "马俊山",
+        "戏剧艺术十五讲-20190421号精修.pdf",
+        "戏剧书目"
+      ],
+      "subtopics": [
+        "history-theory"
+      ],
+      "summary": "戏剧理论书目；署名：董健、马俊山；原文件：戏剧艺术十五讲-20190421号精修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "董健、马俊山",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-book-408e52602da87abf",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "bibliography",
+      "theatreEvidence": "业主审核通过的戏剧理论书目；原文件 戏剧艺术十五讲-20190421号精修.pdf；SHA256 2dfac6a157db2369415f494f7f56b157ef8a6e2b457ae4fd363da3449b5a5a6d。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 戏剧艺术十五讲-20190421号精修.pdf；SHA256 2dfac6a157db2369415f494f7f56b157ef8a6e2b457ae4fd363da3449b5a5a6d"
+      },
+      "sourceRefs": [
+        {
+          "title": "戏剧艺术十五讲-20190421号精修.pdf",
+          "locator": "业主提供的本机PDF；403页；SHA256 2dfac6a157db2369415f494f7f56b157ef8a6e2b457ae4fd363da3449b5a5a6d；hosting=private-local-pdf"
+        }
+      ]
+    },
+    {
+      "id": "owner-fdrive-20261108-book-a2075e3edae908d4",
+      "title": "小学戏剧课堂课程教材四至六年级",
+      "category": "knowledge",
+      "topics": [
+        "小学戏剧课堂课程教材四至六年级-20180801号精修",
+        "小学戏剧课堂课程教材四至六年级",
+        "中央戏剧学院戏剧教育系 小学戏剧课堂课程教材四至六年级",
+        "小学戏剧课堂课程教材",
+        "小学戏剧课堂课程教材（4—6年级）",
+        "中央戏剧学院戏剧教育系",
+        "小学戏剧课堂课程教材四至六年级-20180801号精修.pdf",
+        "戏剧书目"
+      ],
+      "subtopics": [
+        "performance"
+      ],
+      "summary": "戏剧理论书目；署名：中央戏剧学院戏剧教育系；原文件：小学戏剧课堂课程教材四至六年级-20180801号精修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "中央戏剧学院戏剧教育系",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-book-a2075e3edae908d4",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "bibliography",
+      "theatreEvidence": "业主审核通过的戏剧理论书目；原文件 小学戏剧课堂课程教材四至六年级-20180801号精修.pdf；SHA256 9c5d86616b9cdc479e3b12b204d59b7213e559d9ede6962246527b62aea265aa。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 小学戏剧课堂课程教材四至六年级-20180801号精修.pdf；SHA256 9c5d86616b9cdc479e3b12b204d59b7213e559d9ede6962246527b62aea265aa"
+      },
+      "sourceRefs": [
+        {
+          "title": "小学戏剧课堂课程教材四至六年级-20180801号精修.pdf",
+          "locator": "业主提供的本机PDF；220页；SHA256 9c5d86616b9cdc479e3b12b204d59b7213e559d9ede6962246527b62aea265aa；hosting=private-local-pdf"
+        }
+      ]
+    },
+    {
+      "id": "owner-fdrive-20261108-book-785a9ac3a1d2039d",
+      "title": "中国话剧通史",
+      "category": "knowledge",
+      "topics": [
+        "中国话剧通史-2015-封-高",
+        "中国话剧通史",
+        "葛一虹 中国话剧通史",
+        "左莱 中国话剧通史",
+        "葛一虹",
+        "左莱",
+        "中国话剧通史-2015-封-高.pdf",
+        "戏剧书目"
+      ],
+      "subtopics": [
+        "history-theory"
+      ],
+      "summary": "戏剧理论书目；署名：葛一虹、左莱；原文件：中国话剧通史-2015-封-高.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "葛一虹、左莱",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-book-785a9ac3a1d2039d",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "bibliography",
+      "theatreEvidence": "业主审核通过的戏剧理论书目；原文件 中国话剧通史-2015-封-高.pdf；SHA256 595f3ba9c64394b55b109c2f38f3cf0754cd784b794d863792989d2b93a8ce7f。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 中国话剧通史-2015-封-高.pdf；SHA256 595f3ba9c64394b55b109c2f38f3cf0754cd784b794d863792989d2b93a8ce7f"
+      },
+      "sourceRefs": [
+        {
+          "title": "中国话剧通史-2015-封-高.pdf",
+          "locator": "业主提供的本机PDF；428页；SHA256 595f3ba9c64394b55b109c2f38f3cf0754cd784b794d863792989d2b93a8ce7f；hosting=private-local-pdf"
+        }
+      ]
+    },
+    {
+      "id": "owner-fdrive-20261108-book-f8b301cd26f01539",
+      "title": "中国话剧艺术史第1卷",
+      "category": "knowledge",
+      "topics": [
+        "中国话剧艺术史第1卷-2016-封-高",
+        "中国话剧艺术史第1卷",
+        "田本相 中国话剧艺术史第1卷",
+        "中国话剧艺术史",
+        "田本相",
+        "中国话剧艺术史第1卷-2016-封-高.pdf",
+        "戏剧书目"
+      ],
+      "subtopics": [
+        "history-theory"
+      ],
+      "summary": "戏剧理论书目；署名：田本相；原文件：中国话剧艺术史第1卷-2016-封-高.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "田本相",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-book-f8b301cd26f01539",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "bibliography",
+      "theatreEvidence": "业主审核通过的戏剧理论书目；原文件 中国话剧艺术史第1卷-2016-封-高.pdf；SHA256 cf02e7c01262081b09baa4b7cf6414ef0503b4c69c5e711c264aa75ee7f6549d。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 中国话剧艺术史第1卷-2016-封-高.pdf；SHA256 cf02e7c01262081b09baa4b7cf6414ef0503b4c69c5e711c264aa75ee7f6549d"
+      },
+      "sourceRefs": [
+        {
+          "title": "中国话剧艺术史第1卷-2016-封-高.pdf",
+          "locator": "业主提供的本机PDF；531页；SHA256 cf02e7c01262081b09baa4b7cf6414ef0503b4c69c5e711c264aa75ee7f6549d；hosting=private-local-pdf"
+        }
+      ]
+    },
+    {
+      "id": "owner-fdrive-20261108-book-9258349f0122d14c",
+      "title": "中国话剧艺术史第2卷",
+      "category": "knowledge",
+      "topics": [
+        "中国话剧艺术史第2卷-2016-封-高",
+        "中国话剧艺术史第2卷",
+        "田本相 中国话剧艺术史第2卷",
+        "中国话剧艺术史",
+        "田本相",
+        "中国话剧艺术史第2卷-2016-封-高.pdf",
+        "戏剧书目"
+      ],
+      "subtopics": [
+        "history-theory"
+      ],
+      "summary": "戏剧理论书目；署名：田本相；原文件：中国话剧艺术史第2卷-2016-封-高.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "田本相",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-book-9258349f0122d14c",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "bibliography",
+      "theatreEvidence": "业主审核通过的戏剧理论书目；原文件 中国话剧艺术史第2卷-2016-封-高.pdf；SHA256 fb00859dc13d284bdc8c68e6849988c17f3186d7fb24f2220c4d2d4ec4399cf6。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 中国话剧艺术史第2卷-2016-封-高.pdf；SHA256 fb00859dc13d284bdc8c68e6849988c17f3186d7fb24f2220c4d2d4ec4399cf6"
+      },
+      "sourceRefs": [
+        {
+          "title": "中国话剧艺术史第2卷-2016-封-高.pdf",
+          "locator": "业主提供的本机PDF；478页；SHA256 fb00859dc13d284bdc8c68e6849988c17f3186d7fb24f2220c4d2d4ec4399cf6；hosting=private-local-pdf"
+        }
+      ]
+    },
+    {
+      "id": "owner-fdrive-20261108-book-058b7efebe321f76",
+      "title": "中国话剧艺术史第3卷",
+      "category": "knowledge",
+      "topics": [
+        "中国话剧艺术史第3卷-2016-封-高",
+        "中国话剧艺术史第3卷",
+        "田本相 中国话剧艺术史第3卷",
+        "中国话剧艺术史",
+        "田本相",
+        "中国话剧艺术史第3卷-2016-封-高.pdf",
+        "戏剧书目"
+      ],
+      "subtopics": [
+        "history-theory"
+      ],
+      "summary": "戏剧理论书目；署名：田本相；原文件：中国话剧艺术史第3卷-2016-封-高.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "田本相",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-book-058b7efebe321f76",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "bibliography",
+      "theatreEvidence": "业主审核通过的戏剧理论书目；原文件 中国话剧艺术史第3卷-2016-封-高.pdf；SHA256 2de2862507b7ee86e53e0c6f7d1e39696bd1484a90aa8aa861c8ae40cf3ca0d7。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 中国话剧艺术史第3卷-2016-封-高.pdf；SHA256 2de2862507b7ee86e53e0c6f7d1e39696bd1484a90aa8aa861c8ae40cf3ca0d7"
+      },
+      "sourceRefs": [
+        {
+          "title": "中国话剧艺术史第3卷-2016-封-高.pdf",
+          "locator": "业主提供的本机PDF；471页；SHA256 2de2862507b7ee86e53e0c6f7d1e39696bd1484a90aa8aa861c8ae40cf3ca0d7；hosting=private-local-pdf"
+        }
+      ]
+    },
+    {
+      "id": "owner-fdrive-20261108-book-665d9aa9369b5a93",
+      "title": "中国话剧艺术史第4卷",
+      "category": "knowledge",
+      "topics": [
+        "中国话剧艺术史第4卷-2016-封-高",
+        "中国话剧艺术史第4卷",
+        "田本相 中国话剧艺术史第4卷",
+        "中国话剧艺术史",
+        "田本相",
+        "中国话剧艺术史第4卷-2016-封-高.pdf",
+        "戏剧书目"
+      ],
+      "subtopics": [
+        "history-theory"
+      ],
+      "summary": "戏剧理论书目；署名：田本相；原文件：中国话剧艺术史第4卷-2016-封-高.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "田本相",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-book-665d9aa9369b5a93",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "bibliography",
+      "theatreEvidence": "业主审核通过的戏剧理论书目；原文件 中国话剧艺术史第4卷-2016-封-高.pdf；SHA256 2ecf45725db9a72dae103b32319036506a2ebc1d0a0afb2e4651225be6062f78。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 中国话剧艺术史第4卷-2016-封-高.pdf；SHA256 2ecf45725db9a72dae103b32319036506a2ebc1d0a0afb2e4651225be6062f78"
+      },
+      "sourceRefs": [
+        {
+          "title": "中国话剧艺术史第4卷-2016-封-高.pdf",
+          "locator": "业主提供的本机PDF；510页；SHA256 2ecf45725db9a72dae103b32319036506a2ebc1d0a0afb2e4651225be6062f78；hosting=private-local-pdf"
+        }
+      ]
+    },
+    {
+      "id": "owner-fdrive-20261108-book-f6d346ecf7b2e8f3",
+      "title": "中国话剧艺术史第5卷",
+      "category": "knowledge",
+      "topics": [
+        "中国话剧艺术史第5卷-2016-封-高",
+        "中国话剧艺术史第5卷",
+        "田本相 中国话剧艺术史第5卷",
+        "中国话剧艺术史",
+        "田本相",
+        "中国话剧艺术史第5卷-2016-封-高.pdf",
+        "戏剧书目"
+      ],
+      "subtopics": [
+        "history-theory"
+      ],
+      "summary": "戏剧理论书目；署名：田本相；原文件：中国话剧艺术史第5卷-2016-封-高.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "田本相",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-book-f6d346ecf7b2e8f3",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "bibliography",
+      "theatreEvidence": "业主审核通过的戏剧理论书目；原文件 中国话剧艺术史第5卷-2016-封-高.pdf；SHA256 df8fee4154059b8d93a44ad2072b6422471d385bd2348bd762a7843a57a5f1af。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 中国话剧艺术史第5卷-2016-封-高.pdf；SHA256 df8fee4154059b8d93a44ad2072b6422471d385bd2348bd762a7843a57a5f1af"
+      },
+      "sourceRefs": [
+        {
+          "title": "中国话剧艺术史第5卷-2016-封-高.pdf",
+          "locator": "业主提供的本机PDF；489页；SHA256 df8fee4154059b8d93a44ad2072b6422471d385bd2348bd762a7843a57a5f1af；hosting=private-local-pdf"
+        }
+      ]
+    },
+    {
+      "id": "owner-fdrive-20261108-book-82a20d33ede9532a",
+      "title": "中国话剧艺术史第6卷",
+      "category": "knowledge",
+      "topics": [
+        "中国话剧艺术史第6卷-2016-封-高",
+        "中国话剧艺术史第6卷",
+        "田本相 中国话剧艺术史第6卷",
+        "中国话剧艺术史",
+        "田本相",
+        "中国话剧艺术史第6卷-2016-封-高.pdf",
+        "戏剧书目"
+      ],
+      "subtopics": [
+        "history-theory"
+      ],
+      "summary": "戏剧理论书目；署名：田本相；原文件：中国话剧艺术史第6卷-2016-封-高.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "田本相",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-book-82a20d33ede9532a",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "bibliography",
+      "theatreEvidence": "业主审核通过的戏剧理论书目；原文件 中国话剧艺术史第6卷-2016-封-高.pdf；SHA256 a95a3d6966cee2d91826279da1aca3c1970dc610b4acd56e431c7795ed30efa3。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 中国话剧艺术史第6卷-2016-封-高.pdf；SHA256 a95a3d6966cee2d91826279da1aca3c1970dc610b4acd56e431c7795ed30efa3"
+      },
+      "sourceRefs": [
+        {
+          "title": "中国话剧艺术史第6卷-2016-封-高.pdf",
+          "locator": "业主提供的本机PDF；514页；SHA256 a95a3d6966cee2d91826279da1aca3c1970dc610b4acd56e431c7795ed30efa3；hosting=private-local-pdf"
+        }
+      ]
+    },
+    {
+      "id": "owner-fdrive-20261108-book-fa8ec94f557fd960",
+      "title": "中国话剧艺术史第7卷",
+      "category": "knowledge",
+      "topics": [
+        "中国话剧艺术史第7卷-2016-封-高",
+        "中国话剧艺术史第7卷",
+        "田本相 中国话剧艺术史第7卷",
+        "中国话剧艺术史",
+        "田本相",
+        "中国话剧艺术史第7卷-2016-封-高.pdf",
+        "戏剧书目"
+      ],
+      "subtopics": [
+        "history-theory"
+      ],
+      "summary": "戏剧理论书目；署名：田本相；原文件：中国话剧艺术史第7卷-2016-封-高.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "田本相",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-book-fa8ec94f557fd960",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "bibliography",
+      "theatreEvidence": "业主审核通过的戏剧理论书目；原文件 中国话剧艺术史第7卷-2016-封-高.pdf；SHA256 a5aed31ca8f5557cc70285fd67df20cf7eddb575d78766f3fc224b093bc867fa。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 中国话剧艺术史第7卷-2016-封-高.pdf；SHA256 a5aed31ca8f5557cc70285fd67df20cf7eddb575d78766f3fc224b093bc867fa"
+      },
+      "sourceRefs": [
+        {
+          "title": "中国话剧艺术史第7卷-2016-封-高.pdf",
+          "locator": "业主提供的本机PDF；434页；SHA256 a5aed31ca8f5557cc70285fd67df20cf7eddb575d78766f3fc224b093bc867fa；hosting=private-local-pdf"
+        }
+      ]
+    },
+    {
+      "id": "owner-fdrive-20261108-book-f4bba5f622a8b43c",
+      "title": "中国话剧艺术史第8卷",
+      "category": "knowledge",
+      "topics": [
+        "中国话剧艺术史第8卷-2016-封-高",
+        "中国话剧艺术史第8卷",
+        "田本相 中国话剧艺术史第8卷",
+        "中国话剧艺术史",
+        "田本相",
+        "中国话剧艺术史第8卷-2016-封-高.pdf",
+        "戏剧书目"
+      ],
+      "subtopics": [
+        "history-theory"
+      ],
+      "summary": "戏剧理论书目；署名：田本相；原文件：中国话剧艺术史第8卷-2016-封-高.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "田本相",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-book-f4bba5f622a8b43c",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "bibliography",
+      "theatreEvidence": "业主审核通过的戏剧理论书目；原文件 中国话剧艺术史第8卷-2016-封-高.pdf；SHA256 aa3aeda0b230c02cc732447a1f14f4a52b0f69148b548be5088cf76b25f411a5。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 中国话剧艺术史第8卷-2016-封-高.pdf；SHA256 aa3aeda0b230c02cc732447a1f14f4a52b0f69148b548be5088cf76b25f411a5"
+      },
+      "sourceRefs": [
+        {
+          "title": "中国话剧艺术史第8卷-2016-封-高.pdf",
+          "locator": "业主提供的本机PDF；405页；SHA256 aa3aeda0b230c02cc732447a1f14f4a52b0f69148b548be5088cf76b25f411a5；hosting=private-local-pdf"
+        }
+      ]
+    },
+    {
+      "id": "owner-fdrive-20261108-book-b196ac6904b62ab6",
+      "title": "中国话剧艺术史第9卷",
+      "category": "knowledge",
+      "topics": [
+        "中国话剧艺术史第9卷-2016-封-高",
+        "中国话剧艺术史第9卷",
+        "田本相 中国话剧艺术史第9卷",
+        "中国话剧艺术史",
+        "田本相",
+        "中国话剧艺术史第9卷-2016-封-高.pdf",
+        "戏剧书目"
+      ],
+      "subtopics": [
+        "history-theory"
+      ],
+      "summary": "戏剧理论书目；署名：田本相；原文件：中国话剧艺术史第9卷-2016-封-高.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "田本相",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-book-b196ac6904b62ab6",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "bibliography",
+      "theatreEvidence": "业主审核通过的戏剧理论书目；原文件 中国话剧艺术史第9卷-2016-封-高.pdf；SHA256 ee4634c534a9845e97634638a9b1f0bcf36936a1ad71f58cab373e75bea22deb。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 中国话剧艺术史第9卷-2016-封-高.pdf；SHA256 ee4634c534a9845e97634638a9b1f0bcf36936a1ad71f58cab373e75bea22deb"
+      },
+      "sourceRefs": [
+        {
+          "title": "中国话剧艺术史第9卷-2016-封-高.pdf",
+          "locator": "业主提供的本机PDF；317页；SHA256 ee4634c534a9845e97634638a9b1f0bcf36936a1ad71f58cab373e75bea22deb；hosting=private-local-pdf"
+        }
+      ]
+    },
+    {
+      "id": "owner-fdrive-20261108-play-0f618cc772165e54",
+      "title": "暗恋桃花源",
+      "category": "scripts",
+      "topics": [
+        "暗恋桃花源-144赖声川-20201013号20修",
+        "暗恋桃花源",
+        "暗恋桃花源-144赖声川",
+        "赖声川 暗恋桃花源",
+        "赖声川",
+        "暗恋桃花源-144赖声川-20201013号20修.pdf",
+        "话剧剧本"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "现代话剧剧本；署名：赖声川；原文件：暗恋桃花源-144赖声川-20201013号20修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "赖声川",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-play-0f618cc772165e54",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "业主审核通过的现代话剧剧本；原文件 暗恋桃花源-144赖声川-20201013号20修.pdf；SHA256 19f6e4b383b2bf9d61240e9cb8ca947274b78cb333ae3100a929f45abcab39c4。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 暗恋桃花源-144赖声川-20201013号20修.pdf；SHA256 19f6e4b383b2bf9d61240e9cb8ca947274b78cb333ae3100a929f45abcab39c4"
+      },
+      "sourceRefs": [
+        {
+          "title": "暗恋桃花源-144赖声川-20201013号20修.pdf",
+          "locator": "业主提供的本机PDF；144页；SHA256 19f6e4b383b2bf9d61240e9cb8ca947274b78cb333ae3100a929f45abcab39c4；hosting=private-local-pdf"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "赖声川:暗恋桃花源",
+        "versionKey": "19f6e4b383b2bf9d61240e9cb8ca947274b78cb333ae3100a929f45abcab39c4",
+        "author": "赖声川",
+        "language": "zh",
+        "edition": "暗恋桃花源-144赖声川-20201013号20修.pdf",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "owner-fdrive-20261108-play-f20ac03b88170c47",
+      "title": "北京人",
+      "category": "scripts",
+      "topics": [
+        "北京人-184曹禺-20230408号21修",
+        "北京人",
+        "北京人-184曹禺",
+        "曹禺 北京人",
+        "曹禺",
+        "北京人-184曹禺-20230408号21修.pdf",
+        "话剧剧本"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "现代话剧剧本；署名：曹禺；原文件：北京人-184曹禺-20230408号21修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "曹禺",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-play-f20ac03b88170c47",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "业主审核通过的现代话剧剧本；原文件 北京人-184曹禺-20230408号21修.pdf；SHA256 a0e7d368411023a8beeb768bcc5e434fe3e0876d1e2fb05b90b4435c02bc7cea。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 北京人-184曹禺-20230408号21修.pdf；SHA256 a0e7d368411023a8beeb768bcc5e434fe3e0876d1e2fb05b90b4435c02bc7cea"
+      },
+      "sourceRefs": [
+        {
+          "title": "北京人-184曹禺-20230408号21修.pdf",
+          "locator": "业主提供的本机PDF；184页；SHA256 a0e7d368411023a8beeb768bcc5e434fe3e0876d1e2fb05b90b4435c02bc7cea；hosting=private-local-pdf"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "曹禺:北京人",
+        "versionKey": "a0e7d368411023a8beeb768bcc5e434fe3e0876d1e2fb05b90b4435c02bc7cea",
+        "author": "曹禺",
+        "language": "zh",
+        "edition": "北京人-184曹禺-20230408号21修.pdf",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "owner-fdrive-20261108-play-5847c726bf03a155",
+      "title": "茶馆",
+      "category": "scripts",
+      "topics": [
+        "茶馆-71老舍-20230408号21修",
+        "茶馆",
+        "茶馆-71老舍",
+        "老舍 茶馆",
+        "老舍",
+        "茶馆-71老舍-20230408号21修.pdf",
+        "话剧剧本"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "现代话剧剧本；署名：老舍；原文件：茶馆-71老舍-20230408号21修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "老舍",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-play-5847c726bf03a155",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "业主审核通过的现代话剧剧本；原文件 茶馆-71老舍-20230408号21修.pdf；SHA256 47586e6650b35ad6bb7790a0ce60ee260bd5f18d065b2ac770fa9f7aa24dcebd。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 茶馆-71老舍-20230408号21修.pdf；SHA256 47586e6650b35ad6bb7790a0ce60ee260bd5f18d065b2ac770fa9f7aa24dcebd"
+      },
+      "sourceRefs": [
+        {
+          "title": "茶馆-71老舍-20230408号21修.pdf",
+          "locator": "业主提供的本机PDF；71页；SHA256 47586e6650b35ad6bb7790a0ce60ee260bd5f18d065b2ac770fa9f7aa24dcebd；hosting=private-local-pdf"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "老舍:茶馆",
+        "versionKey": "47586e6650b35ad6bb7790a0ce60ee260bd5f18d065b2ac770fa9f7aa24dcebd",
+        "author": "老舍",
+        "language": "zh",
+        "edition": "茶馆-71老舍-20230408号21修.pdf",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "owner-fdrive-20261108-play-61cafd82ee01b24b",
+      "title": "搭积木",
+      "category": "scripts",
+      "topics": [
+        "搭积木-50沈虹光-20170722号重修",
+        "搭积木",
+        "搭积木-50沈虹光",
+        "沈虹光 搭积木",
+        "沈虹光",
+        "搭积木-50沈虹光-20170722号重修.pdf",
+        "话剧剧本"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "现代话剧剧本；署名：沈虹光；原文件：搭积木-50沈虹光-20170722号重修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "沈虹光",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-play-61cafd82ee01b24b",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "业主审核通过的现代话剧剧本；原文件 搭积木-50沈虹光-20170722号重修.pdf；SHA256 2aef451f7cf4efebcd68a84bfda3f79bbdc5bd805856a697c5f4350ffd9677cd。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 搭积木-50沈虹光-20170722号重修.pdf；SHA256 2aef451f7cf4efebcd68a84bfda3f79bbdc5bd805856a697c5f4350ffd9677cd"
+      },
+      "sourceRefs": [
+        {
+          "title": "搭积木-50沈虹光-20170722号重修.pdf",
+          "locator": "业主提供的本机PDF；50页；SHA256 2aef451f7cf4efebcd68a84bfda3f79bbdc5bd805856a697c5f4350ffd9677cd；hosting=private-local-pdf"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "沈虹光:搭积木",
+        "versionKey": "2aef451f7cf4efebcd68a84bfda3f79bbdc5bd805856a697c5f4350ffd9677cd",
+        "author": "沈虹光",
+        "language": "zh",
+        "edition": "搭积木-50沈虹光-20170722号重修.pdf",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "owner-fdrive-20261108-play-5fb5e0a9d3faf205",
+      "title": "大雪地",
+      "category": "scripts",
+      "topics": [
+        "大雪地-87杨利民-20170823号重修",
+        "大雪地",
+        "大雪地-87杨利民",
+        "杨利民 大雪地",
+        "杨利民",
+        "大雪地-87杨利民-20170823号重修.pdf",
+        "话剧剧本"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "现代话剧剧本；署名：杨利民；原文件：大雪地-87杨利民-20170823号重修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "杨利民",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-play-5fb5e0a9d3faf205",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "业主审核通过的现代话剧剧本；原文件 大雪地-87杨利民-20170823号重修.pdf；SHA256 20fc8c1ed1d69485a5c32b32fa0f056e787f28dfb1739e11331acd49a72600b1。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 大雪地-87杨利民-20170823号重修.pdf；SHA256 20fc8c1ed1d69485a5c32b32fa0f056e787f28dfb1739e11331acd49a72600b1"
+      },
+      "sourceRefs": [
+        {
+          "title": "大雪地-87杨利民-20170823号重修.pdf",
+          "locator": "业主提供的本机PDF；87页；SHA256 20fc8c1ed1d69485a5c32b32fa0f056e787f28dfb1739e11331acd49a72600b1；hosting=private-local-pdf"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "杨利民:大雪地",
+        "versionKey": "20fc8c1ed1d69485a5c32b32fa0f056e787f28dfb1739e11331acd49a72600b1",
+        "author": "杨利民",
+        "language": "zh",
+        "edition": "大雪地-87杨利民-20170823号重修.pdf",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "owner-fdrive-20261108-play-fc5016ff5f68bfb6",
+      "title": "地质师",
+      "category": "scripts",
+      "topics": [
+        "地质师-67杨利民-20230408号21修",
+        "地质师",
+        "地质师-67杨利民",
+        "杨利民 地质师",
+        "杨利民",
+        "地质师-67杨利民-20230408号21修.pdf",
+        "话剧剧本"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "现代话剧剧本；署名：杨利民；原文件：地质师-67杨利民-20230408号21修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "杨利民",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-play-fc5016ff5f68bfb6",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "业主审核通过的现代话剧剧本；原文件 地质师-67杨利民-20230408号21修.pdf；SHA256 f9ff07c589f74ade56c6ed69a1e9aadda6816927b18eba99a2bd9240ac72a88f。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 地质师-67杨利民-20230408号21修.pdf；SHA256 f9ff07c589f74ade56c6ed69a1e9aadda6816927b18eba99a2bd9240ac72a88f"
+      },
+      "sourceRefs": [
+        {
+          "title": "地质师-67杨利民-20230408号21修.pdf",
+          "locator": "业主提供的本机PDF；67页；SHA256 f9ff07c589f74ade56c6ed69a1e9aadda6816927b18eba99a2bd9240ac72a88f；hosting=private-local-pdf"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "杨利民:地质师",
+        "versionKey": "f9ff07c589f74ade56c6ed69a1e9aadda6816927b18eba99a2bd9240ac72a88f",
+        "author": "杨利民",
+        "language": "zh",
+        "edition": "地质师-67杨利民-20230408号21修.pdf",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "owner-fdrive-20261108-play-c4170b7affb55688",
+      "title": "非常麻将",
+      "category": "scripts",
+      "topics": [
+        "非常麻将-65李六乙-20181207号重修",
+        "非常麻将",
+        "非常麻将-65李六乙",
+        "李六乙 非常麻将",
+        "李六乙",
+        "非常麻将-65李六乙-20181207号重修.pdf",
+        "话剧剧本"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "现代话剧剧本；署名：李六乙；原文件：非常麻将-65李六乙-20181207号重修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "李六乙",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-play-c4170b7affb55688",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "业主审核通过的现代话剧剧本；原文件 非常麻将-65李六乙-20181207号重修.pdf；SHA256 fdf2e823b163ec9d2e6399d4a9c43a215128339b0ce9543e9948fe3c42b0ddd8。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 非常麻将-65李六乙-20181207号重修.pdf；SHA256 fdf2e823b163ec9d2e6399d4a9c43a215128339b0ce9543e9948fe3c42b0ddd8"
+      },
+      "sourceRefs": [
+        {
+          "title": "非常麻将-65李六乙-20181207号重修.pdf",
+          "locator": "业主提供的本机PDF；65页；SHA256 fdf2e823b163ec9d2e6399d4a9c43a215128339b0ce9543e9948fe3c42b0ddd8；hosting=private-local-pdf"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "李六乙:非常麻将",
+        "versionKey": "fdf2e823b163ec9d2e6399d4a9c43a215128339b0ce9543e9948fe3c42b0ddd8",
+        "author": "李六乙",
+        "language": "zh",
+        "edition": "非常麻将-65李六乙-20181207号重修.pdf",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "owner-fdrive-20261108-play-0a1963cd543056a4",
+      "title": "风雪夜归人",
+      "category": "scripts",
+      "topics": [
+        "风雪夜归人-144吴祖光-20200313号20修",
+        "风雪夜归人",
+        "风雪夜归人-144吴祖光",
+        "吴祖光 风雪夜归人",
+        "吴祖光",
+        "风雪夜归人-144吴祖光-20200313号20修.pdf",
+        "话剧剧本"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "现代话剧剧本；署名：吴祖光；原文件：风雪夜归人-144吴祖光-20200313号20修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "吴祖光",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-play-0a1963cd543056a4",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "业主审核通过的现代话剧剧本；原文件 风雪夜归人-144吴祖光-20200313号20修.pdf；SHA256 71ebfbf5ba8a92b379cd091cabfd766e4a2ef778b3b6eec324cdc7ffa776d26b。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 风雪夜归人-144吴祖光-20200313号20修.pdf；SHA256 71ebfbf5ba8a92b379cd091cabfd766e4a2ef778b3b6eec324cdc7ffa776d26b"
+      },
+      "sourceRefs": [
+        {
+          "title": "风雪夜归人-144吴祖光-20200313号20修.pdf",
+          "locator": "业主提供的本机PDF；144页；SHA256 71ebfbf5ba8a92b379cd091cabfd766e4a2ef778b3b6eec324cdc7ffa776d26b；hosting=private-local-pdf"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "吴祖光:风雪夜归人",
+        "versionKey": "71ebfbf5ba8a92b379cd091cabfd766e4a2ef778b3b6eec324cdc7ffa776d26b",
+        "author": "吴祖光",
+        "language": "zh",
+        "edition": "风雪夜归人-144吴祖光-20200313号20修.pdf",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "owner-fdrive-20261108-play-7302c02690f4d888",
+      "title": "狗儿爷涅槃",
+      "category": "scripts",
+      "topics": [
+        "狗儿爷涅槃-64刘锦云-20230408号21修",
+        "狗儿爷涅槃",
+        "狗儿爷涅槃-64刘锦云",
+        "刘锦云 狗儿爷涅槃",
+        "刘锦云",
+        "狗儿爷涅槃-64刘锦云-20230408号21修.pdf",
+        "话剧剧本"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "现代话剧剧本；署名：刘锦云；原文件：狗儿爷涅槃-64刘锦云-20230408号21修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "刘锦云",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-play-7302c02690f4d888",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "业主审核通过的现代话剧剧本；原文件 狗儿爷涅槃-64刘锦云-20230408号21修.pdf；SHA256 c800bcf7d802a968aa05bb57cda5ed7fa33d8623e8eafbf04fe2039d90c493f7。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 狗儿爷涅槃-64刘锦云-20230408号21修.pdf；SHA256 c800bcf7d802a968aa05bb57cda5ed7fa33d8623e8eafbf04fe2039d90c493f7"
+      },
+      "sourceRefs": [
+        {
+          "title": "狗儿爷涅槃-64刘锦云-20230408号21修.pdf",
+          "locator": "业主提供的本机PDF；64页；SHA256 c800bcf7d802a968aa05bb57cda5ed7fa33d8623e8eafbf04fe2039d90c493f7；hosting=private-local-pdf"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "刘锦云:狗儿爷涅槃",
+        "versionKey": "c800bcf7d802a968aa05bb57cda5ed7fa33d8623e8eafbf04fe2039d90c493f7",
+        "author": "刘锦云",
+        "language": "zh",
+        "edition": "狗儿爷涅槃-64刘锦云-20230408号21修.pdf",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "owner-fdrive-20261108-play-941f1e5cb0f84856",
+      "title": "红白喜事",
+      "category": "scripts",
+      "topics": [
+        "红白喜事-91孟冰-20201001号20修",
+        "红白喜事",
+        "红白喜事-91孟冰",
+        "孟冰 红白喜事",
+        "孟冰",
+        "红白喜事-91孟冰-20201001号20修.pdf",
+        "话剧剧本"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "现代话剧剧本；署名：孟冰；原文件：红白喜事-91孟冰-20201001号20修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "孟冰",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-play-941f1e5cb0f84856",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "业主审核通过的现代话剧剧本；原文件 红白喜事-91孟冰-20201001号20修.pdf；SHA256 18f83e7a889ce008c0bef7f3d133f6e80a08c23fe2c9ab5615b35c3f9ecacb66。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 红白喜事-91孟冰-20201001号20修.pdf；SHA256 18f83e7a889ce008c0bef7f3d133f6e80a08c23fe2c9ab5615b35c3f9ecacb66"
+      },
+      "sourceRefs": [
+        {
+          "title": "红白喜事-91孟冰-20201001号20修.pdf",
+          "locator": "业主提供的本机PDF；91页；SHA256 18f83e7a889ce008c0bef7f3d133f6e80a08c23fe2c9ab5615b35c3f9ecacb66；hosting=private-local-pdf"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "孟冰:红白喜事",
+        "versionKey": "18f83e7a889ce008c0bef7f3d133f6e80a08c23fe2c9ab5615b35c3f9ecacb66",
+        "author": "孟冰",
+        "language": "zh",
+        "edition": "红白喜事-91孟冰-20201001号20修.pdf",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "owner-fdrive-20261108-play-f9934506f36a83d1",
+      "title": "红鼻子",
+      "category": "scripts",
+      "topics": [
+        "红鼻子-93姚一苇-20170823号3修",
+        "红鼻子",
+        "红鼻子-93姚一苇",
+        "姚一苇 红鼻子",
+        "姚一苇",
+        "红鼻子-93姚一苇-20170823号3修.pdf",
+        "话剧剧本"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "现代话剧剧本；署名：姚一苇；原文件：红鼻子-93姚一苇-20170823号3修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "姚一苇",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-play-f9934506f36a83d1",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "业主审核通过的现代话剧剧本；原文件 红鼻子-93姚一苇-20170823号3修.pdf；SHA256 a560e5629d4faab2e4b02d1f4533c9767fe3ee0e171ce75a44b51803249aa33e。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 红鼻子-93姚一苇-20170823号3修.pdf；SHA256 a560e5629d4faab2e4b02d1f4533c9767fe3ee0e171ce75a44b51803249aa33e"
+      },
+      "sourceRefs": [
+        {
+          "title": "红鼻子-93姚一苇-20170823号3修.pdf",
+          "locator": "业主提供的本机PDF；93页；SHA256 a560e5629d4faab2e4b02d1f4533c9767fe3ee0e171ce75a44b51803249aa33e；hosting=private-local-pdf"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "姚一苇:红鼻子",
+        "versionKey": "a560e5629d4faab2e4b02d1f4533c9767fe3ee0e171ce75a44b51803249aa33e",
+        "author": "姚一苇",
+        "language": "zh",
+        "edition": "红鼻子-93姚一苇-20170823号3修.pdf",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "owner-fdrive-20261108-play-7fc1e6c9850640b1",
+      "title": "获虎之夜",
+      "category": "scripts",
+      "topics": [
+        "获虎之夜-29田汉-20200323号20修",
+        "获虎之夜",
+        "获虎之夜-29田汉",
+        "田汉 获虎之夜",
+        "田汉",
+        "获虎之夜-29田汉-20200323号20修.pdf",
+        "话剧剧本"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "现代话剧剧本；署名：田汉；原文件：获虎之夜-29田汉-20200323号20修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "田汉",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-play-7fc1e6c9850640b1",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "业主审核通过的现代话剧剧本；原文件 获虎之夜-29田汉-20200323号20修.pdf；SHA256 28ad27e3b9e3ea8a9723e19ebda207138559559902a99061ef155a92e5b3814d。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 获虎之夜-29田汉-20200323号20修.pdf；SHA256 28ad27e3b9e3ea8a9723e19ebda207138559559902a99061ef155a92e5b3814d"
+      },
+      "sourceRefs": [
+        {
+          "title": "获虎之夜-29田汉-20200323号20修.pdf",
+          "locator": "业主提供的本机PDF；28页；SHA256 28ad27e3b9e3ea8a9723e19ebda207138559559902a99061ef155a92e5b3814d；hosting=private-local-pdf"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "田汉:获虎之夜",
+        "versionKey": "28ad27e3b9e3ea8a9723e19ebda207138559559902a99061ef155a92e5b3814d",
+        "author": "田汉",
+        "language": "zh",
+        "edition": "获虎之夜-29田汉-20200323号20修.pdf",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "owner-fdrive-20261108-play-6e2e3cb955f59f6c",
+      "title": "家",
+      "category": "scripts",
+      "topics": [
+        "家-206曹禺-20200224号20修",
+        "家",
+        "家-206曹禺",
+        "曹禺 家",
+        "曹禺",
+        "家-206曹禺-20200224号20修.pdf",
+        "话剧剧本"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "现代话剧剧本；署名：曹禺；原文件：家-206曹禺-20200224号20修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "曹禺",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-play-6e2e3cb955f59f6c",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "业主审核通过的现代话剧剧本；原文件 家-206曹禺-20200224号20修.pdf；SHA256 15f5b9b42d29498a37045b909efc96bac1ac9eeac6d6d55884882924d10e612b。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 家-206曹禺-20200224号20修.pdf；SHA256 15f5b9b42d29498a37045b909efc96bac1ac9eeac6d6d55884882924d10e612b"
+      },
+      "sourceRefs": [
+        {
+          "title": "家-206曹禺-20200224号20修.pdf",
+          "locator": "业主提供的本机PDF；206页；SHA256 15f5b9b42d29498a37045b909efc96bac1ac9eeac6d6d55884882924d10e612b；hosting=private-local-pdf"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "曹禺:家",
+        "versionKey": "15f5b9b42d29498a37045b909efc96bac1ac9eeac6d6d55884882924d10e612b",
+        "author": "曹禺",
+        "language": "zh",
+        "edition": "家-206曹禺-20200224号20修.pdf",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "owner-fdrive-20261108-play-41c48a365c2a9c55",
+      "title": "绝对信号",
+      "category": "scripts",
+      "topics": [
+        "绝对信号-60刘会远-20210218号20修",
+        "绝对信号",
+        "绝对信号-60刘会远",
+        "刘会远 绝对信号",
+        "刘会远",
+        "绝对信号-60刘会远-20210218号20修.pdf",
+        "话剧剧本"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "现代话剧剧本；署名：刘会远；原文件：绝对信号-60刘会远-20210218号20修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "刘会远",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-play-41c48a365c2a9c55",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "业主审核通过的现代话剧剧本；原文件 绝对信号-60刘会远-20210218号20修.pdf；SHA256 8c32a0181555bd10efd1a92260706b186e5247d9c7497794dd1977ff7d7b8d4c。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 绝对信号-60刘会远-20210218号20修.pdf；SHA256 8c32a0181555bd10efd1a92260706b186e5247d9c7497794dd1977ff7d7b8d4c"
+      },
+      "sourceRefs": [
+        {
+          "title": "绝对信号-60刘会远-20210218号20修.pdf",
+          "locator": "业主提供的本机PDF；60页；SHA256 8c32a0181555bd10efd1a92260706b186e5247d9c7497794dd1977ff7d7b8d4c；hosting=private-local-pdf"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "刘会远:绝对信号",
+        "versionKey": "8c32a0181555bd10efd1a92260706b186e5247d9c7497794dd1977ff7d7b8d4c",
+        "author": "刘会远",
+        "language": "zh",
+        "edition": "绝对信号-60刘会远-20210218号20修.pdf",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "owner-fdrive-20261108-play-15f7d08802843e43",
+      "title": "雷雨",
+      "category": "scripts",
+      "topics": [
+        "雷雨-181曹禺-20230408号21修",
+        "雷雨",
+        "雷雨-181曹禺",
+        "曹禺 雷雨",
+        "曹禺",
+        "雷雨-181曹禺-20230408号21修.pdf",
+        "话剧剧本"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "现代话剧剧本；署名：曹禺；原文件：雷雨-181曹禺-20230408号21修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "曹禺",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-play-15f7d08802843e43",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "业主审核通过的现代话剧剧本；原文件 雷雨-181曹禺-20230408号21修.pdf；SHA256 49001f98b0577ab694db666d836cc94442415a2cc8dc184852dce789ca341135。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 雷雨-181曹禺-20230408号21修.pdf；SHA256 49001f98b0577ab694db666d836cc94442415a2cc8dc184852dce789ca341135"
+      },
+      "sourceRefs": [
+        {
+          "title": "雷雨-181曹禺-20230408号21修.pdf",
+          "locator": "业主提供的本机PDF；181页；SHA256 49001f98b0577ab694db666d836cc94442415a2cc8dc184852dce789ca341135；hosting=private-local-pdf"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "曹禺:雷雨",
+        "versionKey": "49001f98b0577ab694db666d836cc94442415a2cc8dc184852dce789ca341135",
+        "author": "曹禺",
+        "language": "zh",
+        "edition": "雷雨-181曹禺-20230408号21修.pdf",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "owner-fdrive-20261108-play-2e05c1887c3877d1",
+      "title": "李白",
+      "category": "scripts",
+      "topics": [
+        "李白-80郭启宏-20200223号20修",
+        "李白",
+        "李白-80郭启宏",
+        "郭启宏 李白",
+        "郭启宏",
+        "李白-80郭启宏-20200223号20修.pdf",
+        "话剧剧本"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "现代话剧剧本；署名：郭启宏；原文件：李白-80郭启宏-20200223号20修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "郭启宏",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-play-2e05c1887c3877d1",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "业主审核通过的现代话剧剧本；原文件 李白-80郭启宏-20200223号20修.pdf；SHA256 a0954278a0ef028971e474cb2d18cb6a8f17dc1fd91bbf2ce66b5ef94adf28a3。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 李白-80郭启宏-20200223号20修.pdf；SHA256 a0954278a0ef028971e474cb2d18cb6a8f17dc1fd91bbf2ce66b5ef94adf28a3"
+      },
+      "sourceRefs": [
+        {
+          "title": "李白-80郭启宏-20200223号20修.pdf",
+          "locator": "业主提供的本机PDF；80页；SHA256 a0954278a0ef028971e474cb2d18cb6a8f17dc1fd91bbf2ce66b5ef94adf28a3；hosting=private-local-pdf"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "郭启宏:李白",
+        "versionKey": "a0954278a0ef028971e474cb2d18cb6a8f17dc1fd91bbf2ce66b5ef94adf28a3",
+        "author": "郭启宏",
+        "language": "zh",
+        "edition": "李白-80郭启宏-20200223号20修.pdf",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "owner-fdrive-20261108-play-1e9440f876492783",
+      "title": "恋爱的犀牛",
+      "category": "scripts",
+      "topics": [
+        "恋爱的犀牛-89廖一梅-20230408号21修",
+        "恋爱的犀牛",
+        "恋爱的犀牛-89廖一梅",
+        "廖一梅 恋爱的犀牛",
+        "廖一梅",
+        "恋爱的犀牛-89廖一梅-20230408号21修.pdf",
+        "话剧剧本"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "现代话剧剧本；署名：廖一梅；原文件：恋爱的犀牛-89廖一梅-20230408号21修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "廖一梅",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-play-1e9440f876492783",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "业主审核通过的现代话剧剧本；原文件 恋爱的犀牛-89廖一梅-20230408号21修.pdf；SHA256 4f51209c6a4ba712c340c2d93e1be233b97bbd0bef973ce9f62d84b67da83b09。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 恋爱的犀牛-89廖一梅-20230408号21修.pdf；SHA256 4f51209c6a4ba712c340c2d93e1be233b97bbd0bef973ce9f62d84b67da83b09"
+      },
+      "sourceRefs": [
+        {
+          "title": "恋爱的犀牛-89廖一梅-20230408号21修.pdf",
+          "locator": "业主提供的本机PDF；89页；SHA256 4f51209c6a4ba712c340c2d93e1be233b97bbd0bef973ce9f62d84b67da83b09；hosting=private-local-pdf"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "廖一梅:恋爱的犀牛",
+        "versionKey": "4f51209c6a4ba712c340c2d93e1be233b97bbd0bef973ce9f62d84b67da83b09",
+        "author": "廖一梅",
+        "language": "zh",
+        "edition": "恋爱的犀牛-89廖一梅-20230408号21修.pdf",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "owner-fdrive-20261108-play-f32162b7c11758e3",
+      "title": "绿荫里的红塑料桶",
+      "category": "scripts",
+      "topics": [
+        "绿荫里的红塑料桶-66孟冰-20170806号精修",
+        "绿荫里的红塑料桶",
+        "绿荫里的红塑料桶-66孟冰",
+        "孟冰 绿荫里的红塑料桶",
+        "孟冰",
+        "绿荫里的红塑料桶-66孟冰-20170806号精修.pdf",
+        "话剧剧本"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "现代话剧剧本；署名：孟冰；原文件：绿荫里的红塑料桶-66孟冰-20170806号精修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "孟冰",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-play-f32162b7c11758e3",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "业主审核通过的现代话剧剧本；原文件 绿荫里的红塑料桶-66孟冰-20170806号精修.pdf；SHA256 09da2e6119f1798c8a77d2a0c1c86934474d39702162eff5d59f8d4ea3bddda7。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 绿荫里的红塑料桶-66孟冰-20170806号精修.pdf；SHA256 09da2e6119f1798c8a77d2a0c1c86934474d39702162eff5d59f8d4ea3bddda7"
+      },
+      "sourceRefs": [
+        {
+          "title": "绿荫里的红塑料桶-66孟冰-20170806号精修.pdf",
+          "locator": "业主提供的本机PDF；66页；SHA256 09da2e6119f1798c8a77d2a0c1c86934474d39702162eff5d59f8d4ea3bddda7；hosting=private-local-pdf"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "孟冰:绿荫里的红塑料桶",
+        "versionKey": "09da2e6119f1798c8a77d2a0c1c86934474d39702162eff5d59f8d4ea3bddda7",
+        "author": "孟冰",
+        "language": "zh",
+        "edition": "绿荫里的红塑料桶-66孟冰-20170806号精修.pdf",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "owner-fdrive-20261108-play-a7c2bca8af0f7262",
+      "title": "骆驼祥子",
+      "category": "scripts",
+      "topics": [
+        "骆驼祥子-103梅阡-20230408号21修",
+        "骆驼祥子",
+        "骆驼祥子-103梅阡",
+        "梅阡 骆驼祥子",
+        "梅阡",
+        "骆驼祥子-103梅阡-20230408号21修.pdf",
+        "话剧剧本"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "现代话剧剧本；署名：梅阡；原文件：骆驼祥子-103梅阡-20230408号21修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "梅阡",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-play-a7c2bca8af0f7262",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "业主审核通过的现代话剧剧本；原文件 骆驼祥子-103梅阡-20230408号21修.pdf；SHA256 3493e20544bd8155483c7164d9bdf21c19e5d22f61cb009e62e765d361178d00。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 骆驼祥子-103梅阡-20230408号21修.pdf；SHA256 3493e20544bd8155483c7164d9bdf21c19e5d22f61cb009e62e765d361178d00"
+      },
+      "sourceRefs": [
+        {
+          "title": "骆驼祥子-103梅阡-20230408号21修.pdf",
+          "locator": "业主提供的本机PDF；103页；SHA256 3493e20544bd8155483c7164d9bdf21c19e5d22f61cb009e62e765d361178d00；hosting=private-local-pdf"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "梅阡:骆驼祥子",
+        "versionKey": "3493e20544bd8155483c7164d9bdf21c19e5d22f61cb009e62e765d361178d00",
+        "author": "梅阡",
+        "language": "zh",
+        "edition": "骆驼祥子-103梅阡-20230408号21修.pdf",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "owner-fdrive-20261108-play-ccb1412c354f14c5",
+      "title": "霓红灯下的哨兵",
+      "category": "scripts",
+      "topics": [
+        "霓红灯下的哨兵-95沈西蒙-20190316号重修",
+        "霓红灯下的哨兵",
+        "霓红灯下的哨兵-95沈西蒙",
+        "沈西蒙 霓红灯下的哨兵",
+        "霓虹灯下的哨兵",
+        "沈西蒙",
+        "霓红灯下的哨兵-95沈西蒙-20190316号重修.pdf",
+        "话剧剧本"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "现代话剧剧本；署名：沈西蒙；原文件：霓红灯下的哨兵-95沈西蒙-20190316号重修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "沈西蒙",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-play-ccb1412c354f14c5",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "业主审核通过的现代话剧剧本；原文件 霓红灯下的哨兵-95沈西蒙-20190316号重修.pdf；SHA256 408e1e8ccc344d3d0eb775a90d009b70d2f2fd89c1811f3c8aa991b19ecc5ab6。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 霓红灯下的哨兵-95沈西蒙-20190316号重修.pdf；SHA256 408e1e8ccc344d3d0eb775a90d009b70d2f2fd89c1811f3c8aa991b19ecc5ab6"
+      },
+      "sourceRefs": [
+        {
+          "title": "霓红灯下的哨兵-95沈西蒙-20190316号重修.pdf",
+          "locator": "业主提供的本机PDF；95页；SHA256 408e1e8ccc344d3d0eb775a90d009b70d2f2fd89c1811f3c8aa991b19ecc5ab6；hosting=private-local-pdf"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "沈西蒙:霓红灯下的哨兵",
+        "versionKey": "408e1e8ccc344d3d0eb775a90d009b70d2f2fd89c1811f3c8aa991b19ecc5ab6",
+        "author": "沈西蒙",
+        "language": "zh",
+        "edition": "霓红灯下的哨兵-95沈西蒙-20190316号重修.pdf",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "owner-fdrive-20261108-play-9df350eef726bec5",
+      "title": "棋人",
+      "category": "scripts",
+      "topics": [
+        "棋人-68过士行-20200302号20修",
+        "棋人",
+        "棋人-68过士行",
+        "过士行 棋人",
+        "过士行",
+        "棋人-68过士行-20200302号20修.pdf",
+        "话剧剧本"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "现代话剧剧本；署名：过士行；原文件：棋人-68过士行-20200302号20修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "过士行",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-play-9df350eef726bec5",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "业主审核通过的现代话剧剧本；原文件 棋人-68过士行-20200302号20修.pdf；SHA256 0dfe382a121eae7dbfb7e43b839dc559ceab3498ff345c65c2d63767c1c3e06d。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 棋人-68过士行-20200302号20修.pdf；SHA256 0dfe382a121eae7dbfb7e43b839dc559ceab3498ff345c65c2d63767c1c3e06d"
+      },
+      "sourceRefs": [
+        {
+          "title": "棋人-68过士行-20200302号20修.pdf",
+          "locator": "业主提供的本机PDF；68页；SHA256 0dfe382a121eae7dbfb7e43b839dc559ceab3498ff345c65c2d63767c1c3e06d；hosting=private-local-pdf"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "过士行:棋人",
+        "versionKey": "0dfe382a121eae7dbfb7e43b839dc559ceab3498ff345c65c2d63767c1c3e06d",
+        "author": "过士行",
+        "language": "zh",
+        "edition": "棋人-68过士行-20200302号20修.pdf",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "owner-fdrive-20261108-play-7179b4ee15bf2f8f",
+      "title": "日出",
+      "category": "scripts",
+      "topics": [
+        "日出-194曹禺-20230408号21修",
+        "日出",
+        "日出-194曹禺",
+        "曹禺 日出",
+        "曹禺",
+        "日出-194曹禺-20230408号21修.pdf",
+        "话剧剧本"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "现代话剧剧本；署名：曹禺；原文件：日出-194曹禺-20230408号21修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "曹禺",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-play-7179b4ee15bf2f8f",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "业主审核通过的现代话剧剧本；原文件 日出-194曹禺-20230408号21修.pdf；SHA256 430a285cb164a4a194f8c46b9ee59df0cb33c4341360952c0abcc4987f7919ea。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 日出-194曹禺-20230408号21修.pdf；SHA256 430a285cb164a4a194f8c46b9ee59df0cb33c4341360952c0abcc4987f7919ea"
+      },
+      "sourceRefs": [
+        {
+          "title": "日出-194曹禺-20230408号21修.pdf",
+          "locator": "业主提供的本机PDF；194页；SHA256 430a285cb164a4a194f8c46b9ee59df0cb33c4341360952c0abcc4987f7919ea；hosting=private-local-pdf"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "曹禺:日出",
+        "versionKey": "430a285cb164a4a194f8c46b9ee59df0cb33c4341360952c0abcc4987f7919ea",
+        "author": "曹禺",
+        "language": "zh",
+        "edition": "日出-194曹禺-20230408号21修.pdf",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "owner-fdrive-20261108-play-78aecdca933c7179",
+      "title": "阮玲玉",
+      "category": "scripts",
+      "topics": [
+        "阮玲玉-56刘锦云-20200225号20修",
+        "阮玲玉",
+        "阮玲玉-56刘锦云",
+        "刘锦云 阮玲玉",
+        "刘锦云",
+        "阮玲玉-56刘锦云-20200225号20修.pdf",
+        "话剧剧本"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "现代话剧剧本；署名：刘锦云；原文件：阮玲玉-56刘锦云-20200225号20修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "刘锦云",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-play-78aecdca933c7179",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "业主审核通过的现代话剧剧本；原文件 阮玲玉-56刘锦云-20200225号20修.pdf；SHA256 1f04f7cab7f65d961063d378384f6f638eb2c340662b4dd8e60d903fd49f0feb。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 阮玲玉-56刘锦云-20200225号20修.pdf；SHA256 1f04f7cab7f65d961063d378384f6f638eb2c340662b4dd8e60d903fd49f0feb"
+      },
+      "sourceRefs": [
+        {
+          "title": "阮玲玉-56刘锦云-20200225号20修.pdf",
+          "locator": "业主提供的本机PDF；56页；SHA256 1f04f7cab7f65d961063d378384f6f638eb2c340662b4dd8e60d903fd49f0feb；hosting=private-local-pdf"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "刘锦云:阮玲玉",
+        "versionKey": "1f04f7cab7f65d961063d378384f6f638eb2c340662b4dd8e60d903fd49f0feb",
+        "author": "刘锦云",
+        "language": "zh",
+        "edition": "阮玲玉-56刘锦云-20200225号20修.pdf",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "owner-fdrive-20261108-play-4493f7f73f969eb2",
+      "title": "洒满月光的荒原",
+      "category": "scripts",
+      "topics": [
+        "洒满月光的荒原-102李龙云-20230408号21修",
+        "洒满月光的荒原",
+        "洒满月光的荒原-102李龙云",
+        "李龙云 洒满月光的荒原",
+        "李龙云",
+        "洒满月光的荒原-102李龙云-20230408号21修.pdf",
+        "话剧剧本"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "现代话剧剧本；署名：李龙云；原文件：洒满月光的荒原-102李龙云-20230408号21修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "李龙云",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-play-4493f7f73f969eb2",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "业主审核通过的现代话剧剧本；原文件 洒满月光的荒原-102李龙云-20230408号21修.pdf；SHA256 9d495d98c8f21ee28642667046555562d95e1ae898513a9f91d24b04325b8ec6。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 洒满月光的荒原-102李龙云-20230408号21修.pdf；SHA256 9d495d98c8f21ee28642667046555562d95e1ae898513a9f91d24b04325b8ec6"
+      },
+      "sourceRefs": [
+        {
+          "title": "洒满月光的荒原-102李龙云-20230408号21修.pdf",
+          "locator": "业主提供的本机PDF；102页；SHA256 9d495d98c8f21ee28642667046555562d95e1ae898513a9f91d24b04325b8ec6；hosting=private-local-pdf"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "李龙云:洒满月光的荒原",
+        "versionKey": "9d495d98c8f21ee28642667046555562d95e1ae898513a9f91d24b04325b8ec6",
+        "author": "李龙云",
+        "language": "zh",
+        "edition": "洒满月光的荒原-102李龙云-20230408号21修.pdf",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "owner-fdrive-20261108-play-ea16c9b9ed937f4c",
+      "title": "桑树坪纪事",
+      "category": "scripts",
+      "topics": [
+        "桑树坪纪事-69陈子度等-20160511号精修",
+        "桑树坪纪事",
+        "桑树坪纪事-69陈子度等",
+        "陈子度 桑树坪纪事",
+        "陈子度",
+        "桑树坪纪事-69陈子度等-20160511号精修.pdf",
+        "话剧剧本"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "现代话剧剧本；署名：陈子度；原文件：桑树坪纪事-69陈子度等-20160511号精修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "陈子度",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-play-ea16c9b9ed937f4c",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "业主审核通过的现代话剧剧本；原文件 桑树坪纪事-69陈子度等-20160511号精修.pdf；SHA256 8574b3703e7e4a317aeba88c143d6332215b09a0b11cc2ae466998fe33f9c0a6。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 桑树坪纪事-69陈子度等-20160511号精修.pdf；SHA256 8574b3703e7e4a317aeba88c143d6332215b09a0b11cc2ae466998fe33f9c0a6"
+      },
+      "sourceRefs": [
+        {
+          "title": "桑树坪纪事-69陈子度等-20160511号精修.pdf",
+          "locator": "业主提供的本机PDF；69页；SHA256 8574b3703e7e4a317aeba88c143d6332215b09a0b11cc2ae466998fe33f9c0a6；hosting=private-local-pdf"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "陈子度:桑树坪纪事",
+        "versionKey": "8574b3703e7e4a317aeba88c143d6332215b09a0b11cc2ae466998fe33f9c0a6",
+        "author": "陈子度",
+        "language": "zh",
+        "edition": "桑树坪纪事-69陈子度等-20160511号精修.pdf",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "owner-fdrive-20261108-play-c170ae1ffac6f80b",
+      "title": "上海屋檐下",
+      "category": "scripts",
+      "topics": [
+        "上海屋檐下-74夏衍-20230408号21修",
+        "上海屋檐下",
+        "上海屋檐下-74夏衍",
+        "夏衍 上海屋檐下",
+        "夏衍",
+        "上海屋檐下-74夏衍-20230408号21修.pdf",
+        "话剧剧本"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "现代话剧剧本；署名：夏衍；原文件：上海屋檐下-74夏衍-20230408号21修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "夏衍",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-play-c170ae1ffac6f80b",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "业主审核通过的现代话剧剧本；原文件 上海屋檐下-74夏衍-20230408号21修.pdf；SHA256 37c3a7507c4a7269c20622e027cd9aa0963c42f9719fc98b4acec6db8cc41bf0。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 上海屋檐下-74夏衍-20230408号21修.pdf；SHA256 37c3a7507c4a7269c20622e027cd9aa0963c42f9719fc98b4acec6db8cc41bf0"
+      },
+      "sourceRefs": [
+        {
+          "title": "上海屋檐下-74夏衍-20230408号21修.pdf",
+          "locator": "业主提供的本机PDF；74页；SHA256 37c3a7507c4a7269c20622e027cd9aa0963c42f9719fc98b4acec6db8cc41bf0；hosting=private-local-pdf"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "夏衍:上海屋檐下",
+        "versionKey": "37c3a7507c4a7269c20622e027cd9aa0963c42f9719fc98b4acec6db8cc41bf0",
+        "author": "夏衍",
+        "language": "zh",
+        "edition": "上海屋檐下-74夏衍-20230408号21修.pdf",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "owner-fdrive-20261108-play-bfdfe6f827813aae",
+      "title": "升官图",
+      "category": "scripts",
+      "topics": [
+        "升官图-87陈白尘-20191224号20修",
+        "升官图",
+        "升官图-87陈白尘",
+        "陈白尘 升官图",
+        "陈白尘",
+        "升官图-87陈白尘-20191224号20修.pdf",
+        "话剧剧本"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "现代话剧剧本；署名：陈白尘；原文件：升官图-87陈白尘-20191224号20修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "陈白尘",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-play-bfdfe6f827813aae",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "业主审核通过的现代话剧剧本；原文件 升官图-87陈白尘-20191224号20修.pdf；SHA256 a1c4425a82104aa1bab3733495bd84ef7073f426a64c95fc7092464b1c2e6f33。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 升官图-87陈白尘-20191224号20修.pdf；SHA256 a1c4425a82104aa1bab3733495bd84ef7073f426a64c95fc7092464b1c2e6f33"
+      },
+      "sourceRefs": [
+        {
+          "title": "升官图-87陈白尘-20191224号20修.pdf",
+          "locator": "业主提供的本机PDF；87页；SHA256 a1c4425a82104aa1bab3733495bd84ef7073f426a64c95fc7092464b1c2e6f33；hosting=private-local-pdf"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "陈白尘:升官图",
+        "versionKey": "a1c4425a82104aa1bab3733495bd84ef7073f426a64c95fc7092464b1c2e6f33",
+        "author": "陈白尘",
+        "language": "zh",
+        "edition": "升官图-87陈白尘-20191224号20修.pdf",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "owner-fdrive-20261108-play-30ff0c0ce3b9e4b3",
+      "title": "十五桩离婚案的调查剖析",
+      "category": "scripts",
+      "topics": [
+        "十五桩离婚案的调查剖析-85刘树纲-20200228号20修",
+        "十五桩离婚案的调查剖析",
+        "十五桩离婚案的调查剖析-85刘树纲",
+        "刘树纲 十五桩离婚案的调查剖析",
+        "刘树纲",
+        "十五桩离婚案的调查剖析-85刘树纲-20200228号20修.pdf",
+        "话剧剧本"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "现代话剧剧本；署名：刘树纲；原文件：十五桩离婚案的调查剖析-85刘树纲-20200228号20修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "刘树纲",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-play-30ff0c0ce3b9e4b3",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "业主审核通过的现代话剧剧本；原文件 十五桩离婚案的调查剖析-85刘树纲-20200228号20修.pdf；SHA256 ef208940bb830d796d797d13a165d3dc5075afb31c6cae14f6e8d9e6c73abb71。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 十五桩离婚案的调查剖析-85刘树纲-20200228号20修.pdf；SHA256 ef208940bb830d796d797d13a165d3dc5075afb31c6cae14f6e8d9e6c73abb71"
+      },
+      "sourceRefs": [
+        {
+          "title": "十五桩离婚案的调查剖析-85刘树纲-20200228号20修.pdf",
+          "locator": "业主提供的本机PDF；85页；SHA256 ef208940bb830d796d797d13a165d3dc5075afb31c6cae14f6e8d9e6c73abb71；hosting=private-local-pdf"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "刘树纲:十五桩离婚案的调查剖析",
+        "versionKey": "ef208940bb830d796d797d13a165d3dc5075afb31c6cae14f6e8d9e6c73abb71",
+        "author": "刘树纲",
+        "language": "zh",
+        "edition": "十五桩离婚案的调查剖析-85刘树纲-20200228号20修.pdf",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "owner-fdrive-20261108-play-e9e75b69b62ef7e4",
+      "title": "同船过渡",
+      "category": "scripts",
+      "topics": [
+        "同船过渡-53沈虹光-20210218号20修",
+        "同船过渡",
+        "同船过渡-53沈虹光",
+        "沈虹光 同船过渡",
+        "沈虹光",
+        "同船过渡-53沈虹光-20210218号20修.pdf",
+        "话剧剧本"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "现代话剧剧本；署名：沈虹光；原文件：同船过渡-53沈虹光-20210218号20修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "沈虹光",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-play-e9e75b69b62ef7e4",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "业主审核通过的现代话剧剧本；原文件 同船过渡-53沈虹光-20210218号20修.pdf；SHA256 414b9546a7b185de502a64639fb0218c1674f9209f60c9e6ff4bb9ed366ab3b3。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 同船过渡-53沈虹光-20210218号20修.pdf；SHA256 414b9546a7b185de502a64639fb0218c1674f9209f60c9e6ff4bb9ed366ab3b3"
+      },
+      "sourceRefs": [
+        {
+          "title": "同船过渡-53沈虹光-20210218号20修.pdf",
+          "locator": "业主提供的本机PDF；53页；SHA256 414b9546a7b185de502a64639fb0218c1674f9209f60c9e6ff4bb9ed366ab3b3；hosting=private-local-pdf"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "沈虹光:同船过渡",
+        "versionKey": "414b9546a7b185de502a64639fb0218c1674f9209f60c9e6ff4bb9ed366ab3b3",
+        "author": "沈虹光",
+        "language": "zh",
+        "edition": "同船过渡-53沈虹光-20210218号20修.pdf",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "owner-fdrive-20261108-play-b2e4bbc0bc249c9b",
+      "title": "小井胡同",
+      "category": "scripts",
+      "topics": [
+        "小井胡同-96李龙云-20200512号20修",
+        "小井胡同",
+        "小井胡同-96李龙云",
+        "李龙云 小井胡同",
+        "李龙云",
+        "小井胡同-96李龙云-20200512号20修.pdf",
+        "话剧剧本"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "现代话剧剧本；署名：李龙云；原文件：小井胡同-96李龙云-20200512号20修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "李龙云",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-play-b2e4bbc0bc249c9b",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "业主审核通过的现代话剧剧本；原文件 小井胡同-96李龙云-20200512号20修.pdf；SHA256 a67780646c3b65d6aca6be6c02dc3996fc118d9c31fdc6e600bcde05f16624d8。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 小井胡同-96李龙云-20200512号20修.pdf；SHA256 a67780646c3b65d6aca6be6c02dc3996fc118d9c31fdc6e600bcde05f16624d8"
+      },
+      "sourceRefs": [
+        {
+          "title": "小井胡同-96李龙云-20200512号20修.pdf",
+          "locator": "业主提供的本机PDF；96页；SHA256 a67780646c3b65d6aca6be6c02dc3996fc118d9c31fdc6e600bcde05f16624d8；hosting=private-local-pdf"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "李龙云:小井胡同",
+        "versionKey": "a67780646c3b65d6aca6be6c02dc3996fc118d9c31fdc6e600bcde05f16624d8",
+        "author": "李龙云",
+        "language": "zh",
+        "edition": "小井胡同-96李龙云-20200512号20修.pdf",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "owner-fdrive-20261108-play-0305bd87d2fa0ad3",
+      "title": "夜店",
+      "category": "scripts",
+      "topics": [
+        "夜店-98柯灵朱梵师陀-20210219号20修",
+        "夜店",
+        "夜店-98柯灵朱梵师陀",
+        "柯灵 夜店",
+        "朱梵 夜店",
+        "师陀 夜店",
+        "柯灵",
+        "朱梵",
+        "师陀",
+        "夜店-98柯灵朱梵师陀-20210219号20修.pdf",
+        "话剧剧本"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "现代话剧剧本；署名：柯灵、朱梵、师陀；原文件：夜店-98柯灵朱梵师陀-20210219号20修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "柯灵、朱梵、师陀",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-play-0305bd87d2fa0ad3",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "业主审核通过的现代话剧剧本；原文件 夜店-98柯灵朱梵师陀-20210219号20修.pdf；SHA256 17f88288a888c84339a4a07646d7b701429b980a0eb6ae99a3c588039c2194b7。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 夜店-98柯灵朱梵师陀-20210219号20修.pdf；SHA256 17f88288a888c84339a4a07646d7b701429b980a0eb6ae99a3c588039c2194b7"
+      },
+      "sourceRefs": [
+        {
+          "title": "夜店-98柯灵朱梵师陀-20210219号20修.pdf",
+          "locator": "业主提供的本机PDF；126页；SHA256 17f88288a888c84339a4a07646d7b701429b980a0eb6ae99a3c588039c2194b7；hosting=private-local-pdf"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "柯灵、朱梵、师陀:夜店",
+        "versionKey": "17f88288a888c84339a4a07646d7b701429b980a0eb6ae99a3c588039c2194b7",
+        "author": "柯灵、朱梵、师陀",
+        "language": "zh",
+        "edition": "夜店-98柯灵朱梵师陀-20210219号20修.pdf",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "owner-fdrive-20261108-play-c4d1fe41a2f19502",
+      "title": "一只马蜂",
+      "category": "scripts",
+      "topics": [
+        "一只马蜂-22丁西林-20210207号20修",
+        "一只马蜂",
+        "一只马蜂-22丁西林",
+        "丁西林 一只马蜂",
+        "丁西林",
+        "一只马蜂-22丁西林-20210207号20修.pdf",
+        "话剧剧本"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "现代话剧剧本；署名：丁西林；原文件：一只马蜂-22丁西林-20210207号20修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "丁西林",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-play-c4d1fe41a2f19502",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "业主审核通过的现代话剧剧本；原文件 一只马蜂-22丁西林-20210207号20修.pdf；SHA256 a4e4c410cadb4fed16bd51ca6e45e0a584e6ce5bf18a30aeff20fab0ea23b0d9。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 一只马蜂-22丁西林-20210207号20修.pdf；SHA256 a4e4c410cadb4fed16bd51ca6e45e0a584e6ce5bf18a30aeff20fab0ea23b0d9"
+      },
+      "sourceRefs": [
+        {
+          "title": "一只马蜂-22丁西林-20210207号20修.pdf",
+          "locator": "业主提供的本机PDF；22页；SHA256 a4e4c410cadb4fed16bd51ca6e45e0a584e6ce5bf18a30aeff20fab0ea23b0d9；hosting=private-local-pdf"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "丁西林:一只马蜂",
+        "versionKey": "a4e4c410cadb4fed16bd51ca6e45e0a584e6ce5bf18a30aeff20fab0ea23b0d9",
+        "author": "丁西林",
+        "language": "zh",
+        "edition": "一只马蜂-22丁西林-20210207号20修.pdf",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "owner-fdrive-20261108-play-1d94d3fad1a4408a",
+      "title": "有一种毒药",
+      "category": "scripts",
+      "topics": [
+        "有一种毒药-64万方-20230408号21修",
+        "有一种毒药",
+        "有一种毒药-64万方",
+        "万方 有一种毒药",
+        "万方",
+        "有一种毒药-64万方-20230408号21修.pdf",
+        "话剧剧本"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "现代话剧剧本；署名：万方；原文件：有一种毒药-64万方-20230408号21修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "万方",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-play-1d94d3fad1a4408a",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "业主审核通过的现代话剧剧本；原文件 有一种毒药-64万方-20230408号21修.pdf；SHA256 1ad183161975037dc7172ae0c90cc68ee307a4c03b4fc1c77e45114fc6cec3d0。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 有一种毒药-64万方-20230408号21修.pdf；SHA256 1ad183161975037dc7172ae0c90cc68ee307a4c03b4fc1c77e45114fc6cec3d0"
+      },
+      "sourceRefs": [
+        {
+          "title": "有一种毒药-64万方-20230408号21修.pdf",
+          "locator": "业主提供的本机PDF；64页；SHA256 1ad183161975037dc7172ae0c90cc68ee307a4c03b4fc1c77e45114fc6cec3d0；hosting=private-local-pdf"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "万方:有一种毒药",
+        "versionKey": "1ad183161975037dc7172ae0c90cc68ee307a4c03b4fc1c77e45114fc6cec3d0",
+        "author": "万方",
+        "language": "zh",
+        "edition": "有一种毒药-64万方-20230408号21修.pdf",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "owner-fdrive-20261108-play-eacca8cbdcbd78b5",
+      "title": "原野",
+      "category": "scripts",
+      "topics": [
+        "原野-186曹禺-20230408号21修",
+        "原野",
+        "原野-186曹禺",
+        "曹禺 原野",
+        "曹禺",
+        "原野-186曹禺-20230408号21修.pdf",
+        "话剧剧本"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "现代话剧剧本；署名：曹禺；原文件：原野-186曹禺-20230408号21修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "曹禺",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-play-eacca8cbdcbd78b5",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "业主审核通过的现代话剧剧本；原文件 原野-186曹禺-20230408号21修.pdf；SHA256 ef880dddbc0f39d1d418cebd2fdf08a995d05cfff153c5bfc02d4346c3983ecb。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 原野-186曹禺-20230408号21修.pdf；SHA256 ef880dddbc0f39d1d418cebd2fdf08a995d05cfff153c5bfc02d4346c3983ecb"
+      },
+      "sourceRefs": [
+        {
+          "title": "原野-186曹禺-20230408号21修.pdf",
+          "locator": "业主提供的本机PDF；186页；SHA256 ef880dddbc0f39d1d418cebd2fdf08a995d05cfff153c5bfc02d4346c3983ecb；hosting=private-local-pdf"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "曹禺:原野",
+        "versionKey": "ef880dddbc0f39d1d418cebd2fdf08a995d05cfff153c5bfc02d4346c3983ecb",
+        "author": "曹禺",
+        "language": "zh",
+        "edition": "原野-186曹禺-20230408号21修.pdf",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "owner-fdrive-20261108-play-8c6b0358f31614a2",
+      "title": "赵氏孤儿",
+      "category": "scripts",
+      "topics": [
+        "赵氏孤儿-98金海曙-20170216号重精修",
+        "赵氏孤儿",
+        "赵氏孤儿-98金海曙",
+        "金海曙 赵氏孤儿",
+        "金海曙",
+        "赵氏孤儿-98金海曙-20170216号重精修.pdf",
+        "话剧剧本"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "现代话剧剧本；署名：金海曙；原文件：赵氏孤儿-98金海曙-20170216号重精修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "金海曙",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-play-8c6b0358f31614a2",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "业主审核通过的现代话剧剧本；原文件 赵氏孤儿-98金海曙-20170216号重精修.pdf；SHA256 4dccd0e19b9e592f5d884b5e12ca95ef1d82e6db74c97cbb3dc0cd72a6a19618。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 赵氏孤儿-98金海曙-20170216号重精修.pdf；SHA256 4dccd0e19b9e592f5d884b5e12ca95ef1d82e6db74c97cbb3dc0cd72a6a19618"
+      },
+      "sourceRefs": [
+        {
+          "title": "赵氏孤儿-98金海曙-20170216号重精修.pdf",
+          "locator": "业主提供的本机PDF；98页；SHA256 4dccd0e19b9e592f5d884b5e12ca95ef1d82e6db74c97cbb3dc0cd72a6a19618；hosting=private-local-pdf"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "金海曙:赵氏孤儿",
+        "versionKey": "4dccd0e19b9e592f5d884b5e12ca95ef1d82e6db74c97cbb3dc0cd72a6a19618",
+        "author": "金海曙",
+        "language": "zh",
+        "edition": "赵氏孤儿-98金海曙-20170216号重精修.pdf",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "owner-fdrive-20261108-play-34ed44bdb8bac404",
+      "title": "WM我们",
+      "category": "scripts",
+      "topics": [
+        "WM我们-53王培公-20191217号20修",
+        "WM我们",
+        "WM我们-53王培公",
+        "王培公 WM我们",
+        "我们",
+        "WM",
+        "王培公",
+        "WM我们-53王培公-20191217号20修.pdf",
+        "话剧剧本"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "现代话剧剧本；署名：王培公；原文件：WM我们-53王培公-20191217号20修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "王培公",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-play-34ed44bdb8bac404",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "业主审核通过的现代话剧剧本；原文件 WM我们-53王培公-20191217号20修.pdf；SHA256 cb1f6dc994498df41f9bc14c7f5396582ad9c741edb143523e8b966035e0f6e2。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 WM我们-53王培公-20191217号20修.pdf；SHA256 cb1f6dc994498df41f9bc14c7f5396582ad9c741edb143523e8b966035e0f6e2"
+      },
+      "sourceRefs": [
+        {
+          "title": "WM我们-53王培公-20191217号20修.pdf",
+          "locator": "业主提供的本机PDF；53页；SHA256 cb1f6dc994498df41f9bc14c7f5396582ad9c741edb143523e8b966035e0f6e2；hosting=private-local-pdf"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "王培公:WM我们",
+        "versionKey": "cb1f6dc994498df41f9bc14c7f5396582ad9c741edb143523e8b966035e0f6e2",
+        "author": "王培公",
+        "language": "zh",
+        "edition": "WM我们-53王培公-20191217号20修.pdf",
+        "coverage": "full"
+      }
+    },
+    {
+      "id": "owner-fdrive-20261108-play-f4966393558bb084",
+      "title": "www.com",
+      "category": "scripts",
+      "topics": [
+        "www.com-44喻荣军-20230408号21修",
+        "www.com",
+        "www.com-44喻荣军",
+        "喻荣军 www.com",
+        "喻荣军",
+        "www.com-44喻荣军-20230408号21修.pdf",
+        "话剧剧本"
+      ],
+      "subtopics": [
+        "script-full",
+        "script-play"
+      ],
+      "summary": "现代话剧剧本；署名：喻荣军；原文件：www.com-44喻荣军-20230408号21修.pdf。业主审核通过，PDF本机私有托管。",
+      "organization": "喻荣军",
+      "url": "/api/diamotif/owner-pdf/owner-fdrive-20261108-play-f4966393558bb084",
+      "verifiedAt": "2026-11-08",
+      "access": "digital",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "业主审核通过的现代话剧剧本；原文件 www.com-44喻荣军-20230408号21修.pdf；SHA256 d1ed647da62831ec1b01198160e6eb816c9135d6e897df89b50cac395741c182。",
+      "status": "verified",
+      "ownerApproval": {
+        "batchId": "intake-owner-approved-fdrive-20261108",
+        "reviewedAt": "2026-11-08",
+        "locator": "业主2026-11-08明确审核通过；原文件 www.com-44喻荣军-20230408号21修.pdf；SHA256 d1ed647da62831ec1b01198160e6eb816c9135d6e897df89b50cac395741c182"
+      },
+      "sourceRefs": [
+        {
+          "title": "www.com-44喻荣军-20230408号21修.pdf",
+          "locator": "业主提供的本机PDF；44页；SHA256 d1ed647da62831ec1b01198160e6eb816c9135d6e897df89b50cac395741c182；hosting=private-local-pdf"
+        }
+      ],
+      "completeVersion": {
+        "workKey": "喻荣军:www.com",
+        "versionKey": "d1ed647da62831ec1b01198160e6eb816c9135d6e897df89b50cac395741c182",
+        "author": "喻荣军",
+        "language": "zh",
+        "edition": "www.com-44喻荣军-20230408号21修.pdf",
+        "coverage": "full"
+      }
+    }
+  ]
+}

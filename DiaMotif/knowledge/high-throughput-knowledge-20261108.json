@@ -1,0 +1,2197 @@
+{
+  "schema": "diamotif.high-throughput-knowledge/1",
+  "batchId": "high-throughput-knowledge-20261108",
+  "createdAt": "2026-11-08T06:59:45.820Z",
+  "ownerClassifications": [
+    {
+      "ownerCardId": "owner-fdrive-20261108-book-6b1bf6bded9915dc",
+      "id": "owner-fdrive-20261108-book-6b1bf6bded9915dc",
+      "title": "编剧理论与技巧",
+      "authors": [
+        "顾仲彝"
+      ],
+      "primaryTopic": "dramaturgy",
+      "secondaryTopics": [],
+      "subtopics": [
+        "dramaturgy"
+      ],
+      "evidenceBasis": "title-only-inference",
+      "rationale": "书名直接指向编剧理论与技巧；未取得正文或实质目录文字。",
+      "readScope": "复用业主原卡题名、文件名、PDF页数与元数据；前18页文字层未取得可读文字；没有新OCR，也未核图或通读。",
+      "confidence": 0.82,
+      "confidenceMeaning": "对本次书目主题归类的置信度，不是正文真实性、知识掌握或教学效果评分。",
+      "topicEvidence": [
+        {
+          "topic": "dramaturgy",
+          "evidenceType": "title-only-inference",
+          "rationale": "书名直接指向编剧理论与技巧；未取得正文或实质目录文字。",
+          "confidence": 0.82
+        }
+      ],
+      "sourceRefs": [
+        {
+          "title": "编剧理论与技巧-20190219号重修.pdf",
+          "locator": "原业主卡题名/PDF Info；无实质目录正文证据"
+        }
+      ],
+      "remainingGaps": [
+        "剧作技法与术语定义仍待逐章阅读。"
+      ],
+      "specialistCoverageClaim": false,
+      "reviewedAt": "2026-11-08",
+      "pdfSha256": "81ed6cbb60c2bc3cb00dc5cbee4f88580b765737ba238449c701b69266be052b",
+      "ownerApprovalUnchanged": true,
+      "extraction": {
+        "pagesChecked": 18,
+        "textCharacters": 0,
+        "bookmarkCount": 0,
+        "newOcr": false
+      }
+    },
+    {
+      "ownerCardId": "owner-fdrive-20261108-book-b6ed96e824872ca1",
+      "id": "owner-fdrive-20261108-book-b6ed96e824872ca1",
+      "title": "二十世纪中国戏剧整体观",
+      "authors": [
+        "丁罗男"
+      ],
+      "primaryTopic": "history-theory",
+      "secondaryTopics": [
+        "dramaturgy",
+        "directing"
+      ],
+      "subtopics": [
+        "history-theory",
+        "dramaturgy",
+        "directing"
+      ],
+      "evidenceBasis": "direct-bookmark-toc",
+      "rationale": "实质书签有百年历史回顾、话剧文体、经典剧作母题、黄佐临写意戏剧观；按史论为主，文本与导演观念为辅。",
+      "readScope": "仅查看有语义的PDF目录书签标题；扫描正文与目录页未读。",
+      "confidence": 0.88,
+      "confidenceMeaning": "对本次书目主题归类的置信度，不是正文真实性、知识掌握或教学效果评分。",
+      "topicEvidence": [
+        {
+          "topic": "history-theory",
+          "evidenceType": "direct-evidence",
+          "rationale": "实质书签有百年历史回顾、话剧文体、经典剧作母题、黄佐临写意戏剧观；按史论为主，文本与导演观念为辅。",
+          "confidence": 0.88
+        },
+        {
+          "topic": "dramaturgy",
+          "evidenceType": "direct-evidence",
+          "rationale": "实质书签有百年历史回顾、话剧文体、经典剧作母题、黄佐临写意戏剧观；按史论为主，文本与导演观念为辅。",
+          "confidence": 0.84
+        },
+        {
+          "topic": "directing",
+          "evidenceType": "direct-evidence",
+          "rationale": "实质书签有百年历史回顾、话剧文体、经典剧作母题、黄佐临写意戏剧观；按史论为主，文本与导演观念为辅。",
+          "confidence": 0.84
+        }
+      ],
+      "sourceRefs": [
+        {
+          "title": "二十世纪中国戏剧整体观 百家艺术课堂文库系列-2009-封-高-重修.pdf",
+          "locator": "PDF目录书签：百年历史回顾、话剧文体、经典剧作、黄佐临写意戏剧观"
+        }
+      ],
+      "remainingGaps": [
+        "只是目录书签，未读所列论文；不是导演技法训练教材已读。"
+      ],
+      "specialistCoverageClaim": false,
+      "reviewedAt": "2026-11-08",
+      "pdfSha256": "2bfb13e735e610fe02ae59e0ee70fe1a7c10247913a5f38b41df7a973a206d91",
+      "ownerApprovalUnchanged": true,
+      "extraction": {
+        "pagesChecked": 18,
+        "textCharacters": 0,
+        "bookmarkCount": 26,
+        "newOcr": false
+      }
+    },
+    {
+      "ownerCardId": "owner-fdrive-20261108-book-e085a3c223e55e6c",
+      "id": "owner-fdrive-20261108-book-e085a3c223e55e6c",
+      "title": "话剧艺术概论",
+      "authors": [],
+      "primaryTopic": "history-theory",
+      "secondaryTopics": [
+        "performance",
+        "directing",
+        "dramaturgy"
+      ],
+      "subtopics": [
+        "history-theory",
+        "performance",
+        "directing",
+        "dramaturgy"
+      ],
+      "evidenceBasis": "title-only-inference",
+      "rationale": "“话剧艺术概论”属话剧通论；表演、导演、剧作仅作通论相关检索线索，尚无章节证据。",
+      "readScope": "复用业主原卡题名、文件名、PDF页数与元数据；前18页文字层未取得可读文字；没有新OCR，也未核图或通读。",
+      "confidence": 0.55,
+      "confidenceMeaning": "对本次书目主题归类的置信度，不是正文真实性、知识掌握或教学效果评分。",
+      "topicEvidence": [
+        {
+          "topic": "history-theory",
+          "evidenceType": "title-only-inference",
+          "rationale": "“话剧艺术概论”属话剧通论；表演、导演、剧作仅作通论相关检索线索，尚无章节证据。",
+          "confidence": 0.55
+        },
+        {
+          "topic": "performance",
+          "evidenceType": "title-only-inference",
+          "rationale": "“话剧艺术概论”属话剧通论；表演、导演、剧作仅作通论相关检索线索，尚无章节证据。",
+          "confidence": 0.45
+        },
+        {
+          "topic": "directing",
+          "evidenceType": "title-only-inference",
+          "rationale": "“话剧艺术概论”属话剧通论；表演、导演、剧作仅作通论相关检索线索，尚无章节证据。",
+          "confidence": 0.45
+        },
+        {
+          "topic": "dramaturgy",
+          "evidenceType": "title-only-inference",
+          "rationale": "“话剧艺术概论”属话剧通论；表演、导演、剧作仅作通论相关检索线索，尚无章节证据。",
+          "confidence": 0.45
+        }
+      ],
+      "sourceRefs": [
+        {
+          "title": "话剧艺术概论-20170913号重修正式版.pdf",
+          "locator": "原业主卡题名/PDF Info；无实质目录正文证据"
+        }
+      ],
+      "remainingGaps": [
+        "作者未建立；三个次标签均是低置信题名推断，不算专项覆盖。"
+      ],
+      "specialistCoverageClaim": false,
+      "reviewedAt": "2026-11-08",
+      "pdfSha256": "ce228fb6864c23b27eec9004eeb5e0b9de0bdfe3d2cb03862acb30d35fa35c27",
+      "ownerApprovalUnchanged": true,
+      "extraction": {
+        "pagesChecked": 18,
+        "textCharacters": 0,
+        "bookmarkCount": 0,
+        "newOcr": false
+      }
+    },
+    {
+      "ownerCardId": "owner-fdrive-20261108-book-e294679551c803b7",
+      "id": "owner-fdrive-20261108-book-e294679551c803b7",
+      "title": "论戏剧性",
+      "authors": [
+        "谭霈生"
+      ],
+      "primaryTopic": "history-theory",
+      "secondaryTopics": [
+        "dramaturgy"
+      ],
+      "subtopics": [
+        "history-theory",
+        "dramaturgy"
+      ],
+      "evidenceBasis": "title-only-inference",
+      "rationale": "“戏剧性”是戏剧理论议题，可能关联剧作分析；次标签只是题名关联。",
+      "readScope": "复用业主原卡题名、文件名、PDF页数与元数据；前18页文字层未取得可读文字；没有新OCR，也未核图或通读。",
+      "confidence": 0.65,
+      "confidenceMeaning": "对本次书目主题归类的置信度，不是正文真实性、知识掌握或教学效果评分。",
+      "topicEvidence": [
+        {
+          "topic": "history-theory",
+          "evidenceType": "title-only-inference",
+          "rationale": "“戏剧性”是戏剧理论议题，可能关联剧作分析；次标签只是题名关联。",
+          "confidence": 0.65
+        },
+        {
+          "topic": "dramaturgy",
+          "evidenceType": "title-only-inference",
+          "rationale": "“戏剧性”是戏剧理论议题，可能关联剧作分析；次标签只是题名关联。",
+          "confidence": 0.5
+        }
+      ],
+      "sourceRefs": [
+        {
+          "title": "论戏剧性 修订版-20230525号20修.pdf",
+          "locator": "原业主卡题名/PDF Info；无实质目录正文证据"
+        }
+      ],
+      "remainingGaps": [
+        "未读修订版正文，不据此定义戏剧性、冲突或情境。"
+      ],
+      "specialistCoverageClaim": false,
+      "reviewedAt": "2026-11-08",
+      "pdfSha256": "c0f15eccc4864518bcb443683c7597c814de88751eb3942457ecba04254bdb4b",
+      "ownerApprovalUnchanged": true,
+      "extraction": {
+        "pagesChecked": 18,
+        "textCharacters": 0,
+        "bookmarkCount": 0,
+        "newOcr": false
+      }
+    },
+    {
+      "ownerCardId": "owner-fdrive-20261108-book-e00399d9b3f9e734",
+      "id": "owner-fdrive-20261108-book-e00399d9b3f9e734",
+      "title": "罗锦鳞文集 上集",
+      "authors": [
+        "罗锦鳞"
+      ],
+      "primaryTopic": "directing",
+      "secondaryTopics": [
+        "performance",
+        "dramaturgy",
+        "voice",
+        "history-theory",
+        "production"
+      ],
+      "subtopics": [
+        "directing",
+        "performance",
+        "dramaturgy",
+        "voice",
+        "history-theory",
+        "production"
+      ],
+      "evidenceBasis": "direct-pdf-toc-text",
+      "rationale": "PDF目录明确列导演元素、剧本分析、导演构思、表演元素、话剧台词、中西戏剧简史及戏剧营销；以导演教学为主。",
+      "readScope": "本批查看既有文字层抽取的PDF页 7、9、10、11、13 中相关目录/前言片段；其余正文未读。",
+      "confidence": 0.9,
+      "confidenceMeaning": "对本次书目主题归类的置信度，不是正文真实性、知识掌握或教学效果评分。",
+      "topicEvidence": [
+        {
+          "topic": "directing",
+          "evidenceType": "direct-evidence",
+          "rationale": "PDF目录明确列导演元素、剧本分析、导演构思、表演元素、话剧台词、中西戏剧简史及戏剧营销；以导演教学为主。",
+          "confidence": 0.9
+        },
+        {
+          "topic": "performance",
+          "evidenceType": "direct-evidence",
+          "rationale": "PDF目录明确列导演元素、剧本分析、导演构思、表演元素、话剧台词、中西戏剧简史及戏剧营销；以导演教学为主。",
+          "confidence": 0.84
+        },
+        {
+          "topic": "dramaturgy",
+          "evidenceType": "direct-evidence",
+          "rationale": "PDF目录明确列导演元素、剧本分析、导演构思、表演元素、话剧台词、中西戏剧简史及戏剧营销；以导演教学为主。",
+          "confidence": 0.84
+        },
+        {
+          "topic": "voice",
+          "evidenceType": "direct-evidence",
+          "rationale": "PDF目录明确列导演元素、剧本分析、导演构思、表演元素、话剧台词、中西戏剧简史及戏剧营销；以导演教学为主。",
+          "confidence": 0.84
+        },
+        {
+          "topic": "history-theory",
+          "evidenceType": "direct-evidence",
+          "rationale": "PDF目录明确列导演元素、剧本分析、导演构思、表演元素、话剧台词、中西戏剧简史及戏剧营销；以导演教学为主。",
+          "confidence": 0.84
+        },
+        {
+          "topic": "production",
+          "evidenceType": "direct-evidence",
+          "rationale": "PDF目录明确列导演元素、剧本分析、导演构思、表演元素、话剧台词、中西戏剧简史及戏剧营销；以导演教学为主。",
+          "confidence": 0.84
+        }
+      ],
+      "sourceRefs": [
+        {
+          "title": "罗锦鳞文集 上集-20250324号20修.pdf",
+          "locator": "PDF物理页 7, 9, 10, 11, 13；direct-pdf-toc-text"
+        }
+      ],
+      "remainingGaps": [
+        "仅总目录相关条目；营销篇不是制作预算或舞台安全规范。目录也含下册内容，不据全套目录推定上册含所有篇目。"
+      ],
+      "specialistCoverageClaim": false,
+      "reviewedAt": "2026-11-08",
+      "pdfSha256": "0aa2d1aaad98b2a751e0bb8081354b9dcb6bc8c44d809073dcdbbefe21676470",
+      "ownerApprovalUnchanged": true,
+      "extraction": {
+        "pagesChecked": 18,
+        "textCharacters": 17367,
+        "bookmarkCount": 0,
+        "newOcr": false
+      }
+    },
+    {
+      "ownerCardId": "owner-fdrive-20261108-book-f2bcfc366ba2b087",
+      "id": "owner-fdrive-20261108-book-f2bcfc366ba2b087",
+      "title": "罗锦鳞文集 下集",
+      "authors": [
+        "罗锦鳞"
+      ],
+      "primaryTopic": "history-theory",
+      "secondaryTopics": [
+        "performance",
+        "directing"
+      ],
+      "subtopics": [
+        "history-theory",
+        "performance",
+        "directing"
+      ],
+      "evidenceBasis": "direct-pdf-set-toc-volume-unverified",
+      "rationale": "上下册共用总目录，下册相关线索为剧目评论、回顾与教学大纲；归史论、表演教学和导演研究。",
+      "readScope": "本批查看既有文字层抽取的PDF页 14、15、18 中相关目录/前言片段；其余正文未读。",
+      "confidence": 0.72,
+      "confidenceMeaning": "对本次书目主题归类的置信度，不是正文真实性、知识掌握或教学效果评分。",
+      "topicEvidence": [
+        {
+          "topic": "history-theory",
+          "evidenceType": "direct-set-toc-with-volume-limit",
+          "rationale": "上下册共用总目录，下册相关线索为剧目评论、回顾与教学大纲；归史论、表演教学和导演研究。",
+          "confidence": 0.72
+        },
+        {
+          "topic": "performance",
+          "evidenceType": "direct-set-toc-with-volume-limit",
+          "rationale": "上下册共用总目录，下册相关线索为剧目评论、回顾与教学大纲；归史论、表演教学和导演研究。",
+          "confidence": 0.72
+        },
+        {
+          "topic": "directing",
+          "evidenceType": "direct-set-toc-with-volume-limit",
+          "rationale": "上下册共用总目录，下册相关线索为剧目评论、回顾与教学大纲；归史论、表演教学和导演研究。",
+          "confidence": 0.72
+        }
+      ],
+      "sourceRefs": [
+        {
+          "title": "罗锦鳞文集 下集-20250324号20修.pdf",
+          "locator": "PDF物理页 14, 15, 18；direct-pdf-set-toc-volume-unverified"
+        }
+      ],
+      "remainingGaps": [
+        "只读全套总目录；下册具体正文及上下册篇目边界未核，不把上册台词/营销篇计到下册。"
+      ],
+      "specialistCoverageClaim": false,
+      "reviewedAt": "2026-11-08",
+      "pdfSha256": "37e6bc40a999fa889fe2871da19c218b1169faca35c12a7e1aadb91fde6720cd",
+      "ownerApprovalUnchanged": true,
+      "extraction": {
+        "pagesChecked": 18,
+        "textCharacters": 16142,
+        "bookmarkCount": 0,
+        "newOcr": false
+      }
+    },
+    {
+      "ownerCardId": "owner-fdrive-20261108-book-8fe056c12448acfa",
+      "id": "owner-fdrive-20261108-book-8fe056c12448acfa",
+      "title": "戏剧本体论",
+      "authors": [
+        "谭霈生"
+      ],
+      "primaryTopic": "history-theory",
+      "secondaryTopics": [],
+      "subtopics": [
+        "history-theory"
+      ],
+      "evidenceBasis": "title-only-inference",
+      "rationale": "“戏剧本体论”题名支持戏剧理论主类；没有实质目录文字支持专门表演或制作标签。",
+      "readScope": "复用业主原卡题名、文件名、PDF页数与元数据；前18页文字层未取得可读文字；没有新OCR，也未核图或通读。",
+      "confidence": 0.82,
+      "confidenceMeaning": "对本次书目主题归类的置信度，不是正文真实性、知识掌握或教学效果评分。",
+      "topicEvidence": [
+        {
+          "topic": "history-theory",
+          "evidenceType": "title-only-inference",
+          "rationale": "“戏剧本体论”题名支持戏剧理论主类；没有实质目录文字支持专门表演或制作标签。",
+          "confidence": 0.82
+        }
+      ],
+      "sourceRefs": [
+        {
+          "title": "戏剧本体论 修订版-20230913号20修.pdf",
+          "locator": "原业主卡题名/PDF Info；无实质目录正文证据"
+        }
+      ],
+      "remainingGaps": [
+        "本体论不等于七专业专项教程；修订版论证未读。"
+      ],
+      "specialistCoverageClaim": false,
+      "reviewedAt": "2026-11-08",
+      "pdfSha256": "19de3835eabedbba5a5daae3bcc3cc9ec195e74e8ef264c9089ba332d50d0826",
+      "ownerApprovalUnchanged": true,
+      "extraction": {
+        "pagesChecked": 18,
+        "textCharacters": 0,
+        "bookmarkCount": 0,
+        "newOcr": false
+      }
+    },
+    {
+      "ownerCardId": "owner-fdrive-20261108-book-c91a7b54da2714a9",
+      "id": "owner-fdrive-20261108-book-c91a7b54da2714a9",
+      "title": "戏剧鉴赏",
+      "authors": [
+        "傅谨"
+      ],
+      "primaryTopic": "history-theory",
+      "secondaryTopics": [
+        "performance",
+        "dramaturgy"
+      ],
+      "subtopics": [
+        "history-theory",
+        "performance",
+        "dramaturgy"
+      ],
+      "evidenceBasis": "direct-pdf-introduction-text",
+      "rationale": "傅谨前言以叙事、扮演和公共性说明戏剧共同特征，并说明按地域/时代分章的鉴赏框架。",
+      "readScope": "本批查看既有文字层抽取的PDF页 11、12、13、14、17、18 中相关目录/前言片段；其余正文未读。",
+      "confidence": 0.89,
+      "confidenceMeaning": "对本次书目主题归类的置信度，不是正文真实性、知识掌握或教学效果评分。",
+      "topicEvidence": [
+        {
+          "topic": "history-theory",
+          "evidenceType": "direct-evidence",
+          "rationale": "傅谨前言以叙事、扮演和公共性说明戏剧共同特征，并说明按地域/时代分章的鉴赏框架。",
+          "confidence": 0.89
+        },
+        {
+          "topic": "performance",
+          "evidenceType": "direct-evidence",
+          "rationale": "傅谨前言以叙事、扮演和公共性说明戏剧共同特征，并说明按地域/时代分章的鉴赏框架。",
+          "confidence": 0.84
+        },
+        {
+          "topic": "dramaturgy",
+          "evidenceType": "direct-evidence",
+          "rationale": "傅谨前言以叙事、扮演和公共性说明戏剧共同特征，并说明按地域/时代分章的鉴赏框架。",
+          "confidence": 0.84
+        }
+      ],
+      "sourceRefs": [
+        {
+          "title": "戏剧鉴赏 傅谨-20231127号20修.pdf",
+          "locator": "PDF物理页 11, 12, 13, 14, 17, 18；direct-pdf-introduction-text"
+        }
+      ],
+      "remainingGaps": [
+        "只读所列前言与古希腊开篇片段；扮演和叙事是理论层面，未读演员训练或剧作技法。"
+      ],
+      "specialistCoverageClaim": false,
+      "reviewedAt": "2026-11-08",
+      "pdfSha256": "30fd94146fc8f81b28e9471c6596fa9d572254354bcf5fb1f725e07b04fed4ec",
+      "ownerApprovalUnchanged": true,
+      "extraction": {
+        "pagesChecked": 18,
+        "textCharacters": 7445,
+        "bookmarkCount": 0,
+        "newOcr": false
+      }
+    },
+    {
+      "ownerCardId": "owner-fdrive-20261108-book-38de5936e0d7180b",
+      "id": "owner-fdrive-20261108-book-38de5936e0d7180b",
+      "title": "戏剧鉴赏",
+      "authors": [
+        "杨占坤"
+      ],
+      "primaryTopic": "history-theory",
+      "secondaryTopics": [],
+      "subtopics": [
+        "history-theory"
+      ],
+      "evidenceBasis": "title-only-inference",
+      "rationale": "杨占坤《戏剧鉴赏》按题名归综合鉴赏史论；不能用傅谨同名书内容替代。",
+      "readScope": "复用业主原卡题名、文件名、PDF页数与元数据；前18页文字层未取得可读文字；没有新OCR，也未核图或通读。",
+      "confidence": 0.72,
+      "confidenceMeaning": "对本次书目主题归类的置信度，不是正文真实性、知识掌握或教学效果评分。",
+      "topicEvidence": [
+        {
+          "topic": "history-theory",
+          "evidenceType": "title-only-inference",
+          "rationale": "杨占坤《戏剧鉴赏》按题名归综合鉴赏史论；不能用傅谨同名书内容替代。",
+          "confidence": 0.72
+        }
+      ],
+      "sourceRefs": [
+        {
+          "title": "戏剧鉴赏-杨占坤-20190104号精修.pdf",
+          "locator": "原业主卡题名/PDF Info；无实质目录正文证据"
+        }
+      ],
+      "remainingGaps": [
+        "同名异书；未读目录/正文，专项关系待核。"
+      ],
+      "specialistCoverageClaim": false,
+      "reviewedAt": "2026-11-08",
+      "pdfSha256": "69812107a56d3d6213ee87a8133101c61c74591827e784d786c87e1d30c4b5d1",
+      "ownerApprovalUnchanged": true,
+      "extraction": {
+        "pagesChecked": 18,
+        "textCharacters": 0,
+        "bookmarkCount": 0,
+        "newOcr": false
+      }
+    },
+    {
+      "ownerCardId": "owner-fdrive-20261108-book-392c1b31751fda68",
+      "id": "owner-fdrive-20261108-book-392c1b31751fda68",
+      "title": "戏剧教育教学法及实用教程 编剧导演管理 中级至高级阶段",
+      "authors": [
+        "陈珂"
+      ],
+      "primaryTopic": "dramaturgy",
+      "secondaryTopics": [
+        "directing",
+        "production"
+      ],
+      "subtopics": [
+        "dramaturgy",
+        "directing",
+        "production"
+      ],
+      "evidenceBasis": "direct-pdf-toc-text",
+      "rationale": "目录分编剧、导演、管理三板块，列情境、悬念/高潮、调度、排练、制作会、提示本、装台和技术合成。",
+      "readScope": "本批查看既有文字层抽取的PDF页 16、17 中相关目录/前言片段；其余正文未读。",
+      "confidence": 0.96,
+      "confidenceMeaning": "对本次书目主题归类的置信度，不是正文真实性、知识掌握或教学效果评分。",
+      "topicEvidence": [
+        {
+          "topic": "dramaturgy",
+          "evidenceType": "direct-evidence",
+          "rationale": "目录分编剧、导演、管理三板块，列情境、悬念/高潮、调度、排练、制作会、提示本、装台和技术合成。",
+          "confidence": 0.96
+        },
+        {
+          "topic": "directing",
+          "evidenceType": "direct-evidence",
+          "rationale": "目录分编剧、导演、管理三板块，列情境、悬念/高潮、调度、排练、制作会、提示本、装台和技术合成。",
+          "confidence": 0.84
+        },
+        {
+          "topic": "production",
+          "evidenceType": "direct-evidence",
+          "rationale": "目录分编剧、导演、管理三板块，列情境、悬念/高潮、调度、排练、制作会、提示本、装台和技术合成。",
+          "confidence": 0.84
+        }
+      ],
+      "sourceRefs": [
+        {
+          "title": "戏剧教育教学法及实用教程 编剧导演管理 中级至高级阶段-2022-封-高.pdf",
+          "locator": "PDF物理页 16, 17；direct-pdf-toc-text"
+        }
+      ],
+      "remainingGaps": [
+        "只读目录；管理适用教育教学，不替代专业院团现行流程/安全标准。"
+      ],
+      "specialistCoverageClaim": false,
+      "reviewedAt": "2026-11-08",
+      "pdfSha256": "6bf889e81d90ed6fd0ad4faa9c61d470bb6759815c0e7eae5bc7b67c213dc56a",
+      "ownerApprovalUnchanged": true,
+      "extraction": {
+        "pagesChecked": 18,
+        "textCharacters": 19430,
+        "bookmarkCount": 0,
+        "newOcr": false
+      }
+    },
+    {
+      "ownerCardId": "owner-fdrive-20261108-book-22c3b556f844a884",
+      "id": "owner-fdrive-20261108-book-22c3b556f844a884",
+      "title": "戏剧教育教学法及实用教程 假装模仿扮演 启蒙至高级阶段 上",
+      "authors": [
+        "陈珂"
+      ],
+      "primaryTopic": "performance",
+      "secondaryTopics": [],
+      "subtopics": [
+        "performance"
+      ],
+      "evidenceBasis": "direct-pdf-toc-text",
+      "rationale": "上册目录列假装、模仿动物和人物、假装感受等表演游戏；覆盖启蒙和初级训练线索。",
+      "readScope": "本批查看既有文字层抽取的PDF页 17、18 中相关目录/前言片段；其余正文未读。",
+      "confidence": 0.96,
+      "confidenceMeaning": "对本次书目主题归类的置信度，不是正文真实性、知识掌握或教学效果评分。",
+      "topicEvidence": [
+        {
+          "topic": "performance",
+          "evidenceType": "direct-evidence",
+          "rationale": "上册目录列假装、模仿动物和人物、假装感受等表演游戏；覆盖启蒙和初级训练线索。",
+          "confidence": 0.96
+        }
+      ],
+      "sourceRefs": [
+        {
+          "title": "戏剧教育教学法及实用教程 假装模仿扮演 启蒙至高级阶段 上-2022-封-高.pdf",
+          "locator": "PDF物理页 17, 18；direct-pdf-toc-text"
+        }
+      ],
+      "remainingGaps": [
+        "只读总目录及启蒙/初级目录，未逐项试验或验证教学效果。"
+      ],
+      "specialistCoverageClaim": false,
+      "reviewedAt": "2026-11-08",
+      "pdfSha256": "3062e434fb0f5aa402580432a6b48a7691105feebb38c3e5d8a76c92f6bfedfa",
+      "ownerApprovalUnchanged": true,
+      "extraction": {
+        "pagesChecked": 18,
+        "textCharacters": 19524,
+        "bookmarkCount": 0,
+        "newOcr": false
+      }
+    },
+    {
+      "ownerCardId": "owner-fdrive-20261108-book-f757b1d8c74c7de7",
+      "id": "owner-fdrive-20261108-book-f757b1d8c74c7de7",
+      "title": "戏剧教育教学法及实用教程 假装模仿扮演 启蒙至高级阶段 下",
+      "authors": [
+        "陈珂"
+      ],
+      "primaryTopic": "performance",
+      "secondaryTopics": [],
+      "subtopics": [
+        "performance"
+      ],
+      "evidenceBasis": "direct-pdf-toc-text",
+      "rationale": "下册目录列中级/高级阶段假装、人物模仿与经典赏析；单列卷册，未借上册正文填充。",
+      "readScope": "本批查看既有文字层抽取的PDF页 5、6 中相关目录/前言片段；其余正文未读。",
+      "confidence": 0.96,
+      "confidenceMeaning": "对本次书目主题归类的置信度，不是正文真实性、知识掌握或教学效果评分。",
+      "topicEvidence": [
+        {
+          "topic": "performance",
+          "evidenceType": "direct-evidence",
+          "rationale": "下册目录列中级/高级阶段假装、人物模仿与经典赏析；单列卷册，未借上册正文填充。",
+          "confidence": 0.96
+        }
+      ],
+      "sourceRefs": [
+        {
+          "title": "戏剧教育教学法及实用教程 假装模仿扮演 启蒙至高级阶段 下-2022-封-高.pdf",
+          "locator": "PDF物理页 5, 6；direct-pdf-toc-text"
+        }
+      ],
+      "remainingGaps": [
+        "目录中的假装嗓子沙哑是表演情境，不能当声乐生理训练或嗓音治疗知识。"
+      ],
+      "specialistCoverageClaim": false,
+      "reviewedAt": "2026-11-08",
+      "pdfSha256": "56ee58b76a782998ba189a6bd26de26d497172f2e14a7ab40473c77e61a9a65d",
+      "ownerApprovalUnchanged": true,
+      "extraction": {
+        "pagesChecked": 18,
+        "textCharacters": 12107,
+        "bookmarkCount": 0,
+        "newOcr": false
+      }
+    },
+    {
+      "ownerCardId": "owner-fdrive-20261108-book-bca3a293f30ab5e3",
+      "id": "owner-fdrive-20261108-book-bca3a293f30ab5e3",
+      "title": "戏剧教育教学法及实用教程 声音与形体 小学至高中阶段",
+      "authors": [
+        "陈珂"
+      ],
+      "primaryTopic": "voice",
+      "secondaryTopics": [
+        "performance"
+      ],
+      "subtopics": [
+        "voice",
+        "performance"
+      ],
+      "evidenceBasis": "direct-pdf-introduction-text",
+      "rationale": "题名及方法论片段明确讨论呼吸、发声、元音、声音与肢体训练的配合。",
+      "readScope": "本批查看既有文字层抽取的PDF页 16、17、18 中相关目录/前言片段；其余正文未读。",
+      "confidence": 0.95,
+      "confidenceMeaning": "对本次书目主题归类的置信度，不是正文真实性、知识掌握或教学效果评分。",
+      "topicEvidence": [
+        {
+          "topic": "voice",
+          "evidenceType": "direct-evidence",
+          "rationale": "题名及方法论片段明确讨论呼吸、发声、元音、声音与肢体训练的配合。",
+          "confidence": 0.95
+        },
+        {
+          "topic": "performance",
+          "evidenceType": "direct-evidence",
+          "rationale": "题名及方法论片段明确讨论呼吸、发声、元音、声音与肢体训练的配合。",
+          "confidence": 0.84
+        }
+      ],
+      "sourceRefs": [
+        {
+          "title": "戏剧教育教学法及实用教程 声音与形体 小学至高中阶段-2022-封-高.pdf",
+          "locator": "PDF物理页 16, 17, 18；direct-pdf-introduction-text"
+        }
+      ],
+      "remainingGaps": [
+        "只读导论/方法总结片段；后腰式呼吸属于作者教学表述，不作统一生理学结论，未读混合声专段。"
+      ],
+      "specialistCoverageClaim": false,
+      "reviewedAt": "2026-11-08",
+      "pdfSha256": "099f472d6ab66cbe9185c0480758e0326b2a3646684818a11404393ac48490a0",
+      "ownerApprovalUnchanged": true,
+      "extraction": {
+        "pagesChecked": 18,
+        "textCharacters": 23024,
+        "bookmarkCount": 0,
+        "newOcr": false
+      }
+    },
+    {
+      "ownerCardId": "owner-fdrive-20261108-book-408e52602da87abf",
+      "id": "owner-fdrive-20261108-book-408e52602da87abf",
+      "title": "戏剧艺术十五讲",
+      "authors": [
+        "董健",
+        "马俊山"
+      ],
+      "primaryTopic": "history-theory",
+      "secondaryTopics": [],
+      "subtopics": [
+        "history-theory"
+      ],
+      "evidenceBasis": "title-only-inference",
+      "rationale": "“戏剧艺术十五讲”按题名归戏剧通论；没有可读章节证据，不追加专项覆盖。",
+      "readScope": "复用业主原卡题名、文件名、PDF页数与元数据；前18页文字层未取得可读文字；没有新OCR，也未核图或通读。",
+      "confidence": 0.7,
+      "confidenceMeaning": "对本次书目主题归类的置信度，不是正文真实性、知识掌握或教学效果评分。",
+      "topicEvidence": [
+        {
+          "topic": "history-theory",
+          "evidenceType": "title-only-inference",
+          "rationale": "“戏剧艺术十五讲”按题名归戏剧通论；没有可读章节证据，不追加专项覆盖。",
+          "confidence": 0.7
+        }
+      ],
+      "sourceRefs": [
+        {
+          "title": "戏剧艺术十五讲-20190421号精修.pdf",
+          "locator": "原业主卡题名/PDF Info；无实质目录正文证据"
+        }
+      ],
+      "remainingGaps": [
+        "未核十五讲内容；未据作者或常识填写章节。"
+      ],
+      "specialistCoverageClaim": false,
+      "reviewedAt": "2026-11-08",
+      "pdfSha256": "2dfac6a157db2369415f494f7f56b157ef8a6e2b457ae4fd363da3449b5a5a6d",
+      "ownerApprovalUnchanged": true,
+      "extraction": {
+        "pagesChecked": 18,
+        "textCharacters": 0,
+        "bookmarkCount": 0,
+        "newOcr": false
+      }
+    },
+    {
+      "ownerCardId": "owner-fdrive-20261108-book-a2075e3edae908d4",
+      "id": "owner-fdrive-20261108-book-a2075e3edae908d4",
+      "title": "小学戏剧课堂课程教材四至六年级",
+      "authors": [
+        "中央戏剧学院戏剧教育系"
+      ],
+      "primaryTopic": "performance",
+      "secondaryTopics": [],
+      "subtopics": [
+        "performance"
+      ],
+      "evidenceBasis": "title-only-inference",
+      "rationale": "小学戏剧课堂课程教材按面向学生的戏剧实践书目归表演教育线索。",
+      "readScope": "复用业主原卡题名、文件名、PDF页数与元数据；前18页文字层未取得可读文字；没有新OCR，也未核图或通读。",
+      "confidence": 0.6,
+      "confidenceMeaning": "对本次书目主题归类的置信度，不是正文真实性、知识掌握或教学效果评分。",
+      "topicEvidence": [
+        {
+          "topic": "performance",
+          "evidenceType": "title-only-inference",
+          "rationale": "小学戏剧课堂课程教材按面向学生的戏剧实践书目归表演教育线索。",
+          "confidence": 0.6
+        }
+      ],
+      "sourceRefs": [
+        {
+          "title": "小学戏剧课堂课程教材四至六年级-20180801号精修.pdf",
+          "locator": "原业主卡题名/PDF Info；无实质目录正文证据"
+        }
+      ],
+      "remainingGaps": [
+        "四至六年级不是专业演员训练适用性证明；未读活动、台词或舞美章节。"
+      ],
+      "specialistCoverageClaim": false,
+      "reviewedAt": "2026-11-08",
+      "pdfSha256": "9c5d86616b9cdc479e3b12b204d59b7213e559d9ede6962246527b62aea265aa",
+      "ownerApprovalUnchanged": true,
+      "extraction": {
+        "pagesChecked": 18,
+        "textCharacters": 0,
+        "bookmarkCount": 0,
+        "newOcr": false
+      }
+    },
+    {
+      "ownerCardId": "owner-fdrive-20261108-book-785a9ac3a1d2039d",
+      "id": "owner-fdrive-20261108-book-785a9ac3a1d2039d",
+      "title": "中国话剧通史",
+      "authors": [
+        "葛一虹",
+        "左莱"
+      ],
+      "primaryTopic": "history-theory",
+      "secondaryTopics": [],
+      "subtopics": [
+        "history-theory"
+      ],
+      "evidenceBasis": "title-only-inference",
+      "rationale": "“中国话剧通史”直接指向话剧史；PDF书签除封面/目录外主要为数字页码，不能当实质目录。",
+      "readScope": "复用业主原卡题名、文件名、PDF页数与元数据；前18页文字层未取得可读文字；没有新OCR，也未核图或通读。",
+      "confidence": 0.93,
+      "confidenceMeaning": "对本次书目主题归类的置信度，不是正文真实性、知识掌握或教学效果评分。",
+      "topicEvidence": [
+        {
+          "topic": "history-theory",
+          "evidenceType": "title-only-inference",
+          "rationale": "“中国话剧通史”直接指向话剧史；PDF书签除封面/目录外主要为数字页码，不能当实质目录。",
+          "confidence": 0.93
+        }
+      ],
+      "sourceRefs": [
+        {
+          "title": "中国话剧通史-2015-封-高.pdf",
+          "locator": "原业主卡题名/PDF Info；无实质目录正文证据"
+        }
+      ],
+      "remainingGaps": [
+        "通史不是表演、导演、舞美或制作专项教程。"
+      ],
+      "specialistCoverageClaim": false,
+      "reviewedAt": "2026-11-08",
+      "pdfSha256": "595f3ba9c64394b55b109c2f38f3cf0754cd784b794d863792989d2b93a8ce7f",
+      "ownerApprovalUnchanged": true,
+      "extraction": {
+        "pagesChecked": 18,
+        "textCharacters": 0,
+        "bookmarkCount": 422,
+        "newOcr": false
+      }
+    },
+    {
+      "ownerCardId": "owner-fdrive-20261108-book-f8b301cd26f01539",
+      "id": "owner-fdrive-20261108-book-f8b301cd26f01539",
+      "title": "中国话剧艺术史第1卷",
+      "authors": [
+        "田本相"
+      ],
+      "primaryTopic": "history-theory",
+      "secondaryTopics": [],
+      "subtopics": [
+        "history-theory"
+      ],
+      "evidenceBasis": "title-only-inference",
+      "rationale": "“中国话剧艺术史第1卷”题名支持话剧艺术史主类；数字页码书签不提供章节内容证据。",
+      "readScope": "复用业主原卡题名、文件名、PDF页数与元数据；前18页文字层未取得可读文字；没有新OCR，也未核图或通读。",
+      "confidence": 0.93,
+      "confidenceMeaning": "对本次书目主题归类的置信度，不是正文真实性、知识掌握或教学效果评分。",
+      "topicEvidence": [
+        {
+          "topic": "history-theory",
+          "evidenceType": "title-only-inference",
+          "rationale": "“中国话剧艺术史第1卷”题名支持话剧艺术史主类；数字页码书签不提供章节内容证据。",
+          "confidence": 0.93
+        }
+      ],
+      "sourceRefs": [
+        {
+          "title": "中国话剧艺术史第1卷-2016-封-高.pdf",
+          "locator": "原业主卡题名/PDF Info；无实质目录正文证据"
+        }
+      ],
+      "remainingGaps": [
+        "独立保留本卷；年代区间、篇目、表导演/舞美专题及卷间完整性均未核，不凭通史性质覆盖专项。"
+      ],
+      "specialistCoverageClaim": false,
+      "reviewedAt": "2026-11-08",
+      "pdfSha256": "cf02e7c01262081b09baa4b7cf6414ef0503b4c69c5e711c264aa75ee7f6549d",
+      "ownerApprovalUnchanged": true,
+      "extraction": {
+        "pagesChecked": 18,
+        "textCharacters": 0,
+        "bookmarkCount": 494,
+        "newOcr": false
+      }
+    },
+    {
+      "ownerCardId": "owner-fdrive-20261108-book-9258349f0122d14c",
+      "id": "owner-fdrive-20261108-book-9258349f0122d14c",
+      "title": "中国话剧艺术史第2卷",
+      "authors": [
+        "田本相"
+      ],
+      "primaryTopic": "history-theory",
+      "secondaryTopics": [],
+      "subtopics": [
+        "history-theory"
+      ],
+      "evidenceBasis": "title-only-inference",
+      "rationale": "“中国话剧艺术史第2卷”题名支持话剧艺术史主类；数字页码书签不提供章节内容证据。",
+      "readScope": "复用业主原卡题名、文件名、PDF页数与元数据；前18页文字层未取得可读文字；没有新OCR，也未核图或通读。",
+      "confidence": 0.93,
+      "confidenceMeaning": "对本次书目主题归类的置信度，不是正文真实性、知识掌握或教学效果评分。",
+      "topicEvidence": [
+        {
+          "topic": "history-theory",
+          "evidenceType": "title-only-inference",
+          "rationale": "“中国话剧艺术史第2卷”题名支持话剧艺术史主类；数字页码书签不提供章节内容证据。",
+          "confidence": 0.93
+        }
+      ],
+      "sourceRefs": [
+        {
+          "title": "中国话剧艺术史第2卷-2016-封-高.pdf",
+          "locator": "原业主卡题名/PDF Info；无实质目录正文证据"
+        }
+      ],
+      "remainingGaps": [
+        "独立保留本卷；年代区间、篇目、表导演/舞美专题及卷间完整性均未核，不凭通史性质覆盖专项。"
+      ],
+      "specialistCoverageClaim": false,
+      "reviewedAt": "2026-11-08",
+      "pdfSha256": "fb00859dc13d284bdc8c68e6849988c17f3186d7fb24f2220c4d2d4ec4399cf6",
+      "ownerApprovalUnchanged": true,
+      "extraction": {
+        "pagesChecked": 18,
+        "textCharacters": 0,
+        "bookmarkCount": 474,
+        "newOcr": false
+      }
+    },
+    {
+      "ownerCardId": "owner-fdrive-20261108-book-058b7efebe321f76",
+      "id": "owner-fdrive-20261108-book-058b7efebe321f76",
+      "title": "中国话剧艺术史第3卷",
+      "authors": [
+        "田本相"
+      ],
+      "primaryTopic": "history-theory",
+      "secondaryTopics": [],
+      "subtopics": [
+        "history-theory"
+      ],
+      "evidenceBasis": "title-only-inference",
+      "rationale": "“中国话剧艺术史第3卷”题名支持话剧艺术史主类；数字页码书签不提供章节内容证据。",
+      "readScope": "复用业主原卡题名、文件名、PDF页数与元数据；前18页文字层未取得可读文字；没有新OCR，也未核图或通读。",
+      "confidence": 0.93,
+      "confidenceMeaning": "对本次书目主题归类的置信度，不是正文真实性、知识掌握或教学效果评分。",
+      "topicEvidence": [
+        {
+          "topic": "history-theory",
+          "evidenceType": "title-only-inference",
+          "rationale": "“中国话剧艺术史第3卷”题名支持话剧艺术史主类；数字页码书签不提供章节内容证据。",
+          "confidence": 0.93
+        }
+      ],
+      "sourceRefs": [
+        {
+          "title": "中国话剧艺术史第3卷-2016-封-高.pdf",
+          "locator": "原业主卡题名/PDF Info；无实质目录正文证据"
+        }
+      ],
+      "remainingGaps": [
+        "独立保留本卷；年代区间、篇目、表导演/舞美专题及卷间完整性均未核，不凭通史性质覆盖专项。"
+      ],
+      "specialistCoverageClaim": false,
+      "reviewedAt": "2026-11-08",
+      "pdfSha256": "2de2862507b7ee86e53e0c6f7d1e39696bd1484a90aa8aa861c8ae40cf3ca0d7",
+      "ownerApprovalUnchanged": true,
+      "extraction": {
+        "pagesChecked": 18,
+        "textCharacters": 0,
+        "bookmarkCount": 461,
+        "newOcr": false
+      }
+    },
+    {
+      "ownerCardId": "owner-fdrive-20261108-book-665d9aa9369b5a93",
+      "id": "owner-fdrive-20261108-book-665d9aa9369b5a93",
+      "title": "中国话剧艺术史第4卷",
+      "authors": [
+        "田本相"
+      ],
+      "primaryTopic": "history-theory",
+      "secondaryTopics": [],
+      "subtopics": [
+        "history-theory"
+      ],
+      "evidenceBasis": "title-only-inference",
+      "rationale": "“中国话剧艺术史第4卷”题名支持话剧艺术史主类；数字页码书签不提供章节内容证据。",
+      "readScope": "复用业主原卡题名、文件名、PDF页数与元数据；前18页文字层未取得可读文字；没有新OCR，也未核图或通读。",
+      "confidence": 0.93,
+      "confidenceMeaning": "对本次书目主题归类的置信度，不是正文真实性、知识掌握或教学效果评分。",
+      "topicEvidence": [
+        {
+          "topic": "history-theory",
+          "evidenceType": "title-only-inference",
+          "rationale": "“中国话剧艺术史第4卷”题名支持话剧艺术史主类；数字页码书签不提供章节内容证据。",
+          "confidence": 0.93
+        }
+      ],
+      "sourceRefs": [
+        {
+          "title": "中国话剧艺术史第4卷-2016-封-高.pdf",
+          "locator": "原业主卡题名/PDF Info；无实质目录正文证据"
+        }
+      ],
+      "remainingGaps": [
+        "独立保留本卷；年代区间、篇目、表导演/舞美专题及卷间完整性均未核，不凭通史性质覆盖专项。"
+      ],
+      "specialistCoverageClaim": false,
+      "reviewedAt": "2026-11-08",
+      "pdfSha256": "2ecf45725db9a72dae103b32319036506a2ebc1d0a0afb2e4651225be6062f78",
+      "ownerApprovalUnchanged": true,
+      "extraction": {
+        "pagesChecked": 18,
+        "textCharacters": 0,
+        "bookmarkCount": 497,
+        "newOcr": false
+      }
+    },
+    {
+      "ownerCardId": "owner-fdrive-20261108-book-f6d346ecf7b2e8f3",
+      "id": "owner-fdrive-20261108-book-f6d346ecf7b2e8f3",
+      "title": "中国话剧艺术史第5卷",
+      "authors": [
+        "田本相"
+      ],
+      "primaryTopic": "history-theory",
+      "secondaryTopics": [],
+      "subtopics": [
+        "history-theory"
+      ],
+      "evidenceBasis": "title-only-inference",
+      "rationale": "“中国话剧艺术史第5卷”题名支持话剧艺术史主类；数字页码书签不提供章节内容证据。",
+      "readScope": "复用业主原卡题名、文件名、PDF页数与元数据；前18页文字层未取得可读文字；没有新OCR，也未核图或通读。",
+      "confidence": 0.93,
+      "confidenceMeaning": "对本次书目主题归类的置信度，不是正文真实性、知识掌握或教学效果评分。",
+      "topicEvidence": [
+        {
+          "topic": "history-theory",
+          "evidenceType": "title-only-inference",
+          "rationale": "“中国话剧艺术史第5卷”题名支持话剧艺术史主类；数字页码书签不提供章节内容证据。",
+          "confidence": 0.93
+        }
+      ],
+      "sourceRefs": [
+        {
+          "title": "中国话剧艺术史第5卷-2016-封-高.pdf",
+          "locator": "原业主卡题名/PDF Info；无实质目录正文证据"
+        }
+      ],
+      "remainingGaps": [
+        "独立保留本卷；年代区间、篇目、表导演/舞美专题及卷间完整性均未核，不凭通史性质覆盖专项。"
+      ],
+      "specialistCoverageClaim": false,
+      "reviewedAt": "2026-11-08",
+      "pdfSha256": "df8fee4154059b8d93a44ad2072b6422471d385bd2348bd762a7843a57a5f1af",
+      "ownerApprovalUnchanged": true,
+      "extraction": {
+        "pagesChecked": 18,
+        "textCharacters": 0,
+        "bookmarkCount": 472,
+        "newOcr": false
+      }
+    },
+    {
+      "ownerCardId": "owner-fdrive-20261108-book-82a20d33ede9532a",
+      "id": "owner-fdrive-20261108-book-82a20d33ede9532a",
+      "title": "中国话剧艺术史第6卷",
+      "authors": [
+        "田本相"
+      ],
+      "primaryTopic": "history-theory",
+      "secondaryTopics": [],
+      "subtopics": [
+        "history-theory"
+      ],
+      "evidenceBasis": "title-only-inference",
+      "rationale": "“中国话剧艺术史第6卷”题名支持话剧艺术史主类；数字页码书签不提供章节内容证据。",
+      "readScope": "复用业主原卡题名、文件名、PDF页数与元数据；前18页文字层未取得可读文字；没有新OCR，也未核图或通读。",
+      "confidence": 0.93,
+      "confidenceMeaning": "对本次书目主题归类的置信度，不是正文真实性、知识掌握或教学效果评分。",
+      "topicEvidence": [
+        {
+          "topic": "history-theory",
+          "evidenceType": "title-only-inference",
+          "rationale": "“中国话剧艺术史第6卷”题名支持话剧艺术史主类；数字页码书签不提供章节内容证据。",
+          "confidence": 0.93
+        }
+      ],
+      "sourceRefs": [
+        {
+          "title": "中国话剧艺术史第6卷-2016-封-高.pdf",
+          "locator": "原业主卡题名/PDF Info；无实质目录正文证据"
+        }
+      ],
+      "remainingGaps": [
+        "独立保留本卷；年代区间、篇目、表导演/舞美专题及卷间完整性均未核，不凭通史性质覆盖专项。"
+      ],
+      "specialistCoverageClaim": false,
+      "reviewedAt": "2026-11-08",
+      "pdfSha256": "a95a3d6966cee2d91826279da1aca3c1970dc610b4acd56e431c7795ed30efa3",
+      "ownerApprovalUnchanged": true,
+      "extraction": {
+        "pagesChecked": 18,
+        "textCharacters": 0,
+        "bookmarkCount": 510,
+        "newOcr": false
+      }
+    },
+    {
+      "ownerCardId": "owner-fdrive-20261108-book-fa8ec94f557fd960",
+      "id": "owner-fdrive-20261108-book-fa8ec94f557fd960",
+      "title": "中国话剧艺术史第7卷",
+      "authors": [
+        "田本相"
+      ],
+      "primaryTopic": "history-theory",
+      "secondaryTopics": [],
+      "subtopics": [
+        "history-theory"
+      ],
+      "evidenceBasis": "title-only-inference",
+      "rationale": "“中国话剧艺术史第7卷”题名支持话剧艺术史主类；数字页码书签不提供章节内容证据。",
+      "readScope": "复用业主原卡题名、文件名、PDF页数与元数据；前18页文字层未取得可读文字；没有新OCR，也未核图或通读。",
+      "confidence": 0.93,
+      "confidenceMeaning": "对本次书目主题归类的置信度，不是正文真实性、知识掌握或教学效果评分。",
+      "topicEvidence": [
+        {
+          "topic": "history-theory",
+          "evidenceType": "title-only-inference",
+          "rationale": "“中国话剧艺术史第7卷”题名支持话剧艺术史主类；数字页码书签不提供章节内容证据。",
+          "confidence": 0.93
+        }
+      ],
+      "sourceRefs": [
+        {
+          "title": "中国话剧艺术史第7卷-2016-封-高.pdf",
+          "locator": "原业主卡题名/PDF Info；无实质目录正文证据"
+        }
+      ],
+      "remainingGaps": [
+        "独立保留本卷；年代区间、篇目、表导演/舞美专题及卷间完整性均未核，不凭通史性质覆盖专项。"
+      ],
+      "specialistCoverageClaim": false,
+      "reviewedAt": "2026-11-08",
+      "pdfSha256": "a5aed31ca8f5557cc70285fd67df20cf7eddb575d78766f3fc224b093bc867fa",
+      "ownerApprovalUnchanged": true,
+      "extraction": {
+        "pagesChecked": 18,
+        "textCharacters": 0,
+        "bookmarkCount": 427,
+        "newOcr": false
+      }
+    },
+    {
+      "ownerCardId": "owner-fdrive-20261108-book-f4bba5f622a8b43c",
+      "id": "owner-fdrive-20261108-book-f4bba5f622a8b43c",
+      "title": "中国话剧艺术史第8卷",
+      "authors": [
+        "田本相"
+      ],
+      "primaryTopic": "history-theory",
+      "secondaryTopics": [],
+      "subtopics": [
+        "history-theory"
+      ],
+      "evidenceBasis": "title-only-inference",
+      "rationale": "“中国话剧艺术史第8卷”题名支持话剧艺术史主类；数字页码书签不提供章节内容证据。",
+      "readScope": "复用业主原卡题名、文件名、PDF页数与元数据；前18页文字层未取得可读文字；没有新OCR，也未核图或通读。",
+      "confidence": 0.93,
+      "confidenceMeaning": "对本次书目主题归类的置信度，不是正文真实性、知识掌握或教学效果评分。",
+      "topicEvidence": [
+        {
+          "topic": "history-theory",
+          "evidenceType": "title-only-inference",
+          "rationale": "“中国话剧艺术史第8卷”题名支持话剧艺术史主类；数字页码书签不提供章节内容证据。",
+          "confidence": 0.93
+        }
+      ],
+      "sourceRefs": [
+        {
+          "title": "中国话剧艺术史第8卷-2016-封-高.pdf",
+          "locator": "原业主卡题名/PDF Info；无实质目录正文证据"
+        }
+      ],
+      "remainingGaps": [
+        "独立保留本卷；年代区间、篇目、表导演/舞美专题及卷间完整性均未核，不凭通史性质覆盖专项。"
+      ],
+      "specialistCoverageClaim": false,
+      "reviewedAt": "2026-11-08",
+      "pdfSha256": "aa3aeda0b230c02cc732447a1f14f4a52b0f69148b548be5088cf76b25f411a5",
+      "ownerApprovalUnchanged": true,
+      "extraction": {
+        "pagesChecked": 18,
+        "textCharacters": 0,
+        "bookmarkCount": 390,
+        "newOcr": false
+      }
+    },
+    {
+      "ownerCardId": "owner-fdrive-20261108-book-b196ac6904b62ab6",
+      "id": "owner-fdrive-20261108-book-b196ac6904b62ab6",
+      "title": "中国话剧艺术史第9卷",
+      "authors": [
+        "田本相"
+      ],
+      "primaryTopic": "history-theory",
+      "secondaryTopics": [],
+      "subtopics": [
+        "history-theory"
+      ],
+      "evidenceBasis": "title-only-inference",
+      "rationale": "“中国话剧艺术史第9卷”题名支持话剧艺术史主类；数字页码书签不提供章节内容证据。",
+      "readScope": "复用业主原卡题名、文件名、PDF页数与元数据；前18页文字层未取得可读文字；没有新OCR，也未核图或通读。",
+      "confidence": 0.93,
+      "confidenceMeaning": "对本次书目主题归类的置信度，不是正文真实性、知识掌握或教学效果评分。",
+      "topicEvidence": [
+        {
+          "topic": "history-theory",
+          "evidenceType": "title-only-inference",
+          "rationale": "“中国话剧艺术史第9卷”题名支持话剧艺术史主类；数字页码书签不提供章节内容证据。",
+          "confidence": 0.93
+        }
+      ],
+      "sourceRefs": [
+        {
+          "title": "中国话剧艺术史第9卷-2016-封-高.pdf",
+          "locator": "原业主卡题名/PDF Info；无实质目录正文证据"
+        }
+      ],
+      "remainingGaps": [
+        "独立保留本卷；年代区间、篇目、表导演/舞美专题及卷间完整性均未核，不凭通史性质覆盖专项。"
+      ],
+      "specialistCoverageClaim": false,
+      "reviewedAt": "2026-11-08",
+      "pdfSha256": "ee4634c534a9845e97634638a9b1f0bcf36936a1ad71f58cab373e75bea22deb",
+      "ownerApprovalUnchanged": true,
+      "extraction": {
+        "pagesChecked": 18,
+        "textCharacters": 0,
+        "bookmarkCount": 307,
+        "newOcr": false
+      }
+    }
+  ],
+  "searchResources": [
+    {
+      "id": "htk-20261108-performance-skill",
+      "title": "公开课“舞台技能”----你不知道的事",
+      "category": "knowledge",
+      "topics": [
+        "公开课“舞台技能”----你不知道的事",
+        "performance"
+      ],
+      "subtopics": [
+        "performance"
+      ],
+      "summary": "上戏课程案例把舞台格斗的真实效果与安全距离、动作顺序及搭档配合联系起来，可补表演行动与身体合作的教学实例；不是完整格斗教程或安全认证。",
+      "organization": "上海戏剧学院表演系",
+      "url": "https://by.sta.edu.cn/9f/89/c476a106377/page.htm",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "戏剧专业资料；上海戏剧学院表演系；课程定位、科学练习、安全距离及动作顺序/合作段；未观看视频或执行训练。",
+      "sourceTier": "official",
+      "publishedAt": "2022-10-13",
+      "applicableYear": "2022",
+      "contentRegion": "mainland",
+      "sourceKind": "research",
+      "status": "verified",
+      "publicSearch": true,
+      "sourceRefs": [
+        {
+          "title": "公开课“舞台技能”----你不知道的事",
+          "url": "https://by.sta.edu.cn/9f/89/c476a106377/page.htm",
+          "locator": "课程定位、科学练习、安全距离及动作顺序/合作段；未观看视频或执行训练。"
+        }
+      ],
+      "definitionStatus": "bounded-partial-reading-not-a-new-definition",
+      "publicationReview": {
+        "status": "approved",
+        "reviewedAt": "2026-11-08",
+        "evidenceUrl": "https://by.sta.edu.cn/9f/89/c476a106377/page.htm",
+        "locator": "课程定位、科学练习、安全距离及动作顺序/合作段；未观看视频或执行训练。"
+      }
+    },
+    {
+      "id": "htk-20261108-performance-body",
+      "title": "当代身体叙事工作坊：以身体为语，夯实表演核心能力",
+      "category": "knowledge",
+      "topics": [
+        "当代身体叙事工作坊：以身体为语，夯实表演核心能力",
+        "performance"
+      ],
+      "subtopics": [
+        "performance"
+      ],
+      "summary": "院系记录从姓名配动作、双人肢体交流到集体节奏即兴的训练顺序，为身体叙事与群体注意提供具体案例；不等同斯坦尼行动单位定义。",
+      "organization": "上海戏剧学院表演系（含音乐剧中心）",
+      "url": "https://by.sta.edu.cn/e0/31/c5256a122929/page.htm",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "戏剧专业资料；上海戏剧学院表演系（含音乐剧中心）；身体感知、双人无声交流、集体节奏和四人同步练习段；未读原始教案或活动录像。",
+      "sourceTier": "official",
+      "publishedAt": "2025-11-12",
+      "applicableYear": "2025",
+      "contentRegion": "mainland",
+      "sourceKind": "research",
+      "status": "verified",
+      "publicSearch": true,
+      "sourceRefs": [
+        {
+          "title": "当代身体叙事工作坊：以身体为语，夯实表演核心能力",
+          "url": "https://by.sta.edu.cn/e0/31/c5256a122929/page.htm",
+          "locator": "身体感知、双人无声交流、集体节奏和四人同步练习段；未读原始教案或活动录像。"
+        }
+      ],
+      "definitionStatus": "bounded-partial-reading-not-a-new-definition",
+      "publicationReview": {
+        "status": "approved",
+        "reviewedAt": "2026-11-08",
+        "evidenceUrl": "https://by.sta.edu.cn/e0/31/c5256a122929/page.htm",
+        "locator": "身体感知、双人无声交流、集体节奏和四人同步练习段；未读原始教案或活动录像。"
+      }
+    },
+    {
+      "id": "htk-20261108-directing-stage-action",
+      "title": "2019年国际导演大师班（中/东欧）第三周课程总结",
+      "category": "knowledge",
+      "topics": [
+        "2019年国际导演大师班（中/东欧）第三周课程总结",
+        "directing"
+      ],
+      "subtopics": [
+        "directing"
+      ],
+      "summary": "本校课程总结记录玛丽亚·豪斯法特用物件支点与音乐组织人物关系和剧情的做法，可作导演行动组织案例；不推为所有导演通用方法。",
+      "organization": "上海戏剧学院导演系",
+      "url": "https://dy.sta.edu.cn/21/a1/c893a74145/page.htm",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "戏剧专业资料；上海戏剧学院导演系；故事转舞台、物件支点、音乐音响应用段；仅该周总结，未读完整课程或原导演论文。",
+      "sourceTier": "official",
+      "publishedAt": "2019-06-03",
+      "applicableYear": "2019",
+      "contentRegion": "mainland",
+      "sourceKind": "research",
+      "status": "verified",
+      "publicSearch": true,
+      "sourceRefs": [
+        {
+          "title": "2019年国际导演大师班（中/东欧）第三周课程总结",
+          "url": "https://dy.sta.edu.cn/21/a1/c893a74145/page.htm",
+          "locator": "故事转舞台、物件支点、音乐音响应用段；仅该周总结，未读完整课程或原导演论文。"
+        }
+      ],
+      "definitionStatus": "bounded-partial-reading-not-a-new-definition",
+      "publicationReview": {
+        "status": "approved",
+        "reviewedAt": "2026-11-08",
+        "evidenceUrl": "https://dy.sta.edu.cn/21/a1/c893a74145/page.htm",
+        "locator": "故事转舞台、物件支点、音乐音响应用段；仅该周总结，未读完整课程或原导演论文。"
+      }
+    },
+    {
+      "id": "htk-20261108-directing-theory",
+      "title": "课程建设｜导演系PT专家雷国华《导演基础理论》课程结课展示",
+      "category": "knowledge",
+      "topics": [
+        "课程建设｜导演系PT专家雷国华《导演基础理论》课程结课展示",
+        "directing"
+      ],
+      "subtopics": [
+        "directing"
+      ],
+      "summary": "课程案例通过留白、简洁和创作距离组织小品，提供写意与写实辨析的实践线索；只是2026年课程实践，不能取代流派专著定义。",
+      "organization": "上海戏剧学院导演系",
+      "url": "https://dy.sta.edu.cn/ec/7f/c891a126079/page.htm",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "戏剧专业资料；上海戏剧学院导演系；写意戏剧观、间离理念及小品创作任务段；未观看展演或读布莱希特原著。",
+      "sourceTier": "official",
+      "publishedAt": "2026-05-15",
+      "applicableYear": "2026",
+      "contentRegion": "mainland",
+      "sourceKind": "research",
+      "status": "verified",
+      "publicSearch": true,
+      "sourceRefs": [
+        {
+          "title": "课程建设｜导演系PT专家雷国华《导演基础理论》课程结课展示",
+          "url": "https://dy.sta.edu.cn/ec/7f/c891a126079/page.htm",
+          "locator": "写意戏剧观、间离理念及小品创作任务段；未观看展演或读布莱希特原著。"
+        }
+      ],
+      "definitionStatus": "bounded-partial-reading-not-a-new-definition",
+      "publicationReview": {
+        "status": "approved",
+        "reviewedAt": "2026-11-08",
+        "evidenceUrl": "https://dy.sta.edu.cn/ec/7f/c891a126079/page.htm",
+        "locator": "写意戏剧观、间离理念及小品创作任务段；未观看展演或读布莱希特原著。"
+      }
+    },
+    {
+      "id": "htk-20261108-voice-picture",
+      "title": "深度勘探语言艺术秘境",
+      "category": "knowledge",
+      "topics": [
+        "深度勘探语言艺术秘境",
+        "voice"
+      ],
+      "subtopics": [
+        "voice"
+      ],
+      "summary": "公开课文字记录把音量、声调、语速和力度用于声音画面塑造，可补舞台语言表现手段的教学案例；不支持混合声或声区生理机能定义。",
+      "organization": "上海戏剧学院／品读工作室",
+      "url": "https://www.sta.edu.cn/d5/c7/c1546a120263/page.htm",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "戏剧专业资料；上海戏剧学院／品读工作室；王苏公开课中音量、声调、语速、力度与文字画面的说明段；未观看整堂课。",
+      "sourceTier": "official",
+      "publishedAt": "2025-10-11",
+      "applicableYear": "2025",
+      "contentRegion": "mainland",
+      "sourceKind": "research",
+      "status": "verified",
+      "publicSearch": true,
+      "sourceRefs": [
+        {
+          "title": "深度勘探语言艺术秘境",
+          "url": "https://www.sta.edu.cn/d5/c7/c1546a120263/page.htm",
+          "locator": "王苏公开课中音量、声调、语速、力度与文字画面的说明段；未观看整堂课。"
+        }
+      ],
+      "definitionStatus": "bounded-partial-reading-not-a-new-definition",
+      "publicationReview": {
+        "status": "approved",
+        "reviewedAt": "2026-11-08",
+        "evidenceUrl": "https://www.sta.edu.cn/d5/c7/c1546a120263/page.htm",
+        "locator": "王苏公开课中音量、声调、语速、力度与文字画面的说明段；未观看整堂课。"
+      }
+    },
+    {
+      "id": "htk-20261108-voice-articulation",
+      "title": "舞校大师课 | 特邀上海戏剧学院刘宁教授来校授课",
+      "category": "knowledge",
+      "topics": [
+        "舞校大师课 | 特邀上海戏剧学院刘宁教授来校授课",
+        "voice"
+      ],
+      "subtopics": [
+        "voice"
+      ],
+      "summary": "官方课程观察记录气声字综合训练及发音纠正问题，可作台词基本功与情感配合的案例入口；没有取得完整示范步骤或声乐医学证据。",
+      "organization": "上海戏剧学院附属舞蹈学校",
+      "url": "https://dance.sta.edu.cn/bb/bd/c5059a113597/page.htm",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "戏剧专业资料；上海戏剧学院附属舞蹈学校；王文琦、朱鲍璇两位教师的课程观察段，气息/发声/吐字/归音及鼻音舌位；未看课程录像。",
+      "sourceTier": "official",
+      "publishedAt": "2023-06-16",
+      "applicableYear": "2023",
+      "contentRegion": "mainland",
+      "sourceKind": "research",
+      "status": "verified",
+      "publicSearch": true,
+      "sourceRefs": [
+        {
+          "title": "舞校大师课 | 特邀上海戏剧学院刘宁教授来校授课",
+          "url": "https://dance.sta.edu.cn/bb/bd/c5059a113597/page.htm",
+          "locator": "王文琦、朱鲍璇两位教师的课程观察段，气息/发声/吐字/归音及鼻音舌位；未看课程录像。"
+        }
+      ],
+      "definitionStatus": "bounded-partial-reading-not-a-new-definition",
+      "publicationReview": {
+        "status": "approved",
+        "reviewedAt": "2026-11-08",
+        "evidenceUrl": "https://dance.sta.edu.cn/bb/bd/c5059a113597/page.htm",
+        "locator": "王文琦、朱鲍璇两位教师的课程观察段，气息/发声/吐字/归音及鼻音舌位；未看课程录像。"
+      }
+    },
+    {
+      "id": "htk-20261108-dramaturgy-adviser",
+      "title": "剧场不能丢失文学的“魂”",
+      "author": "丁罗男",
+      "category": "knowledge",
+      "topics": [
+        "剧场不能丢失文学的“魂”",
+        "dramaturgy"
+      ],
+      "subtopics": [
+        "dramaturgy"
+      ],
+      "summary": "丁罗男把戏剧构作描述为贯穿选剧、研究、排练和观众沟通的文学协作工作。这是2016年作者论述，可补构作职责辨析，不是大陆统一岗位标准。",
+      "organization": "中国作家网／文艺报",
+      "url": "https://www.chinawriter.com.cn/bk/2016-04-25/87488.html",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "戏剧专业资料；中国作家网／文艺报；末段戏剧构作参与选剧、背景研究、排练支持及观众沟通的描述；未通读所涉及外国专著。",
+      "sourceTier": "official",
+      "publishedAt": "2016-04-25",
+      "applicableYear": "2016",
+      "contentRegion": "mainland",
+      "sourceKind": "research",
+      "status": "verified",
+      "publicSearch": true,
+      "sourceRefs": [
+        {
+          "title": "剧场不能丢失文学的“魂”",
+          "url": "https://www.chinawriter.com.cn/bk/2016-04-25/87488.html",
+          "locator": "末段戏剧构作参与选剧、背景研究、排练支持及观众沟通的描述；未通读所涉及外国专著。"
+        }
+      ],
+      "definitionStatus": "bounded-partial-reading-not-a-new-definition",
+      "publicationReview": {
+        "status": "approved",
+        "reviewedAt": "2026-11-08",
+        "evidenceUrl": "https://www.chinawriter.com.cn/bk/2016-04-25/87488.html",
+        "locator": "末段戏剧构作参与选剧、背景研究、排练支持及观众沟通的描述；未通读所涉及外国专著。"
+      }
+    },
+    {
+      "id": "htk-20261108-dramaturgy-literature",
+      "title": "“戏剧最文学”：守住文学之根，方可绽放戏剧之花",
+      "author": "陈涌泉",
+      "category": "knowledge",
+      "topics": [
+        "“戏剧最文学”：守住文学之根，方可绽放戏剧之花",
+        "dramaturgy"
+      ],
+      "subtopics": [
+        "dramaturgy"
+      ],
+      "summary": "陈涌泉强调文学基础与编导协商，提供创作权责的另一种观点。与业主教材导论有关改写空间的表述有分歧；仅登记文章元数据与观点归属，冲突未决，不采纳为统一定义或法律结论。",
+      "organization": "中国作家网／《剧本》",
+      "url": "https://www.chinawriter.com.cn/n1/2025/1015/c404004-40582364.html",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "metadata-only",
+      "recordType": "bibliography",
+      "theatreEvidence": "戏剧专业资料；中国作家网／《剧本》；作者关于导演阐释、改写与编导沟通的段落；涉及法律的说法只登记为作者主张，没有作法律核验。",
+      "sourceTier": "official",
+      "publishedAt": "2025-10-15",
+      "applicableYear": "2025",
+      "contentRegion": "mainland",
+      "sourceKind": "research",
+      "status": "verified",
+      "publicSearch": false,
+      "sourceRefs": [
+        {
+          "title": "“戏剧最文学”：守住文学之根，方可绽放戏剧之花",
+          "url": "https://www.chinawriter.com.cn/n1/2025/1015/c404004-40582364.html",
+          "locator": "作者关于导演阐释、改写与编导沟通的段落；涉及法律的说法只登记为作者主张，没有作法律核验。"
+        }
+      ],
+      "definitionStatus": "conflict-unresolved-metadata-only",
+      "publicationReview": {
+        "status": "pending-user",
+        "reviewedAt": "2026-11-08",
+        "evidenceUrl": "https://www.chinawriter.com.cn/n1/2025/1015/c404004-40582364.html",
+        "locator": "作者关于导演阐释、改写与编导沟通的段落；涉及法律的说法只登记为作者主张，没有作法律核验。"
+      }
+    },
+    {
+      "id": "htk-20261108-design-models",
+      "title": "方寸之间——中外舞台美术设计名家作品展",
+      "category": "knowledge",
+      "topics": [
+        "方寸之间——中外舞台美术设计名家作品展",
+        "stage-design"
+      ],
+      "subtopics": [
+        "stage-design"
+      ],
+      "summary": "官方展览说明提供舞美模型、演出剧照、服装与道具互相参照的研究入口；尚无逐件设计解析，不能冒充模型制作教材。",
+      "organization": "国家大剧院台湖舞美艺术博物馆",
+      "url": "https://www.chncpa.org/subsite/thwmysbwg/fczj.html",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "戏剧专业资料；国家大剧院台湖舞美艺术博物馆；只读展览说明中约30位设计家、舞美模型及服装/道具实物的范围；未看藏品详目、图片或视频。",
+      "sourceTier": "official",
+      "publishedAt": null,
+      "applicableYear": null,
+      "contentRegion": "mainland",
+      "sourceKind": "research",
+      "status": "verified",
+      "publicSearch": true,
+      "sourceRefs": [
+        {
+          "title": "方寸之间——中外舞台美术设计名家作品展",
+          "url": "https://www.chncpa.org/subsite/thwmysbwg/fczj.html",
+          "locator": "只读展览说明中约30位设计家、舞美模型及服装/道具实物的范围；未看藏品详目、图片或视频。"
+        }
+      ],
+      "definitionStatus": "bounded-partial-reading-not-a-new-definition",
+      "publicationReview": {
+        "status": "approved",
+        "reviewedAt": "2026-11-08",
+        "evidenceUrl": "https://www.chncpa.org/subsite/thwmysbwg/fczj.html",
+        "locator": "只读展览说明中约30位设计家、舞美模型及服装/道具实物的范围；未看藏品详目、图片或视频。"
+      }
+    },
+    {
+      "id": "htk-20261108-design-space",
+      "title": "舞台设计方向",
+      "category": "knowledge",
+      "topics": [
+        "舞台设计方向",
+        "stage-design"
+      ],
+      "subtopics": [
+        "stage-design"
+      ],
+      "summary": "院系把舞台设计说明为围绕演员动作组织物与空间，并列出基础、技巧方法、创作体现三个教学阶段。可补空间组织和学科边界，不支持具体施工参数。",
+      "organization": "上海戏剧学院舞台美术系",
+      "url": "https://wm.sta.edu.cn/b7/18/c5158a112408/page.htm",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "戏剧专业资料；上海戏剧学院舞台美术系；定义性首段及三阶段课程结构段；未读所列课程教材。",
+      "sourceTier": "official",
+      "publishedAt": "2018-08-27",
+      "applicableYear": "2018",
+      "contentRegion": "mainland",
+      "sourceKind": "research",
+      "status": "verified",
+      "publicSearch": true,
+      "sourceRefs": [
+        {
+          "title": "舞台设计方向",
+          "url": "https://wm.sta.edu.cn/b7/18/c5158a112408/page.htm",
+          "locator": "定义性首段及三阶段课程结构段；未读所列课程教材。"
+        }
+      ],
+      "definitionStatus": "bounded-partial-reading-not-a-new-definition",
+      "publicationReview": {
+        "status": "approved",
+        "reviewedAt": "2026-11-08",
+        "evidenceUrl": "https://wm.sta.edu.cn/b7/18/c5158a112408/page.htm",
+        "locator": "定义性首段及三阶段课程结构段；未读所列课程教材。"
+      }
+    },
+    {
+      "id": "htk-20261108-design-light",
+      "title": "灯光设计方向",
+      "category": "knowledge",
+      "topics": [
+        "灯光设计方向",
+        "stage-design"
+      ],
+      "subtopics": [
+        "stage-design"
+      ],
+      "summary": "院系课程说明区分灯光的艺术照明构成与光电、设备、调光系统技术基础，提供设计与操作知识的学习边界；不是灯位图、照度或用电安全操作规范。",
+      "organization": "上海戏剧学院舞台美术系",
+      "url": "https://wm.sta.edu.cn/b7/19/c5158a112409/page.htm",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "戏剧专业资料；上海戏剧学院舞台美术系；艺术创作与专业技术两类课程及设备/调光系统段；未学完课程。",
+      "sourceTier": "official",
+      "publishedAt": "2018-08-27",
+      "applicableYear": "2018",
+      "contentRegion": "mainland",
+      "sourceKind": "research",
+      "status": "verified",
+      "publicSearch": true,
+      "sourceRefs": [
+        {
+          "title": "灯光设计方向",
+          "url": "https://wm.sta.edu.cn/b7/19/c5158a112409/page.htm",
+          "locator": "艺术创作与专业技术两类课程及设备/调光系统段；未学完课程。"
+        }
+      ],
+      "definitionStatus": "bounded-partial-reading-not-a-new-definition",
+      "publicationReview": {
+        "status": "approved",
+        "reviewedAt": "2026-11-08",
+        "evidenceUrl": "https://wm.sta.edu.cn/b7/19/c5158a112409/page.htm",
+        "locator": "艺术创作与专业技术两类课程及设备/调光系统段；未学完课程。"
+      }
+    },
+    {
+      "id": "htk-20261108-production-process",
+      "title": "上海戏剧学院剧目制作、演出及剧场使用管理办法",
+      "category": "knowledge",
+      "topics": [
+        "上海戏剧学院剧目制作、演出及剧场使用管理办法",
+        "production"
+      ],
+      "subtopics": [
+        "production"
+      ],
+      "summary": "校内办法示例把立项、预算、制作联席会议、制作人责任与方案变更连接起来，可补项目流程。仅限该校历史制度，未核2026年仍适用，不把经费定额推广为行业标准。",
+      "organization": "上海戏剧学院演艺中心",
+      "url": "https://xxgk.sta.edu.cn/_t153/59/55/c3464a88405/page.htm",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "戏剧专业资料；上海戏剧学院演艺中心；第（三）项目管理、第（四）制作人/联席会议/方案签字、第（六）制作预算；正文署2007年9月，网页发布2014年6月28日。",
+      "sourceTier": "official",
+      "publishedAt": "2014-06-28",
+      "applicableYear": "2007年9月办法／2014年网页公布；2026适用性未核",
+      "contentRegion": "mainland",
+      "sourceKind": "research",
+      "status": "verified",
+      "publicSearch": true,
+      "sourceRefs": [
+        {
+          "title": "上海戏剧学院剧目制作、演出及剧场使用管理办法",
+          "url": "https://xxgk.sta.edu.cn/_t153/59/55/c3464a88405/page.htm",
+          "locator": "第（三）项目管理、第（四）制作人/联席会议/方案签字、第（六）制作预算；正文署2007年9月，网页发布2014年6月28日。"
+        }
+      ],
+      "definitionStatus": "bounded-partial-reading-not-a-new-definition",
+      "publicationReview": {
+        "status": "approved",
+        "reviewedAt": "2026-11-08",
+        "evidenceUrl": "https://xxgk.sta.edu.cn/_t153/59/55/c3464a88405/page.htm",
+        "locator": "第（三）项目管理、第（四）制作人/联席会议/方案签字、第（六）制作预算；正文署2007年9月，网页发布2014年6月28日。"
+      }
+    },
+    {
+      "id": "htk-20261108-production-standards",
+      "title": "2021年第二批文化和旅游行业标准发布公告（文旅科教发〔2021〕74号）",
+      "category": "knowledge",
+      "topics": [
+        "2021年第二批文化和旅游行业标准发布公告（文旅科教发〔2021〕74号）",
+        "production"
+      ],
+      "subtopics": [
+        "production"
+      ],
+      "summary": "官方公告核实舞台威亚、临时搭建监督检验和票务系统标准的编号与当时实施安排。只作标准元数据入口，不将目录或发布日期当作标准条文已读。",
+      "organization": "中华人民共和国文化和旅游部",
+      "url": "https://zwgk.mct.gov.cn/zfxxgkml/hybz/202108/t20210806_926989.html",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "戏剧专业资料；中华人民共和国文化和旅游部；仅公告主文、WH/T 78.7-2021/92-2021/93-2021题名、发布与实施日期；未读93票务标准正文，未核2026现行状态。",
+      "sourceTier": "official",
+      "publishedAt": "2021-07-19",
+      "applicableYear": "2021",
+      "contentRegion": "mainland",
+      "sourceKind": "announcement",
+      "status": "verified",
+      "publicSearch": true,
+      "sourceRefs": [
+        {
+          "title": "2021年第二批文化和旅游行业标准发布公告（文旅科教发〔2021〕74号）",
+          "url": "https://zwgk.mct.gov.cn/zfxxgkml/hybz/202108/t20210806_926989.html",
+          "locator": "仅公告主文、WH/T 78.7-2021/92-2021/93-2021题名、发布与实施日期；未读93票务标准正文，未核2026现行状态。"
+        }
+      ],
+      "definitionStatus": "metadata-read-no-definition",
+      "publicationReview": {
+        "status": "approved",
+        "reviewedAt": "2026-11-08",
+        "evidenceUrl": "https://zwgk.mct.gov.cn/zfxxgkml/hybz/202108/t20210806_926989.html",
+        "locator": "仅公告主文、WH/T 78.7-2021/92-2021/93-2021题名、发布与实施日期；未读93票务标准正文，未核2026现行状态。"
+      }
+    },
+    {
+      "id": "htk-20261108-history-kejie",
+      "title": "自足与共洽",
+      "author": "柳茵",
+      "category": "knowledge",
+      "topics": [
+        "自足与共洽",
+        "history-theory",
+        "dramaturgy"
+      ],
+      "subtopics": [
+        "history-theory",
+        "dramaturgy"
+      ],
+      "summary": "作者研究口述记录本与舞台提示，举清代秦腔抄本科介用语说明文本如何记录表演。补充科介研究实例与历史线索，未取得独立辞书定义及完整沿革证据。",
+      "organization": "中国作家网／文艺报",
+      "url": "https://www.chinawriter.com.cn/n1/2020/1030/c404004-31912068.html",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "戏剧专业资料；中国作家网／文艺报；陕西民间小戏口述记录本中舞台提示、科/介及具体剧种例证段；未读所述原剧本或辞书。",
+      "sourceTier": "official",
+      "publishedAt": "2020-10-30",
+      "applicableYear": "2020",
+      "contentRegion": "mainland",
+      "sourceKind": "research",
+      "status": "verified",
+      "publicSearch": true,
+      "sourceRefs": [
+        {
+          "title": "自足与共洽",
+          "url": "https://www.chinawriter.com.cn/n1/2020/1030/c404004-31912068.html",
+          "locator": "陕西民间小戏口述记录本中舞台提示、科/介及具体剧种例证段；未读所述原剧本或辞书。"
+        }
+      ],
+      "definitionStatus": "bounded-partial-reading-not-a-new-definition",
+      "publicationReview": {
+        "status": "approved",
+        "reviewedAt": "2026-11-08",
+        "evidenceUrl": "https://www.chinawriter.com.cn/n1/2020/1030/c404004-31912068.html",
+        "locator": "陕西民间小戏口述记录本中舞台提示、科/介及具体剧种例证段；未读所述原剧本或辞书。"
+      }
+    },
+    {
+      "id": "htk-20261108-history-expressionism",
+      "title": "莫言新作《鳄鱼》：一部先锋性十足的表现主义戏剧",
+      "author": "张志忠",
+      "category": "knowledge",
+      "topics": [
+        "莫言新作《鳄鱼》：一部先锋性十足的表现主义戏剧",
+        "history-theory"
+      ],
+      "subtopics": [
+        "history-theory"
+      ],
+      "summary": "张志忠以《鳄鱼》讨论表现主义的心灵指向及象征、超现实手段。只采作者研究视角与文献入口，不把个案评论升为完整流派定义；戏剧专门教材对读仍缺。",
+      "organization": "中国作家网／《当代文坛》",
+      "url": "https://www.chinawriter.com.cn/n1/2024/0926/c404030-40328682.html",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "戏剧专业资料；中国作家网／《当代文坛》；第一节关于表现主义、现实主义的比较及《鳄鱼》解读；未通读其余章节、剧本或所引袁可嘉专著。",
+      "sourceTier": "official",
+      "publishedAt": "2024-09-26",
+      "applicableYear": "2024",
+      "contentRegion": "mainland",
+      "sourceKind": "research",
+      "status": "verified",
+      "publicSearch": true,
+      "sourceRefs": [
+        {
+          "title": "莫言新作《鳄鱼》：一部先锋性十足的表现主义戏剧",
+          "url": "https://www.chinawriter.com.cn/n1/2024/0926/c404030-40328682.html",
+          "locator": "第一节关于表现主义、现实主义的比较及《鳄鱼》解读；未通读其余章节、剧本或所引袁可嘉专著。"
+        }
+      ],
+      "definitionStatus": "bounded-partial-reading-not-a-new-definition",
+      "publicationReview": {
+        "status": "approved",
+        "reviewedAt": "2026-11-08",
+        "evidenceUrl": "https://www.chinawriter.com.cn/n1/2024/0926/c404030-40328682.html",
+        "locator": "第一节关于表现主义、现实主义的比较及《鳄鱼》解读；未通读其余章节、剧本或所引袁可嘉专著。"
+      }
+    },
+    {
+      "id": "htk-20261108-design-inspection",
+      "title": "WH/T 92—2021 临时搭建演出场所舞台、看台安全监督检验规范",
+      "category": "knowledge",
+      "topics": [
+        "WH/T 92—2021 临时搭建演出场所舞台、看台安全监督检验规范",
+        "stage-design",
+        "production"
+      ],
+      "subtopics": [
+        "stage-design",
+        "production"
+      ],
+      "summary": "2021年版明确适用临时搭建舞台/看台，并把工艺布置、结构、设备、吊点和电气图纸纳入设计过程监检。用于区分艺术方案与技术文件审查，不能当完整安全实施清单或2026现行性证明。",
+      "organization": "中华人民共和国文化和旅游部",
+      "url": "https://zwgk.mct.gov.cn/zfxxgkml/hybz/202108/W020211129549226934719.pdf",
+      "verifiedAt": "2026-11-08",
+      "access": "public",
+      "rights": "metadata-only",
+      "recordType": "resource",
+      "theatreEvidence": "戏剧专业资料；中华人民共和国文化和旅游部；PDF物理页1—7（印刷封面、目次、前言、1—4页）相关段：第1节范围、第3节术语、第5.2设计过程监检及第6.2.1开头；未读后续检验条款/附录，未核现行状态。",
+      "sourceTier": "official",
+      "publishedAt": "2021-07-19",
+      "applicableYear": "2021",
+      "contentRegion": "mainland",
+      "sourceKind": "research",
+      "status": "verified",
+      "publicSearch": true,
+      "sourceRefs": [
+        {
+          "title": "WH/T 92—2021 临时搭建演出场所舞台、看台安全监督检验规范",
+          "url": "https://zwgk.mct.gov.cn/zfxxgkml/hybz/202108/W020211129549226934719.pdf",
+          "locator": "PDF物理页1—7（印刷封面、目次、前言、1—4页）相关段：第1节范围、第3节术语、第5.2设计过程监检及第6.2.1开头；未读后续检验条款/附录，未核现行状态。"
+        }
+      ],
+      "definitionStatus": "bounded-partial-reading-not-a-new-definition",
+      "publicationReview": {
+        "status": "approved",
+        "reviewedAt": "2026-11-08",
+        "evidenceUrl": "https://zwgk.mct.gov.cn/zfxxgkml/hybz/202108/W020211129549226934719.pdf",
+        "locator": "PDF物理页1—7（印刷封面、目次、前言、1—4页）相关段：第1节范围、第3节术语、第5.2设计过程监检及第6.2.1开头；未读后续检验条款/附录，未核现行状态。"
+      }
+    }
+  ],
+  "gapMatrix": [
+    {
+      "topicId": "performance",
+      "ownerCardIds": [
+        "owner-fdrive-20261108-book-e085a3c223e55e6c",
+        "owner-fdrive-20261108-book-e00399d9b3f9e734",
+        "owner-fdrive-20261108-book-f2bcfc366ba2b087",
+        "owner-fdrive-20261108-book-c91a7b54da2714a9",
+        "owner-fdrive-20261108-book-22c3b556f844a884",
+        "owner-fdrive-20261108-book-f757b1d8c74c7de7",
+        "owner-fdrive-20261108-book-bca3a293f30ab5e3",
+        "owner-fdrive-20261108-book-a2075e3edae908d4"
+      ],
+      "ownerDirectEvidenceCardIds": [
+        "owner-fdrive-20261108-book-e00399d9b3f9e734",
+        "owner-fdrive-20261108-book-f2bcfc366ba2b087",
+        "owner-fdrive-20261108-book-c91a7b54da2714a9",
+        "owner-fdrive-20261108-book-22c3b556f844a884",
+        "owner-fdrive-20261108-book-f757b1d8c74c7de7",
+        "owner-fdrive-20261108-book-bca3a293f30ab5e3"
+      ],
+      "searchResourceIds": [
+        "htk-20261108-performance-skill",
+        "htk-20261108-performance-body"
+      ],
+      "verifiedUsefulOfficialSourceCount": 2,
+      "covered": [
+        "业主表演教育目录与新身体叙事、舞台技能案例；只证实教学主题和所述活动。"
+      ],
+      "remaining": [
+        "行动单位/行动谱教材专段；身体案例不能替代斯坦尼概念定义。",
+        "教学效果、适用人群及训练安全需要专业复核。"
+      ],
+      "coverageStatus": "partial",
+      "specialistGapClosed": false,
+      "nextStep": "行动单位/行动谱教材专段；身体案例不能替代斯坦尼概念定义。"
+    },
+    {
+      "topicId": "directing",
+      "ownerCardIds": [
+        "owner-fdrive-20261108-book-b6ed96e824872ca1",
+        "owner-fdrive-20261108-book-e085a3c223e55e6c",
+        "owner-fdrive-20261108-book-e00399d9b3f9e734",
+        "owner-fdrive-20261108-book-f2bcfc366ba2b087",
+        "owner-fdrive-20261108-book-392c1b31751fda68"
+      ],
+      "ownerDirectEvidenceCardIds": [
+        "owner-fdrive-20261108-book-b6ed96e824872ca1",
+        "owner-fdrive-20261108-book-e00399d9b3f9e734",
+        "owner-fdrive-20261108-book-f2bcfc366ba2b087",
+        "owner-fdrive-20261108-book-392c1b31751fda68"
+      ],
+      "searchResourceIds": [
+        "htk-20261108-directing-stage-action",
+        "htk-20261108-directing-theory"
+      ],
+      "verifiedUsefulOfficialSourceCount": 2,
+      "covered": [
+        "业主导演教学目录；新增物件支点、音乐组织和写意小品案例。"
+      ],
+      "remaining": [
+        "大陆舞台左右须明确写出观察者位置；本批资料不解决该约定。",
+        "行动分析的教材定义及流派差异仍待一手章节对读。"
+      ],
+      "coverageStatus": "partial",
+      "specialistGapClosed": false,
+      "nextStep": "大陆舞台左右须明确写出观察者位置；本批资料不解决该约定。"
+    },
+    {
+      "topicId": "voice",
+      "ownerCardIds": [
+        "owner-fdrive-20261108-book-e00399d9b3f9e734",
+        "owner-fdrive-20261108-book-bca3a293f30ab5e3"
+      ],
+      "ownerDirectEvidenceCardIds": [
+        "owner-fdrive-20261108-book-e00399d9b3f9e734",
+        "owner-fdrive-20261108-book-bca3a293f30ab5e3"
+      ],
+      "searchResourceIds": [
+        "htk-20261108-voice-picture",
+        "htk-20261108-voice-articulation"
+      ],
+      "verifiedUsefulOfficialSourceCount": 2,
+      "covered": [
+        "业主声音/形体方法论片段；新增声音色彩与气声字训练案例。"
+      ],
+      "remaining": [
+        "混合声统一生理机能、声区/共鸣专门对读仍缺。",
+        "作者后腰式呼吸等教学表述不得直接写成生理学事实。"
+      ],
+      "coverageStatus": "partial",
+      "specialistGapClosed": false,
+      "nextStep": "混合声统一生理机能、声区/共鸣专门对读仍缺。"
+    },
+    {
+      "topicId": "dramaturgy",
+      "ownerCardIds": [
+        "owner-fdrive-20261108-book-6b1bf6bded9915dc",
+        "owner-fdrive-20261108-book-b6ed96e824872ca1",
+        "owner-fdrive-20261108-book-e085a3c223e55e6c",
+        "owner-fdrive-20261108-book-e294679551c803b7",
+        "owner-fdrive-20261108-book-e00399d9b3f9e734",
+        "owner-fdrive-20261108-book-c91a7b54da2714a9",
+        "owner-fdrive-20261108-book-392c1b31751fda68"
+      ],
+      "ownerDirectEvidenceCardIds": [
+        "owner-fdrive-20261108-book-b6ed96e824872ca1",
+        "owner-fdrive-20261108-book-e00399d9b3f9e734",
+        "owner-fdrive-20261108-book-c91a7b54da2714a9",
+        "owner-fdrive-20261108-book-392c1b31751fda68"
+      ],
+      "searchResourceIds": [
+        "htk-20261108-dramaturgy-adviser",
+        "htk-20261108-dramaturgy-literature",
+        "htk-20261108-history-kejie"
+      ],
+      "verifiedUsefulOfficialSourceCount": 2,
+      "covered": [
+        "业主编剧书目及教学目录；新增构作协作职责论述、创作权责争议书目。"
+      ],
+      "remaining": [
+        "构作岗位与编剧的边界须保留作者、院团和语境。",
+        "导演改写权责观点冲突未决；未建立通用法律结论。"
+      ],
+      "coverageStatus": "partial",
+      "specialistGapClosed": false,
+      "nextStep": "构作岗位与编剧的边界须保留作者、院团和语境。"
+    },
+    {
+      "topicId": "stage-design",
+      "ownerCardIds": [],
+      "ownerDirectEvidenceCardIds": [],
+      "searchResourceIds": [
+        "htk-20261108-design-models",
+        "htk-20261108-design-space",
+        "htk-20261108-design-light",
+        "htk-20261108-design-inspection"
+      ],
+      "verifiedUsefulOfficialSourceCount": 4,
+      "covered": [
+        "新增空间设计、灯光艺术/技术课程边界、模型馆藏入口及2021临时搭建设计文件监检范围。"
+      ],
+      "remaining": [
+        "业主书中未核专门舞美教材；不能用通论补位。",
+        "灯光参数、布景施工与材料专章及标准2026效力仍待核。"
+      ],
+      "coverageStatus": "partial",
+      "specialistGapClosed": false,
+      "nextStep": "业主书中未核专门舞美教材；不能用通论补位。"
+    },
+    {
+      "topicId": "production",
+      "ownerCardIds": [
+        "owner-fdrive-20261108-book-e00399d9b3f9e734",
+        "owner-fdrive-20261108-book-392c1b31751fda68"
+      ],
+      "ownerDirectEvidenceCardIds": [
+        "owner-fdrive-20261108-book-e00399d9b3f9e734",
+        "owner-fdrive-20261108-book-392c1b31751fda68"
+      ],
+      "searchResourceIds": [
+        "htk-20261108-production-process",
+        "htk-20261108-production-standards",
+        "htk-20261108-design-inspection"
+      ],
+      "verifiedUsefulOfficialSourceCount": 3,
+      "covered": [
+        "业主管理目录；新增校内项目/预算/变更流程及标准发布元数据、临时搭建技术审查范围。"
+      ],
+      "remaining": [
+        "历史校内制度不代表当代全国标准；WH/T 93正文未读。",
+        "WH/T 40—2010/40—2011旧版本冲突未解决；本批不擅自合并。"
+      ],
+      "coverageStatus": "partial",
+      "specialistGapClosed": false,
+      "nextStep": "历史校内制度不代表当代全国标准；WH/T 93正文未读。"
+    },
+    {
+      "topicId": "history-theory",
+      "ownerCardIds": [
+        "owner-fdrive-20261108-book-b6ed96e824872ca1",
+        "owner-fdrive-20261108-book-e085a3c223e55e6c",
+        "owner-fdrive-20261108-book-e294679551c803b7",
+        "owner-fdrive-20261108-book-e00399d9b3f9e734",
+        "owner-fdrive-20261108-book-f2bcfc366ba2b087",
+        "owner-fdrive-20261108-book-8fe056c12448acfa",
+        "owner-fdrive-20261108-book-c91a7b54da2714a9",
+        "owner-fdrive-20261108-book-38de5936e0d7180b",
+        "owner-fdrive-20261108-book-408e52602da87abf",
+        "owner-fdrive-20261108-book-785a9ac3a1d2039d",
+        "owner-fdrive-20261108-book-f8b301cd26f01539",
+        "owner-fdrive-20261108-book-9258349f0122d14c",
+        "owner-fdrive-20261108-book-058b7efebe321f76",
+        "owner-fdrive-20261108-book-665d9aa9369b5a93",
+        "owner-fdrive-20261108-book-f6d346ecf7b2e8f3",
+        "owner-fdrive-20261108-book-82a20d33ede9532a",
+        "owner-fdrive-20261108-book-fa8ec94f557fd960",
+        "owner-fdrive-20261108-book-f4bba5f622a8b43c",
+        "owner-fdrive-20261108-book-b196ac6904b62ab6"
+      ],
+      "ownerDirectEvidenceCardIds": [
+        "owner-fdrive-20261108-book-b6ed96e824872ca1",
+        "owner-fdrive-20261108-book-e00399d9b3f9e734",
+        "owner-fdrive-20261108-book-f2bcfc366ba2b087",
+        "owner-fdrive-20261108-book-c91a7b54da2714a9"
+      ],
+      "searchResourceIds": [
+        "htk-20261108-history-kejie",
+        "htk-20261108-history-expressionism"
+      ],
+      "verifiedUsefulOfficialSourceCount": 2,
+      "covered": [
+        "25本均分类，其中历史卷册主要为题名证据；新科介文本实例与表现主义个案研究均限定作者观点。"
+      ],
+      "remaining": [
+        "科介辞书独立定义、完整沿革和曲牌体/板腔体辞书对读仍缺。",
+        "表现主义/浪漫主义专门教材章节未取得；评论文章不能代替全书阅读。"
+      ],
+      "coverageStatus": "partial",
+      "specialistGapClosed": false,
+      "nextStep": "科介辞书独立定义、完整沿革和曲牌体/板腔体辞书对读仍缺。"
+    }
+  ],
+  "conflicts": [
+    {
+      "id": "director-rewrite-authority",
+      "status": "unresolved",
+      "ownerEvidence": "陈珂《编剧导演管理》共用导论PDF物理页9，“二度创作”及改写空间表述；本批只读此段。",
+      "newEvidence": "陈涌泉2025-10-15文章“戏剧最文学”对导演段及结尾编导协商段。",
+      "action": "只保留观点归属和冲突；新文章pending-user，publicSearch=false；不生成定义、法律结论或合并两种观点。"
+    },
+    {
+      "id": "wht40-year",
+      "status": "unresolved-prior",
+      "evidence": "records/intake-drama-knowledge-20261101.md b4/b5：40—2010平台/备案与40—2011扫描/部原页年份差异。",
+      "action": "未在本批重测，未改旧卡，不推现行。"
+    },
+    {
+      "id": "two-volume-shared-toc",
+      "status": "unresolved-volume-boundary",
+      "evidence": "罗锦鳞文集上下册PDF前部共用全套总目录。",
+      "action": "下册表导演关联保留卷册范围限制，未把全部全套章目算到每册。"
+    }
+  ],
+  "registration": "Parent integrates this batch; no search registration or app mutation performed.",
+  "newOcrPerformed": false,
+  "independentHumanReview": false
+}

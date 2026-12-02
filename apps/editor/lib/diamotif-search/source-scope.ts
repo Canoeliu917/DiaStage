@@ -1,3 +1,13 @@
+const approvedClassicArchives = new Set(
+  [
+    'https://commons.wikimedia.org/wiki/File:NLC892-412000002321-136125_古雜劇二十種_第3冊.pdf',
+    'https://upload.wikimedia.org/wikipedia/commons/4/4b/NLC892-412000002321-136125_古雜劇二十種_第3冊.pdf',
+    'https://commons.wikimedia.org/wiki/File:NLC416-06jh005927-17791_元人雜劇全集_第2卷.pdf',
+    'https://commons.wikimedia.org/wiki/File:NLC892-411999027145-156423_重校琵琶記_第1冊.pdf',
+    'https://commons.wikimedia.org/wiki/File:NLC892-412000007072-231931_繡刻演劇六十種_第4冊.pdf',
+  ].map((value) => new URL(value).href),
+)
+
 const sourceRegions = {
   'chncpa.org': 'mainland',
   'cntv.cn': 'mainland',
@@ -74,6 +84,7 @@ export function sourceRegion(value: string) {
   }
   if (!['https:', 'http:'].includes(url.protocol) || url.username || url.password || url.port)
     return null
+  if (approvedClassicArchives.has(`${url.origin}${url.pathname}`)) return 'overseas-archive'
   const host = url.hostname.toLowerCase()
   for (const [domain, region] of Object.entries(sourceRegions))
     if (host === domain || host.endsWith(`.${domain}`)) return region

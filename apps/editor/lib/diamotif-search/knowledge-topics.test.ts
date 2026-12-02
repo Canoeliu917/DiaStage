@@ -43,7 +43,9 @@ test.each([
   const result = searchDiaMotif({ category: 'knowledge', topic: topic })
   expect(result.topic).toBe(topic)
   expect(
-    result.results.every((resource) => resource.publicationReview?.status === 'approved'),
+    result.results.every(
+      (resource) => resource.publicationReview?.status === 'approved' || resource.ownerApproval,
+    ),
   ).toBe(true)
   expect(result.results.every((resource) => topicMatches(resource, topic))).toBe(true)
 })

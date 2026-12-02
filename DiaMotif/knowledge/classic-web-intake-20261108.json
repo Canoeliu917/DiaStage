@@ -1,0 +1,54 @@
+{
+  "batchId": "intake-classic-web-wutongyu-20261108",
+  "searchResources": [
+    {
+      "id": "classic-web-20261108-baipu-wutongyu-ming",
+      "title": "《唐明皇秋夜梧桐雨》｜白朴·明刻本来源卡（首校进行中）",
+      "author": "白朴",
+      "aliases": ["梧桐雨", "唐明皇秋夜梧桐雨", "唐明皇秋夜梧桐雨剧本", "白樸", "白仁甫", "秋夜梧桐雨"],
+      "publicSearch": true,
+      "category": "knowledge",
+      "topics": ["梧桐雨", "白朴", "白仁甫", "元杂剧", "古典剧本", "明刻本", "剧本来源", "戏剧院校毕业设计"],
+      "summary": "白朴（白仁甫）《唐明皇秋夜梧桐雨》明代顾曲斋刻《古杂剧二十种》第3册，国图原藏、Commons境外托管，27页扫描。已核题署、四折起点和末页终字，私有首校进行中，尚未完成逐字校勘及独立人工复审。本卡仅提供书目、院校采用依据与合法扫描链接；不提供站内全文，不计完整剧本正式新增。",
+      "organization": "中国国家图书馆原藏／Wikimedia Commons托管",
+      "url": "https://commons.wikimedia.org/wiki/File:NLC892-412000002321-136125_古雜劇二十種_第3冊.pdf",
+      "verifiedAt": "2026-11-08",
+      "applicableYear": "明代刻本（1368—1644；具体刊年待考）",
+      "access": "public",
+      "rights": "metadata-only",
+      "recordType": "bibliography",
+      "sourceTier": "official",
+      "contentRegion": "mainland",
+      "status": "verified",
+      "theatreEvidence": "古典元杂剧来源卡；国戏2018届毕业设计PDF第32页列《唐明皇秋夜梧桐雨》，2023级舞台灯光设计课程作品列《梧桐雨》。此院校证据只证明采用；底本和首校另据国图原藏明刻本，不以当代舞台改编替代古典原作。",
+      "sourceRefs": [
+        {
+          "title": "明刻本馆藏说明及公版扫描许可（国图原藏，Commons托管）",
+          "url": "https://commons.wikimedia.org/wiki/File:NLC892-412000002321-136125_古雜劇二十種_第3冊.pdf",
+          "locator": "NLC892-412000002321-136125；27页；PDF2题署元白仁甫撰及第一折，PDF9第二折、14第三折、19第四折，PDF25终；Commons PD-scan / PD-old-100-expired。扫描结构候选已锁定，逐页缺漏与逐字复核未全部完成。"
+        },
+        {
+          "title": "原扫描PDF（无需账号，未在本站复制展示）",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/NLC892-412000002321-136125_古雜劇二十種_第3冊.pdf",
+          "locator": "7,878,610字节；SHA256 6dd4f5062531c5c51aaeed43c355155bdf91751ed4139baf089f2e08186f795e；PDF1/27前后书衣、26空白。"
+        },
+        {
+          "title": "中国戏曲学院2018届本科毕业设计作品展",
+          "url": "https://artemis.nacta.edu.cn/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBcUYzIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--39a6d274c46f86008dbc05f26b34ac475110c028/多图预警！舞台美术系2018届本科毕业设计作品展开幕！.pdf",
+          "locator": "PDF32（1起算）戏曲灯光设计：《唐明皇秋夜梧桐雨》，陈明达，指导教师马路；设计采用证据，不是原作全文或演出频次排名。"
+        },
+        {
+          "title": "中国戏曲学院舞美系期末教学检查作品选登（一）",
+          "url": "https://wmx.nacta.edu.cn/xwdt/5d80654543144e20a32267483a93f72c.htm",
+          "locator": "2025-07-18；中国戏曲灯光设计课程，《梧桐雨》，陈佳宁，2023级舞台灯光设计，指导教师王睿、付华彬；院校采用依据。"
+        }
+      ],
+      "publicationReview": {
+        "status": "approved",
+        "reviewedAt": "2026-11-08",
+        "evidenceUrl": "https://wmx.nacta.edu.cn/xwdt/5d80654543144e20a32267483a93f72c.htm",
+        "locator": "所有者2026-11-08授权新经典作品来源卡进入检索；本次仅审核书目、院校采用事实及合法访问链接。原作底本和逐字校勘未作正式完整剧本批准；不设completeVersion，不公开首校正文。"
+      }
+    }
+  ]
+}

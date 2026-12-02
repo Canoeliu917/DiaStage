@@ -1,0 +1,458 @@
+{
+  "batchId": "high-throughput-classics-20261108",
+  "mode": "local-only",
+  "searchResources": [
+    {
+      "id": "htc-20261108-hangongqiu",
+      "title": "《汉宫秋》｜马致远·来源卡",
+      "author": "马致远",
+      "aliases": [
+        "汉宫秋",
+        "破幽梦孤雁汉宫秋",
+        "馬致遠",
+        "漢宮秋"
+      ],
+      "publicSearch": true,
+      "category": "knowledge",
+      "topics": [
+        "汉宫秋",
+        "马致远",
+        "经典剧本",
+        "剧本来源",
+        "院校书单"
+      ],
+      "subtopics": [
+        "history-theory",
+        "dramaturgy"
+      ],
+      "summary": "元杂剧。上戏推荐书单核实作品与作者，已锁定国图原藏《元人杂剧全集》第2卷的扫描来源。卷内起止页、缺叶、逐字文本尚待核对；仅书目与来源链接，不计完整剧本。",
+      "organization": "中国国家图书馆原藏／院校采用依据",
+      "url": "https://commons.wikimedia.org/wiki/File:NLC416-06jh005927-17791_元人雜劇全集_第2卷.pdf",
+      "verifiedAt": "2026-11-08",
+      "applicableYear": "国图原藏《元人杂剧全集》第2卷候选底本",
+      "access": "public",
+      "rights": "metadata-only",
+      "recordType": "bibliography",
+      "sourceTier": "official",
+      "contentRegion": "mainland",
+      "status": "verified",
+      "theatreEvidence": "戏剧经典来源与书目：推荐剧目第2项《汉宫秋》，马致远；2020-09-10教务处书单。",
+      "sourceRefs": [
+        {
+          "title": "国图原藏《元人杂剧全集》第2卷候选底本",
+          "url": "https://commons.wikimedia.org/wiki/File:NLC416-06jh005927-17791_元人雜劇全集_第2卷.pdf",
+          "locator": "元杂剧。上戏推荐书单核实作品与作者，已锁定国图原藏《元人杂剧全集》第2卷的扫描来源。卷内起止页、缺叶、逐字文本尚待核对；仅书目与来源链接，不计完整剧本。"
+        },
+        {
+          "title": "院校采用或推荐依据",
+          "url": "https://jwc.sta.edu.cn/70/9b/c683a94363/page.htm",
+          "locator": "推荐剧目第2项《汉宫秋》，马致远；2020-09-10教务处书单。"
+        }
+      ],
+      "publicationReview": {
+        "status": "approved",
+        "reviewedAt": "2026-11-08",
+        "evidenceUrl": "https://jwc.sta.edu.cn/70/9b/c683a94363/page.htm",
+        "locator": "推荐剧目第2项《汉宫秋》，马致远；2020-09-10教务处书单。"
+      }
+    },
+    {
+      "id": "htc-20261108-pipaji",
+      "title": "《琵琶记》｜高明·来源卡",
+      "author": "高明",
+      "aliases": [
+        "琵琶记",
+        "高则诚",
+        "高則誠",
+        "蔡伯喈琵琶记",
+        "琵琶記"
+      ],
+      "publicSearch": true,
+      "category": "knowledge",
+      "topics": [
+        "琵琶记",
+        "高明",
+        "经典剧本",
+        "剧本来源",
+        "院校书单"
+      ],
+      "subtopics": [
+        "history-theory",
+        "dramaturgy"
+      ],
+      "summary": "传奇《琵琶记》来源包。已下载《重校琵琶记》第1册45页并保存哈希；第2—4册抓取返回429，未齐册、未逐字校核。上戏书单提供院校阅读依据；原作年代分期不据书单标签定论。仅元数据与合法扫描链接。",
+      "organization": "中国国家图书馆原藏／院校采用依据",
+      "url": "https://commons.wikimedia.org/wiki/File:NLC892-411999027145-156423_重校琵琶記_第1冊.pdf",
+      "verifiedAt": "2026-11-08",
+      "applicableYear": "《重校琵琶记》四册，已取得第1册扫描",
+      "access": "public",
+      "rights": "metadata-only",
+      "recordType": "bibliography",
+      "sourceTier": "official",
+      "contentRegion": "mainland",
+      "status": "verified",
+      "theatreEvidence": "戏剧经典来源与书目：推荐剧目第5项《琵琶记》，高明；书单将作者标作明，时代分期另存待核，不采用为断代结论。",
+      "sourceRefs": [
+        {
+          "title": "《重校琵琶记》四册，已取得第1册扫描",
+          "url": "https://commons.wikimedia.org/wiki/File:NLC892-411999027145-156423_重校琵琶記_第1冊.pdf",
+          "locator": "传奇《琵琶记》来源包。已下载《重校琵琶记》第1册45页并保存哈希；第2—4册抓取返回429，未齐册、未逐字校核。上戏书单提供院校阅读依据；原作年代分期不据书单标签定论。仅元数据与合法扫描链接。"
+        },
+        {
+          "title": "院校采用或推荐依据",
+          "url": "https://jwc.sta.edu.cn/70/9b/c683a94363/page.htm",
+          "locator": "推荐剧目第5项《琵琶记》，高明；书单将作者标作明，时代分期另存待核，不采用为断代结论。"
+        }
+      ],
+      "publicationReview": {
+        "status": "approved",
+        "reviewedAt": "2026-11-08",
+        "evidenceUrl": "https://jwc.sta.edu.cn/70/9b/c683a94363/page.htm",
+        "locator": "推荐剧目第5项《琵琶记》，高明；书单将作者标作明，时代分期另存待核，不采用为断代结论。"
+      }
+    },
+    {
+      "id": "htc-20261108-nankeji",
+      "title": "《南柯记》｜汤显祖·来源卡",
+      "author": "汤显祖",
+      "aliases": [
+        "南柯记",
+        "南柯夢記",
+        "南柯夢",
+        "湯顯祖"
+      ],
+      "publicSearch": true,
+      "category": "knowledge",
+      "topics": [
+        "南柯记",
+        "汤显祖",
+        "经典剧本",
+        "剧本来源",
+        "院校书单"
+      ],
+      "subtopics": [
+        "history-theory",
+        "dramaturgy"
+      ],
+      "summary": "明代传奇来源包。国戏课程作品记录提供采用依据；已取得国图原藏《绣刻演剧六十种》第4册158页扫描及哈希，仅检查局部结构，未完成全文转录、缺叶核查或复审。不计完整剧本正式新增。",
+      "organization": "中国国家图书馆原藏／院校采用依据",
+      "url": "https://commons.wikimedia.org/wiki/File:NLC892-412000007072-231931_繡刻演劇六十種_第4冊.pdf",
+      "verifiedAt": "2026-11-08",
+      "applicableYear": "国图原藏《绣刻演剧六十种》第4册扫描",
+      "access": "public",
+      "rights": "metadata-only",
+      "recordType": "bibliography",
+      "sourceTier": "official",
+      "contentRegion": "mainland",
+      "status": "verified",
+      "theatreEvidence": "戏剧经典来源与书目：2025-07-18舞美系课程作品：中国戏曲灯光设计《南柯记》，2023级；院校采用不等于此扫描底本获全文审核。",
+      "sourceRefs": [
+        {
+          "title": "国图原藏《绣刻演剧六十种》第4册扫描",
+          "url": "https://commons.wikimedia.org/wiki/File:NLC892-412000007072-231931_繡刻演劇六十種_第4冊.pdf",
+          "locator": "明代传奇来源包。国戏课程作品记录提供采用依据；已取得国图原藏《绣刻演剧六十种》第4册158页扫描及哈希，仅检查局部结构，未完成全文转录、缺叶核查或复审。不计完整剧本正式新增。"
+        },
+        {
+          "title": "院校采用或推荐依据",
+          "url": "https://wmx.nacta.edu.cn/xwdt/5d80654543144e20a32267483a93f72c.htm",
+          "locator": "2025-07-18舞美系课程作品：中国戏曲灯光设计《南柯记》，2023级；院校采用不等于此扫描底本获全文审核。"
+        }
+      ],
+      "publicationReview": {
+        "status": "approved",
+        "reviewedAt": "2026-11-08",
+        "evidenceUrl": "https://wmx.nacta.edu.cn/xwdt/5d80654543144e20a32267483a93f72c.htm",
+        "locator": "2025-07-18舞美系课程作品：中国戏曲灯光设计《南柯记》，2023级；院校采用不等于此扫描底本获全文审核。"
+      }
+    },
+    {
+      "id": "htc-20261108-jiaohongji",
+      "title": "《娇红记》｜孟称舜·来源卡",
+      "author": "孟称舜",
+      "aliases": [
+        "娇红记",
+        "孟稱舜",
+        "節義鴛鴦塚嬌紅記",
+        "节义鸳鸯冢娇红记"
+      ],
+      "publicSearch": true,
+      "category": "knowledge",
+      "topics": [
+        "娇红记",
+        "孟称舜",
+        "经典剧本",
+        "剧本来源",
+        "院校书单"
+      ],
+      "subtopics": [
+        "history-theory",
+        "dramaturgy"
+      ],
+      "summary": "明代传奇书目与院校采用来源卡。书格说明孟称舜撰、陈洪绶评点、朱曾莱订正，国图吴梅旧藏本；卷首无娇娘像、第五十出有半叶原阙。缺文待异本补证，未下载及通读全本；院校PDF本地与检索访问结果有差异，不计完整剧本。",
+      "organization": "中国戏曲学院／国图旧藏书目线索",
+      "url": "https://artemis.nacta.edu.cn/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBcUYzIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--39a6d274c46f86008dbc05f26b34ac475110c028/多图预警！舞台美术系2018届本科毕业设计作品展开幕！.pdf",
+      "verifiedAt": "2026-11-08",
+      "applicableYear": "明崇祯十二年刊《新镌节义鸳鸯冢娇红记》候选",
+      "access": "public",
+      "rights": "metadata-only",
+      "recordType": "bibliography",
+      "sourceTier": "official",
+      "contentRegion": "mainland",
+      "status": "verified",
+      "theatreEvidence": "戏剧经典来源与书目：国戏2018届本科毕业设计作品展：彭灵坤《娇红记》，指导教师肖燕；当前本地取回登录页，网页检索仍可读该条目，访问差异保留。",
+      "sourceRefs": [
+        {
+          "title": "明崇祯十二年刊《新镌节义鸳鸯冢娇红记》候选",
+          "url": "https://artemis.nacta.edu.cn/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBcUYzIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--39a6d274c46f86008dbc05f26b34ac475110c028/多图预警！舞台美术系2018届本科毕业设计作品展开幕！.pdf",
+          "locator": "明代传奇书目与院校采用来源卡。书格说明孟称舜撰、陈洪绶评点、朱曾莱订正，国图吴梅旧藏本；卷首无娇娘像、第五十出有半叶原阙。缺文待异本补证，未下载及通读全本；院校PDF本地与检索访问结果有差异，不计完整剧本。"
+        },
+        {
+          "title": "院校采用或推荐依据",
+          "url": "https://artemis.nacta.edu.cn/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBcUYzIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--39a6d274c46f86008dbc05f26b34ac475110c028/多图预警！舞台美术系2018届本科毕业设计作品展开幕！.pdf",
+          "locator": "国戏2018届本科毕业设计作品展：彭灵坤《娇红记》，指导教师肖燕；当前本地取回登录页，网页检索仍可读该条目，访问差异保留。"
+        },
+        {
+          "title": "旧刊本书目及缺文说明",
+          "url": "https://www.shuge.org/view/jie_yi_yuan_yang_zhong_jiao_hong_ji/",
+          "locator": "明崇祯十二年刊本；第五十出有半叶原阙，未读完整本。"
+        }
+      ],
+      "publicationReview": {
+        "status": "approved",
+        "reviewedAt": "2026-11-08",
+        "evidenceUrl": "https://artemis.nacta.edu.cn/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBcUYzIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--39a6d274c46f86008dbc05f26b34ac475110c028/多图预警！舞台美术系2018届本科毕业设计作品展开幕！.pdf",
+        "locator": "国戏2018届本科毕业设计作品展：彭灵坤《娇红记》，指导教师肖燕；当前本地取回登录页，网页检索仍可读该条目，访问差异保留。"
+      }
+    },
+    {
+      "id": "htc-20261108-guanhanqing",
+      "title": "《关汉卿》｜田汉·来源卡",
+      "author": "田汉",
+      "aliases": [
+        "关汉卿",
+        "田漢",
+        "关汉卿话剧",
+        "關漢卿話劇"
+      ],
+      "publicSearch": true,
+      "category": "knowledge",
+      "topics": [
+        "关汉卿",
+        "田汉",
+        "经典剧本",
+        "剧本来源",
+        "院校书单"
+      ],
+      "subtopics": [
+        "history-theory",
+        "dramaturgy"
+      ],
+      "summary": "近现代话剧候选。上戏推荐书单列田汉《关汉卿》，中国作家网会员辞典列作品并记田汉1898—1968。原作公版候选与具体出版、注释、改编版本权利分别核验；未取得可复核完整底本，仅元数据与合法链接，不复制现代版本正文。",
+      "organization": "中国作家网／上海戏剧学院",
+      "url": "https://www.chinawriter.com.cn/n1/2016/0627/c404947-28493090.html",
+      "verifiedAt": "2026-11-08",
+      "applicableYear": "田汉话剧；具体刊本尚未取得",
+      "access": "public",
+      "rights": "metadata-only",
+      "recordType": "bibliography",
+      "sourceTier": "official",
+      "contentRegion": "mainland",
+      "status": "verified",
+      "theatreEvidence": "戏剧经典来源与书目：上戏2020推荐剧目第29项《关汉卿》，田汉；与元代作者关汉卿本人及其杂剧分开。",
+      "sourceRefs": [
+        {
+          "title": "田汉话剧；具体刊本尚未取得",
+          "url": "https://www.chinawriter.com.cn/n1/2016/0627/c404947-28493090.html",
+          "locator": "近现代话剧候选。上戏推荐书单列田汉《关汉卿》，中国作家网会员辞典列作品并记田汉1898—1968。原作公版候选与具体出版、注释、改编版本权利分别核验；未取得可复核完整底本，仅元数据与合法链接，不复制现代版本正文。"
+        },
+        {
+          "title": "院校采用或推荐依据",
+          "url": "https://jwc.sta.edu.cn/70/9b/c683a94363/page.htm",
+          "locator": "上戏2020推荐剧目第29项《关汉卿》，田汉；与元代作者关汉卿本人及其杂剧分开。"
+        }
+      ],
+      "publicationReview": {
+        "status": "approved",
+        "reviewedAt": "2026-11-08",
+        "evidenceUrl": "https://jwc.sta.edu.cn/70/9b/c683a94363/page.htm",
+        "locator": "上戏2020推荐剧目第29项《关汉卿》，田汉；与元代作者关汉卿本人及其杂剧分开。"
+      }
+    }
+  ],
+  "packages": [
+    {
+      "workKey": "hangongqiu",
+      "title": "汉宫秋",
+      "author": "马致远",
+      "edition": "国图原藏《元人杂剧全集》第2卷候选底本",
+      "status": "SOURCE_LOCKED_TEXT_PENDING",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NLC416-06jh005927-17791_元人雜劇全集_第2卷.pdf",
+      "sourceRefs": [
+        {
+          "title": "国图原藏《元人杂剧全集》第2卷候选底本",
+          "url": "https://commons.wikimedia.org/wiki/File:NLC416-06jh005927-17791_元人雜劇全集_第2卷.pdf",
+          "locator": "元杂剧。上戏推荐书单核实作品与作者，已锁定国图原藏《元人杂剧全集》第2卷的扫描来源。卷内起止页、缺叶、逐字文本尚待核对；仅书目与来源链接，不计完整剧本。"
+        },
+        {
+          "title": "院校采用或推荐依据",
+          "url": "https://jwc.sta.edu.cn/70/9b/c683a94363/page.htm",
+          "locator": "推荐剧目第2项《汉宫秋》，马致远；2020-09-10教务处书单。"
+        }
+      ],
+      "scans": [],
+      "fullTextRead": false,
+      "verifiedComplete": false,
+      "independentHumanReview": false,
+      "nextStep": "核底本卷内起止、缺页和版本权利；逐出校对后才进入全文搜索。"
+    },
+    {
+      "workKey": "pipaji",
+      "title": "琵琶记",
+      "author": "高明",
+      "edition": "《重校琵琶记》四册，已取得第1册扫描",
+      "status": "SCAN_PARTIAL_429",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NLC892-411999027145-156423_重校琵琶記_第1冊.pdf",
+      "sourceRefs": [
+        {
+          "title": "《重校琵琶记》四册，已取得第1册扫描",
+          "url": "https://commons.wikimedia.org/wiki/File:NLC892-411999027145-156423_重校琵琶記_第1冊.pdf",
+          "locator": "传奇《琵琶记》来源包。已下载《重校琵琶记》第1册45页并保存哈希；第2—4册抓取返回429，未齐册、未逐字校核。上戏书单提供院校阅读依据；原作年代分期不据书单标签定论。仅元数据与合法扫描链接。"
+        },
+        {
+          "title": "院校采用或推荐依据",
+          "url": "https://jwc.sta.edu.cn/70/9b/c683a94363/page.htm",
+          "locator": "推荐剧目第5项《琵琶记》，高明；书单将作者标作明，时代分期另存待核，不采用为断代结论。"
+        }
+      ],
+      "scans": [
+        {
+          "path": "DiaMotif/private/intake-high-throughput-classics-20261108/pipaji-1598-v1-scan.pdf",
+          "bytes": 14202509,
+          "sha256": "22a8872d253513d4190d50fb9f6d2488a6245f2e15dd842d341b2b9ba390551f",
+          "parsedPages": 45,
+          "inspectedForText": [
+            1,
+            2,
+            3,
+            44,
+            45
+          ]
+        }
+      ],
+      "fullTextRead": false,
+      "verifiedComplete": false,
+      "independentHumanReview": false,
+      "nextStep": "等待源站限流解除或寻找同版合法替代；齐册后再核逐出文本。"
+    },
+    {
+      "workKey": "nankeji",
+      "title": "南柯记",
+      "author": "汤显祖",
+      "edition": "国图原藏《绣刻演剧六十种》第4册扫描",
+      "status": "SCAN_ACQUIRED_TEXT_PENDING",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NLC892-412000007072-231931_繡刻演劇六十種_第4冊.pdf",
+      "sourceRefs": [
+        {
+          "title": "国图原藏《绣刻演剧六十种》第4册扫描",
+          "url": "https://commons.wikimedia.org/wiki/File:NLC892-412000007072-231931_繡刻演劇六十種_第4冊.pdf",
+          "locator": "明代传奇来源包。国戏课程作品记录提供采用依据；已取得国图原藏《绣刻演剧六十种》第4册158页扫描及哈希，仅检查局部结构，未完成全文转录、缺叶核查或复审。不计完整剧本正式新增。"
+        },
+        {
+          "title": "院校采用或推荐依据",
+          "url": "https://wmx.nacta.edu.cn/xwdt/5d80654543144e20a32267483a93f72c.htm",
+          "locator": "2025-07-18舞美系课程作品：中国戏曲灯光设计《南柯记》，2023级；院校采用不等于此扫描底本获全文审核。"
+        }
+      ],
+      "scans": [
+        {
+          "path": "DiaMotif/private/intake-high-throughput-classics-20261108/nankeji-scan.pdf",
+          "bytes": 44838243,
+          "sha256": "63c9b21781061b284ee642baf86066695ec0017d9151ecd0bdfb3e103114e66e",
+          "parsedPages": 158,
+          "inspectedForText": [
+            1,
+            2,
+            3,
+            157,
+            158
+          ]
+        }
+      ],
+      "fullTextRead": false,
+      "verifiedComplete": false,
+      "independentHumanReview": false,
+      "nextStep": "核底本卷内起止、缺页和版本权利；逐出校对后才进入全文搜索。"
+    },
+    {
+      "workKey": "jiaohongji",
+      "title": "娇红记",
+      "author": "孟称舜",
+      "edition": "明崇祯十二年刊《新镌节义鸳鸯冢娇红记》候选",
+      "status": "SOURCE_LOCKED_KNOWN_LACUNA",
+      "sourceUrl": "https://artemis.nacta.edu.cn/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBcUYzIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--39a6d274c46f86008dbc05f26b34ac475110c028/多图预警！舞台美术系2018届本科毕业设计作品展开幕！.pdf",
+      "sourceRefs": [
+        {
+          "title": "明崇祯十二年刊《新镌节义鸳鸯冢娇红记》候选",
+          "url": "https://artemis.nacta.edu.cn/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBcUYzIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--39a6d274c46f86008dbc05f26b34ac475110c028/多图预警！舞台美术系2018届本科毕业设计作品展开幕！.pdf",
+          "locator": "明代传奇书目与院校采用来源卡。书格说明孟称舜撰、陈洪绶评点、朱曾莱订正，国图吴梅旧藏本；卷首无娇娘像、第五十出有半叶原阙。缺文待异本补证，未下载及通读全本；院校PDF本地与检索访问结果有差异，不计完整剧本。"
+        },
+        {
+          "title": "院校采用或推荐依据",
+          "url": "https://artemis.nacta.edu.cn/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBcUYzIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--39a6d274c46f86008dbc05f26b34ac475110c028/多图预警！舞台美术系2018届本科毕业设计作品展开幕！.pdf",
+          "locator": "国戏2018届本科毕业设计作品展：彭灵坤《娇红记》，指导教师肖燕；当前本地取回登录页，网页检索仍可读该条目，访问差异保留。"
+        },
+        {
+          "title": "旧刊本书目及缺文说明",
+          "url": "https://www.shuge.org/view/jie_yi_yuan_yang_zhong_jiao_hong_ji/",
+          "locator": "明崇祯十二年刊本；第五十出有半叶原阙，未读完整本。"
+        }
+      ],
+      "scans": [],
+      "fullTextRead": false,
+      "verifiedComplete": false,
+      "independentHumanReview": false,
+      "nextStep": "寻找同版或异本补第五十出缺文；保留异文。"
+    },
+    {
+      "workKey": "guanhanqing",
+      "title": "关汉卿",
+      "author": "田汉",
+      "edition": "田汉话剧；具体刊本尚未取得",
+      "status": "EDITION_AND_RIGHTS_PENDING",
+      "sourceUrl": "https://www.chinawriter.com.cn/n1/2016/0627/c404947-28493090.html",
+      "sourceRefs": [
+        {
+          "title": "田汉话剧；具体刊本尚未取得",
+          "url": "https://www.chinawriter.com.cn/n1/2016/0627/c404947-28493090.html",
+          "locator": "近现代话剧候选。上戏推荐书单列田汉《关汉卿》，中国作家网会员辞典列作品并记田汉1898—1968。原作公版候选与具体出版、注释、改编版本权利分别核验；未取得可复核完整底本，仅元数据与合法链接，不复制现代版本正文。"
+        },
+        {
+          "title": "院校采用或推荐依据",
+          "url": "https://jwc.sta.edu.cn/70/9b/c683a94363/page.htm",
+          "locator": "上戏2020推荐剧目第29项《关汉卿》，田汉；与元代作者关汉卿本人及其杂剧分开。"
+        }
+      ],
+      "scans": [],
+      "fullTextRead": false,
+      "verifiedComplete": false,
+      "independentHumanReview": false,
+      "nextStep": "核底本卷内起止、缺页和版本权利；逐出校对后才进入全文搜索。"
+    }
+  ],
+  "newVerifiedFullTexts": 0,
+  "pendingFullTexts": 5,
+  "exclusions": [
+    "F-drive 62",
+    "THS",
+    "MDT",
+    "DX",
+    "HS",
+    "LS",
+    "ZUO",
+    "XF",
+    "DouE",
+    "CSD",
+    "梧桐雨已建包"
+  ],
+  "note": "元数据先入搜索；扫描下载与局部结构检查不算完整已读。现代作品未核具体版本时仅元数据。"
+}
