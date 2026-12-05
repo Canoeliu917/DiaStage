@@ -1,20 +1,20 @@
 import { sceneRegistry, useLiveTransforms } from '@pascal-app/core'
 import { useFrame, useThree } from '@react-three/fiber'
 import { useEffect, useMemo } from 'react'
-import type { Object3D } from 'three'
+import { NoToneMapping, type Object3D } from 'three'
 import { createBlackLineScene } from '../../lib/black-line-scene'
 import useViewer from '../../store/use-viewer'
 
-export function BlackLineView() {
+export function BlackLineView({ paper = false }: { paper?: boolean }) {
   const { gl, scene, camera } = useThree()
-  const display = useMemo(createBlackLineScene, [])
+  const display = useMemo(() => createBlackLineScene(paper), [paper])
   useEffect(() => {
-    gl.domElement.dataset.viewStyle = 'black-line'
+    gl.domElement.dataset.viewStyle = paper ? 'ink-paper' : 'black-line'
     return () => {
       display.dispose()
       delete gl.domElement.dataset.viewStyle
     }
-  }, [display, gl])
+  }, [display, gl, paper])
   // After live transforms and contact feedback have settled for this frame.
   useFrame(() => {
     const viewer = useViewer.getState()
@@ -29,7 +29,13 @@ export function BlackLineView() {
       if (object) previews.add(object)
     }
     display.sync(scene, selected, previews)
-    gl.render(display.scene, camera)
+    const toneMapping = gl.toneMapping
+    try {
+      if (paper) gl.toneMapping = NoToneMapping
+      gl.render(display.scene, camera)
+    } finally {
+      gl.toneMapping = toneMapping
+    }
   }, 5)
   return null
 }

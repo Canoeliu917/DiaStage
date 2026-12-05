@@ -114,6 +114,7 @@ const wallModeLabels: Record<string, string> = {
 }
 
 const SHADING_OPTIONS = [
+  { id: 'ink-paper', name: '纸上墨线', detail: '暖白纸底、墨色轮廓与红色织纹', icon: PenLine },
   { id: 'solid', name: '实体', detail: '快速实体显示，不计算环境光遮蔽', icon: Box },
   { id: 'rendered', name: '渲染', detail: '计算环境光遮蔽', icon: Sparkles },
   { id: 'black-line', name: '黑场线稿', detail: '三维黑底白线，仅影响当前视图', icon: PenLine },
@@ -456,7 +457,7 @@ function DisplayMenu() {
   const floorplanMode = useFloorplanMode((state) => state.mode)
   const setFloorplanMode = useFloorplanMode((state) => state.setMode)
 
-  const activeStyle = viewStyle === 'black-line' ? viewStyle : shading
+  const activeStyle = viewStyle === 'default' ? shading : viewStyle
   const activeShading =
     SHADING_OPTIONS.find((option) => option.id === activeStyle) ?? SHADING_OPTIONS[0]
   const activeEdges = EDGE_OPTIONS.find((option) => option.id === edges) ?? EDGE_OPTIONS[0]
@@ -689,8 +690,12 @@ function DisplayMenu() {
                   key={option.id}
                   title={option.detail}
                   onSelect={() => {
-                    setViewStyle(option.id === 'black-line' ? 'black-line' : 'default')
-                    if (option.id !== 'black-line') setShading(option.id)
+                    if (option.id === 'black-line' || option.id === 'ink-paper') {
+                      setViewStyle(option.id)
+                    } else {
+                      setViewStyle('default')
+                      setShading(option.id)
+                    }
                   }}
                 >
                   <OptionIcon className="h-4 w-4" />
@@ -790,13 +795,28 @@ export function StudioPicturePanel() {
       <label>
         画面模式
         <select
-          value={viewer.textures ? 'preview' : viewer.sceneTheme === 'night' ? 'blackbox' : 'white'}
+          value={
+            viewer.viewStyle !== 'default'
+              ? viewer.viewStyle
+              : viewer.textures
+                ? 'preview'
+                : viewer.sceneTheme === 'night'
+                  ? 'blackbox'
+                  : 'white'
+          }
           onChange={(e) => {
+            if (e.target.value === 'ink-paper' || e.target.value === 'black-line') {
+              viewer.setViewStyle(e.target.value)
+              return
+            }
+            viewer.setViewStyle('default')
             viewer.setSceneTheme(e.target.value === 'blackbox' ? 'night' : 'studio')
             viewer.setTextures(e.target.value === 'preview')
             viewer.setShading(e.target.value === 'preview' ? 'rendered' : 'solid')
           }}
         >
+          <option value="ink-paper">纸上墨线</option>
+          <option value="black-line">黑场线稿</option>
           <option value="white">白模</option>
           <option value="blackbox">黑匣子</option>
           <option value="preview">材质预览</option>
@@ -827,6 +847,7 @@ export function StudioPicturePanel() {
 export function EditorViewerToolbarRight() {
   const viewMode = useEditor((state) => state.viewMode)
   const setViewMode = useEditor((state) => state.setViewMode)
+  const paper = useViewer((state) => state.viewStyle === 'ink-paper')
   return (
     <div className="stage-view-toolbar">
       <select
@@ -841,6 +862,23 @@ export function EditorViewerToolbarRight() {
           </option>
         ))}
       </select>
+      {viewMode !== '2d' && (
+        <button
+          type="button"
+          aria-pressed={paper}
+          title={paper ? '切回原材质' : '切换到纸上墨线'}
+          onClick={() => {
+            const viewer = useViewer.getState()
+            viewer.setViewStyle(paper ? 'default' : 'ink-paper')
+            if (paper) {
+              viewer.setTextures(true)
+              viewer.setShading('rendered')
+            }
+          }}
+        >
+          线稿预览
+        </button>
+      )}
     </div>
   )
 }

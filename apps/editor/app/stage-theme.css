@@ -2,31 +2,35 @@
   --dia-type-ui: 14px;
   --dia-type-body: 15px;
   --dia-line-body: 1.65;
-  --dia-surface: #f4f4f4;
-  --dia-panel: #ededed;
-  --dia-raised: #ffffff;
-  --dia-text: #252525;
-  --dia-muted: #555555;
-  --dia-border: #7c7c7c;
-  --dia-divider: #d0d0d0;
-  --dia-hover: #dedede;
-  --dia-active: #252525;
-  --dia-on-active: #ffffff;
-  --dia-focus: #252525;
+  --dia-surface: #fcfaf6;
+  --dia-panel: #f5f1e9;
+  --dia-raised: #fffdf9;
+  --dia-text: #231f1c;
+  --dia-muted: #635b54;
+  --dia-border: #92867a;
+  --dia-divider: #d5cdc1;
+  --dia-hover: #ece4d8;
+  --dia-active: #26201c;
+  --dia-on-active: #fffaf3;
+  --dia-focus: #a3212b;
+  --dia-thread: #ae202e;
+  --dia-thread-texture: url('/visual/ink-stage/yarn.webp');
+  color-scheme: light;
 }
 
 html[data-stage-theme="night"] {
-  --dia-surface: #222222;
-  --dia-panel: #292929;
-  --dia-raised: #333333;
-  --dia-text: #f0f0f0;
-  --dia-muted: #bebebe;
-  --dia-border: #939393;
-  --dia-divider: #4b4b4b;
-  --dia-hover: #414141;
-  --dia-active: #eeeeee;
-  --dia-on-active: #222222;
-  --dia-focus: #eeeeee;
+  --dia-surface: #201d1c;
+  --dia-panel: #292522;
+  --dia-raised: #322d29;
+  --dia-text: #f5eee4;
+  --dia-muted: #c4b9ac;
+  --dia-border: #91867a;
+  --dia-divider: #544c45;
+  --dia-hover: #443b36;
+  --dia-active: #f5eee4;
+  --dia-on-active: #26211e;
+  --dia-focus: #ff9d9f;
+  --dia-thread: #ff969a;
 }
 
 html[data-stage-theme] body {

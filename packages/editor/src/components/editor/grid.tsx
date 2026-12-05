@@ -276,12 +276,13 @@ export const Grid = ({
 
     // The display toggle owns visibility; snapping can emphasize a local patch,
     // but must neither hide an enabled grid nor override an explicit hide.
-    const showGrid = useViewer.getState().showGrid
+    const { showGrid, viewStyle, isExporting } = useViewer.getState()
+    const paper = viewStyle === 'ink-paper' && !isExporting
     const snapPatchVisible = isGridSnapActive()
     revealRadiusUniform.value = PLACEMENT_REVEAL_RADIUS
     baseAlphaUniform.value = isDark ? 0.25 : 0.45
     cellSizeUniform.value = useEditor.getState().gridSnapStep
-    patchAlphaUniform.value = snapPatchVisible ? 1.5 : 0.8
+    patchAlphaUniform.value = (snapPatchVisible ? 1.5 : 0.8) * (paper ? 0.32 : 1)
     gridRef.current.visible = showGrid
   })
 

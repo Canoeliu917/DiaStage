@@ -68,8 +68,8 @@ type ViewerState = {
   setRenderPaused: (value: boolean) => void
 
   shading: RenderShading
-  viewStyle: 'default' | 'black-line'
-  setViewStyle: (style: 'default' | 'black-line') => void
+  viewStyle: 'default' | 'black-line' | 'ink-paper'
+  setViewStyle: (style: ViewerState['viewStyle']) => void
   shadingByContext: Partial<Record<RenderContext, RenderShading>>
   setShading: (shading: RenderShading) => void
 

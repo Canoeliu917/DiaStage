@@ -25,7 +25,7 @@ import {
 } from '@/lib/diamotif-search/catalog'
 import type { SearchResponse } from '@/lib/diamotif-search/search'
 import { SEARCH_TOPICS, type SearchTopic } from '@/lib/diamotif-search/search-topics'
-import '../stage-entry/coordinate-field.css'
+import { InkStagePlate } from './ink-stage-plate'
 
 const accessLabels: Record<string, string> = {
   digital: '打开 PDF',
@@ -244,16 +244,6 @@ export function TheatreSearchHome({
 
   return (
     <>
-      <div className="motif-coordinate-background" aria-hidden="true">
-        <div className="dia-coordinate-world">
-          <div className="dia-coordinate-wall dia-coordinate-wall-back" />
-          <div className="dia-coordinate-wall dia-coordinate-wall-side" />
-          <div className="dia-coordinate-floor" />
-          <span className="dia-coordinate-axis dia-coordinate-axis-x" />
-          <span className="dia-coordinate-axis dia-coordinate-axis-y" />
-          <span className="dia-coordinate-axis dia-coordinate-axis-z" />
-        </div>
-      </div>
       <a className="motif-skip" href="#motif-query">
         跳到检索
       </a>
@@ -284,188 +274,199 @@ export function TheatreSearchHome({
         </nav>
       </header>
 
-      <section className="motif-search-area" data-expanded={expanded} aria-label="戏剧艺术检索">
-        <div className="motif-search-heading">
-          <h1>
-            <span lang="zh-CN">咫台</span>
-            <span>DiaStage</span>
-          </h1>
-          <p>用 AI 汇聚戏剧资讯，让创作有迹可循。</p>
-        </div>
-        <form
-          className="motif-search-form"
-          role="search"
-          onSubmit={(event) => {
-            event.preventDefault()
-            void search(query, category, !!query.trim(), 0, !!query.trim(), topic, !!query.trim())
-          }}
-        >
-          <label className="motif-search-field">
-            <Search aria-hidden="true" size={23} />
-            <span className="sr-only">检索戏剧资料</span>
-            <input
-              ref={input}
-              id="motif-query"
-              name="q"
-              value={query}
-              maxLength={500}
-              placeholder="搜剧本、表导演知识、戏剧视频、院校与演出…"
-              autoComplete="off"
-              onChange={(event) => setQuery(event.target.value)}
-            />
-            {query && (
-              <button type="button" aria-label="清空检索" onClick={clear}>
-                <X size={19} aria-hidden="true" />
-              </button>
-            )}
-            <button
-              className="motif-submit"
-              type="submit"
-              disabled={busy !== null}
-              aria-label="智能搜索戏剧资料"
-            >
-              {busy !== null ? (
-                <LoaderCircle className="motif-loading" size={19} aria-hidden="true" />
-              ) : (
-                <ArrowRight size={21} aria-hidden="true" />
-              )}
-              <span>搜索</span>
-            </button>
-          </label>
-        </form>
-        <div className="motif-search-actions" role="group" aria-label="联网与知识问答">
-          <button
-            type="button"
-            aria-label="联网检索"
-            title="仅查联网来源"
-            disabled={busy !== null}
-            onClick={() => searchWithAi(true)}
+      <div className="motif-hero" data-searching={hasSearch || undefined}>
+        <section className="motif-search-area" aria-label="戏剧艺术检索">
+          <div className="motif-search-heading">
+            <h1>
+              <span lang="zh-CN">咫台</span>
+              <span>DiaStage</span>
+            </h1>
+            <p>用 AI 汇聚戏剧资讯，让创作有迹可循。</p>
+          </div>
+          <form
+            className="motif-search-form"
+            role="search"
+            onSubmit={(event) => {
+              event.preventDefault()
+              void search(query, category, !!query.trim(), 0, !!query.trim(), topic, !!query.trim())
+            }}
           >
-            {busy === 'web' ? (
-              <LoaderCircle className="motif-loading" size={16} aria-hidden="true" />
-            ) : (
-              <Globe size={16} aria-hidden="true" />
-            )}
-          </button>
-          <button
-            type="button"
-            aria-label="问 DIA"
-            title="仅解读已收录资料"
-            disabled={busy !== null}
-            onClick={() => searchWithAi()}
-          >
-            {busy === 'ai' ? (
-              <LoaderCircle className="motif-loading" size={16} aria-hidden="true" />
-            ) : (
-              <MessageCircle size={16} aria-hidden="true" />
-            )}
-          </button>
-        </div>
-        {showSearchHint && !query.trim() && (
-          <p className="motif-search-hint" role="status">
-            先输入关键词，再选择联网检索或问 DIA。
-          </p>
-        )}
-        <nav
-          ref={categoryNav}
-          className="motif-categories"
-          aria-label="检索分类"
-          onKeyDown={(event) => {
-            if (event.key === 'Escape' && expandedCategoryGroup) {
-              document.getElementById(`motif-category-${expandedCategoryGroup}`)?.focus()
-              setExpandedCategoryGroup(null)
-            }
-          }}
-        >
-          {SEARCH_CATEGORY_GROUPS.map((group) => {
-            const selected = group.categories.some((id) => id === category)
-            const items = group.categories.flatMap((categoryId) => [
-              {
-                ...SEARCH_CATEGORIES.find((item) => item.id === categoryId)!,
-                label:
-                  categoryId === 'knowledge'
-                    ? '全部知识'
-                    : categoryId === 'ai-screen'
-                      ? '全部AI影视'
-                      : categoryId === 'opportunities'
-                        ? '全部机会'
-                        : SEARCH_CATEGORIES.find((item) => item.id === categoryId)!.label,
-                category: categoryId,
-                topic: 'all' as SearchTopic,
-              },
-              ...SEARCH_TOPICS.filter((item) => item.category === categoryId).map((item) => ({
-                ...item,
-                topic: item.id as SearchTopic,
-              })),
-            ])
-            const grouped = items.length > 1
-            return (
-              <div className="motif-category-group" key={group.id}>
-                <button
-                  id={`motif-category-${group.id}`}
-                  type="button"
-                  aria-pressed={selected}
-                  aria-expanded={grouped ? expandedCategoryGroup === group.id : undefined}
-                  aria-controls={
-                    expandedCategoryGroup === group.id
-                      ? `motif-subcategories-${group.id}`
-                      : undefined
-                  }
-                  title={items.map(({ label }) => label).join('、')}
-                  onClick={() => {
-                    if (grouped)
-                      setExpandedCategoryGroup((current) =>
-                        current === group.id ? null : group.id,
-                      )
-                    else chooseCategory(group.categories[0])
-                  }}
-                >
-                  {group.label}
-                  {grouped && <ChevronDown size={12} aria-hidden="true" />}
+            <label className="motif-search-field">
+              <Search aria-hidden="true" size={23} />
+              <span className="sr-only">检索戏剧资料</span>
+              <input
+                ref={input}
+                id="motif-query"
+                name="q"
+                value={query}
+                maxLength={500}
+                placeholder="搜剧本、表导演知识、戏剧视频、院校与演出…"
+                autoComplete="off"
+                onChange={(event) => setQuery(event.target.value)}
+              />
+              {query && (
+                <button type="button" aria-label="清空检索" onClick={clear}>
+                  <X size={19} aria-hidden="true" />
                 </button>
-                {categoryGroup?.id === group.id && (
-                  <div
-                    id={`motif-subcategories-${group.id}`}
-                    className="motif-subcategories"
-                    role="group"
-                    aria-label={`${group.label}细分`}
-                  >
-                    {items.map((item) => {
-                      return (
-                        <button
-                          key={item.id}
-                          type="button"
-                          aria-pressed={category === item.category && topic === item.topic}
-                          title={item.description}
-                          onClick={() => chooseCategory(item.category, item.topic)}
-                        >
-                          {item.label}
-                        </button>
-                      )
-                    })}
-                  </div>
+              )}
+              <button
+                className="motif-submit"
+                type="submit"
+                disabled={busy !== null}
+                aria-label="智能搜索戏剧资料"
+              >
+                {busy !== null ? (
+                  <LoaderCircle className="motif-loading" size={19} aria-hidden="true" />
+                ) : (
+                  <ArrowRight size={21} aria-hidden="true" />
                 )}
-              </div>
-            )
-          })}
-        </nav>
-        {hasSearch && (
-          <button
-            className="motif-results-toggle"
-            type="button"
-            aria-controls="motif-results"
-            aria-expanded={expanded}
-            onClick={() => setExpanded((value) => !value)}
+                <span>搜索</span>
+              </button>
+            </label>
+          </form>
+          <div className="motif-search-actions" role="group" aria-label="联网与知识问答">
+            <button
+              type="button"
+              aria-label="联网检索"
+              title="仅查联网来源"
+              disabled={busy !== null}
+              onClick={() => searchWithAi(true)}
+            >
+              {busy === 'web' ? (
+                <LoaderCircle className="motif-loading" size={16} aria-hidden="true" />
+              ) : (
+                <Globe size={16} aria-hidden="true" />
+              )}
+            </button>
+            <button
+              type="button"
+              aria-label="问 DIA"
+              title="仅解读已收录资料"
+              disabled={busy !== null}
+              onClick={() => searchWithAi()}
+            >
+              {busy === 'ai' ? (
+                <LoaderCircle className="motif-loading" size={16} aria-hidden="true" />
+              ) : (
+                <MessageCircle size={16} aria-hidden="true" />
+              )}
+            </button>
+          </div>
+          {showSearchHint && !query.trim() && (
+            <p className="motif-search-hint" role="status">
+              先输入关键词，再选择联网检索或问 DIA。
+            </p>
+          )}
+          <nav
+            ref={categoryNav}
+            className="motif-categories"
+            aria-label="检索分类"
+            onKeyDown={(event) => {
+              if (event.key === 'Escape' && expandedCategoryGroup) {
+                document.getElementById(`motif-category-${expandedCategoryGroup}`)?.focus()
+                setExpandedCategoryGroup(null)
+              }
+            }}
           >
-            {expanded ? (
-              <ChevronUp size={14} aria-hidden="true" />
-            ) : (
-              <ChevronDown size={14} aria-hidden="true" />
-            )}
-            {expanded ? '收起结果' : '展开结果'}
-          </button>
+            {SEARCH_CATEGORY_GROUPS.map((group) => {
+              const selected = group.categories.some((id) => id === category)
+              const items = group.categories.flatMap((categoryId) => [
+                {
+                  ...SEARCH_CATEGORIES.find((item) => item.id === categoryId)!,
+                  label:
+                    categoryId === 'knowledge'
+                      ? '全部知识'
+                      : categoryId === 'ai-screen'
+                        ? '全部AI影视'
+                        : categoryId === 'opportunities'
+                          ? '全部机会'
+                          : SEARCH_CATEGORIES.find((item) => item.id === categoryId)!.label,
+                  category: categoryId,
+                  topic: 'all' as SearchTopic,
+                },
+                ...SEARCH_TOPICS.filter((item) => item.category === categoryId).map((item) => ({
+                  ...item,
+                  topic: item.id as SearchTopic,
+                })),
+              ])
+              const grouped = items.length > 1
+              return (
+                <div className="motif-category-group" key={group.id}>
+                  <button
+                    id={`motif-category-${group.id}`}
+                    type="button"
+                    aria-pressed={selected}
+                    aria-expanded={grouped ? expandedCategoryGroup === group.id : undefined}
+                    aria-controls={
+                      expandedCategoryGroup === group.id
+                        ? `motif-subcategories-${group.id}`
+                        : undefined
+                    }
+                    title={items.map(({ label }) => label).join('、')}
+                    onClick={() => {
+                      if (grouped)
+                        setExpandedCategoryGroup((current) =>
+                          current === group.id ? null : group.id,
+                        )
+                      else chooseCategory(group.categories[0])
+                    }}
+                  >
+                    {group.label}
+                    {grouped && <ChevronDown size={12} aria-hidden="true" />}
+                  </button>
+                  {categoryGroup?.id === group.id && (
+                    <div
+                      id={`motif-subcategories-${group.id}`}
+                      className="motif-subcategories"
+                      role="group"
+                      aria-label={`${group.label}细分`}
+                    >
+                      {items.map((item) => {
+                        return (
+                          <button
+                            key={item.id}
+                            type="button"
+                            aria-pressed={category === item.category && topic === item.topic}
+                            title={item.description}
+                            onClick={() => chooseCategory(item.category, item.topic)}
+                          >
+                            {item.label}
+                          </button>
+                        )
+                      })}
+                    </div>
+                  )}
+                </div>
+              )
+            })}
+          </nav>
+          {hasSearch && (
+            <button
+              className="motif-results-toggle"
+              type="button"
+              aria-controls="motif-results"
+              aria-expanded={expanded}
+              onClick={() => setExpanded((value) => !value)}
+            >
+              {expanded ? (
+                <ChevronUp size={14} aria-hidden="true" />
+              ) : (
+                <ChevronDown size={14} aria-hidden="true" />
+              )}
+              {expanded ? '收起结果' : '展开结果'}
+            </button>
+          )}
+        </section>
+        {!hasSearch && (
+          <div className="motif-hero-art">
+            <InkStagePlate
+              alt="《门槛》：递信人俯身伸手，门内的人抬掌回应，红绒线勾出信封和门框。"
+              scene="threshold"
+              src="/visual/ink-stage/threshold.webp"
+            />
+          </div>
         )}
-      </section>
+      </div>
 
       {hasSearch && (
         <section
@@ -684,6 +685,15 @@ export function TheatreSearchHome({
             </p>
           </details>
         </div>
+        {!hasSearch && (
+          <div className="motif-brand-art">
+            <InkStagePlate
+              alt="《对峙》：台阶上的人伸指，另一人摊掌执杖，红绒线构成皇冠与手杖。"
+              scene="confrontation"
+              src="/visual/ink-stage/confrontation.webp"
+            />
+          </div>
+        )}
       </section>
 
       <footer className="motif-footer">

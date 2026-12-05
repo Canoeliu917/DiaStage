@@ -1,4 +1,7 @@
+import { useId } from 'react'
+
 export function StageDrawing() {
+  const yarnId = useId()
   return (
     <svg
       className="dia-stage-drawing"
@@ -8,6 +11,17 @@ export function StageDrawing() {
       aria-label="舞台规格示意：台口、侧幕、吊杆、中轴线及宽深高标记"
     >
       <title>舞台空间规格示意</title>
+      <defs>
+        <pattern id={yarnId} width="42" height="5" y="107.5" patternUnits="userSpaceOnUse">
+          <rect width="42" height="5" fill="#b81b22" />
+          <image
+            href="/visual/ink-stage/yarn.webp"
+            width="42"
+            height="5"
+            preserveAspectRatio="none"
+          />
+        </pattern>
+      </defs>
       <g stroke="currentColor" strokeWidth="0.7" opacity="0.3">
         <path d="M65 110H565M65 330H465M90 80V405M420 80V405M190 45V270M520 45V290" />
         <path d="M90 110 190 50H520L420 110M190 50V250M520 50V250" />
@@ -38,17 +52,28 @@ export function StageDrawing() {
           opacity="0.4"
         />
       </g>
-      <path d="M90 330V110H420V330" stroke="currentColor" strokeWidth="5" />
+      <path d="M90 330V110H420V330" stroke="currentColor" strokeWidth="1.8" />
       <path
         d="M94 114H416V136H94ZM94 136H116V328H94ZM394 136H416V328H394Z"
         fill="currentColor"
-        fillOpacity="0.92"
+        fillOpacity="0.055"
+        stroke="currentColor"
+        strokeWidth="1.3"
       />
       <path
         d="M99 140V324M105 140V324M400 140V324M407 140V324"
-        stroke="var(--dia-brand-paper)"
-        strokeWidth="0.65"
-        opacity="0.5"
+        stroke="currentColor"
+        strokeWidth="0.85"
+        opacity="0.55"
+      />
+      <g fill="currentColor">
+        <path d="m92 114 27 1-22 3-2 16Zm325 0-2 21-2-16-16-3Z" />
+        <path d="m84 331 27-1-9 3-17 1Zm302 0 39-2-7 4-29 1Z" />
+        <path d="m263 298 12-3 4 1-4 2Zm18 0 8-3 4 1-4 2Z" />
+      </g>
+      <path
+        d="M90 108.7Q210 107.4 324 108L420 108.3V112Q252 111.4 90 112.3Z"
+        fill={`url(#${yarnId})`}
       />
       <path
         d="M255 355 355 245V55"
@@ -75,7 +100,7 @@ export function StageDrawing() {
         <circle cx="280" cy="248" r="4" fill="currentColor" />
         <path d="M280 254V278M280 260l-8 11M280 260l8 10M280 278l-6 18M280 278l7 18" />
       </g>
-      <g fill="currentColor" className="dia-stage-drawing-labels">
+      <g fill="currentColor" className="dia-stage-drawing-labels" style={{ fontSize: 20 }}>
         <text x="255" y="410" textAnchor="middle">
           Stage width
         </text>

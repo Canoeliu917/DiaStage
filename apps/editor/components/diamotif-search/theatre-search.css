@@ -1,33 +1,15 @@
 html:has(.motif-home) { overflow-y: auto; }
 .motif-home { min-height: 100dvh; background: var(--dia-surface); color: var(--dia-text); font-family: var(--dia-font-ui); font-size: 14px; line-height: 1.6; color-scheme: light dark; caret-color: var(--dia-text); }
-.motif-home:has(> .motif-home-space) { background: transparent; }
-.motif-home-space { position: relative; isolation: isolate; min-height: 100dvh; display: flex; flex-direction: column; background: transparent; }
-.motif-home-space > :is(header, section, footer) { z-index: 1; }
-.motif-home-space > .motif-search-area { z-index: 2; }
-.motif-coordinate-background { --room-size: 300vmax; --coordinate-grid: color-mix(in srgb, var(--dia-muted) 38%, transparent); --coordinate-grid-minor: color-mix(in srgb, var(--dia-muted) 18%, transparent); --coordinate-axis: var(--dia-text); position: fixed; z-index: 0; inset: 0; height: 100dvh; overflow: clip; pointer-events: none; mask-image: linear-gradient(#0009, #000 15%, #000 85%, #0009); }
-.motif-coordinate-background .dia-coordinate-world { left: 50%; top: 50%; transform: rotateZ(-12deg) rotateX(62deg) rotateZ(32deg) scale3d(1.6, 1.6, 1.6); animation: motif-coordinate-drift 10s ease-in-out infinite alternate; }
-.motif-coordinate-background :is(.dia-coordinate-floor, .dia-coordinate-wall) { left: 0; top: 0; width: var(--room-size); height: var(--room-size); transform-origin: left top; animation: motif-coordinate-breathe 6s ease-in-out infinite; }
-.motif-coordinate-background .dia-coordinate-wall-back { transform: rotateX(90deg); }
-.motif-coordinate-background .dia-coordinate-wall-side { transform: rotateZ(90deg) rotateX(90deg); }
-.motif-coordinate-background .dia-coordinate-floor { transform: none; }
-.motif-coordinate-background .dia-coordinate-axis-x { left: 0; top: 0; width: var(--room-size); transform: none; }
-.motif-coordinate-background .dia-coordinate-axis-y { top: 0; height: var(--room-size); transform: none; }
-.motif-coordinate-background .dia-coordinate-axis-z { top: calc(-1 * var(--room-size)); height: var(--room-size); transform-origin: center bottom; }
-.motif-coordinate-background .dia-coordinate-axis { animation: motif-coordinate-axis-glow 3.8s ease-in-out infinite; }
-.motif-coordinate-background .dia-coordinate-axis-y { animation-delay: -1.2s; }
-.motif-coordinate-background .dia-coordinate-axis-z { animation-delay: -2.5s; }
-@keyframes motif-coordinate-drift {
-  from { transform: translate3d(-18px, 9px, 0) rotateZ(-13deg) rotateX(62deg) rotateZ(31deg) scale3d(1.6, 1.6, 1.6); }
-  to { transform: translate3d(18px, -9px, 0) rotateZ(-10deg) rotateX(64deg) rotateZ(34deg) scale3d(1.6, 1.6, 1.6); }
+.motif-home-space {
+  --motif-width: min(1320px, calc(100% - clamp(40px, 9vw, 144px)));
+  --motif-red: #a9222b;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  isolation: isolate;
+  background: var(--dia-surface);
 }
-@keyframes motif-coordinate-breathe {
-  0%, 100% { opacity: calc(var(--grid-opacity, 1) * .72); }
-  50% { opacity: var(--grid-opacity, 1); }
-}
-@keyframes motif-coordinate-axis-glow {
-  0%, 100% { opacity: .48; }
-  50% { opacity: .78; }
-}
+html[data-stage-theme="night"] .motif-home-space { --motif-red: #f78b90; }
 .motif-home ::selection { background: var(--dia-text); color: var(--dia-surface); }
 .motif-home :is(button,input) { font: inherit; }
 .motif-home button { cursor: pointer; }
@@ -36,56 +18,87 @@ html:has(.motif-home) { overflow-y: auto; }
 .motif-home a { text-underline-offset: 4px; }
 .motif-skip { position: absolute; top: -100px; left: 20px; z-index: 10; padding: 8px 16px; background: var(--dia-text); color: var(--dia-surface); }
 .motif-skip:focus { top: 12px; }
-.motif-header { min-height: 76px; padding: 16px 36px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-.motif-brand-lockup { display: inline-flex; align-items: center; gap: 10px; }
-.motif-beta-badge { display: inline-flex; align-items: center; height: 22px; padding: 0 6px; border: 1px solid currentColor; font-size: 11px; letter-spacing: 0.14em; line-height: 1; }
-.motif-small-brand { display: inline-flex; align-items: baseline; gap: 12px; text-decoration: none; font-size: 21px; font-weight: 600; }
-.motif-small-brand span { font-size: 17px; }
-.motif-header nav { display: flex; align-items: center; flex-wrap: wrap; justify-content: flex-end; gap: 18px; font-size: 12px; }
-.motif-header :is(button,a) { min-height: 32px; }
-.motif-header nav :is(a,button) { box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; height: 32px; font-size: 12px; line-height: 20px; white-space: nowrap; }
-.motif-header .dia-account-menu { display: flex; align-items: center; gap: 14px; font-size: 12px; }
+.motif-header {
+  width: var(--motif-width, calc(100% - 48px));
+  min-height: 76px;
+  margin-inline: auto;
+  padding-block: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  border-bottom: 1px solid var(--dia-text);
+}
+.motif-brand-lockup, .motif-small-brand { display: inline-flex; align-items: baseline; gap: 10px; }
+.motif-beta-badge { color: var(--dia-muted); font-size: 11px; }
+.motif-small-brand { font-size: 24px; line-height: 1.15; letter-spacing: -.055em; font-weight: 600; text-decoration: none; }
+.motif-small-brand span { font-size: 17px; letter-spacing: .03em; }
+.motif-header nav { display: flex; align-items: center; flex-wrap: wrap; justify-content: flex-end; gap: 4px clamp(8px, 1.2vw, 20px); font-size: 13px; }
+.motif-header nav :is(a,button) { display: inline-flex; align-items: center; justify-content: center; min-height: 38px; white-space: nowrap; }
+.motif-header nav :is(a,button):hover { text-decoration: underline; }
+.motif-header .dia-account-menu { display: flex; align-items: center; gap: 10px; font-size: inherit; }
 .motif-header .dia-account-menu > span { display: none; }
-.motif-header .stage-theme-control button { width: 32px; border: 0; background: transparent; display: flex; gap: 6px; align-items: center; padding: 4px; }
+.motif-header .stage-theme-control button { border: 0; background: transparent; display: flex; gap: 5px; align-items: center; padding: 2px; }
 .motif-header .stage-theme-control button > span { display: none; }
-.motif-stage-link { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--dia-text); border-radius: 4px; padding: 5px 13px; }
-.motif-stage-link:hover { background: var(--dia-text); color: var(--dia-surface); }
-.motif-search-area { width: min(840px, calc(100% - 48px)); margin: clamp(50px, 12vh, 130px) auto 76px; text-align: center; }
-.motif-search-area[data-expanded=false] { min-height: calc(100dvh - 148px); margin-block: 0; padding-top: clamp(90px, 24vh, 240px); padding-bottom: 40px; }
-.motif-search-heading { margin-bottom: 24px; }
-.motif-search-heading h1 { margin: 0; display: flex; align-items: baseline; justify-content: center; gap: 22px; font-weight: 500; line-height: 1.25; }
-.motif-search-heading h1 > span:first-child { font-size: clamp(50px, 6vw, 76px); letter-spacing: .07em; }
-.motif-search-heading h1 > span:last-child { font-size: clamp(36px, 4.8vw, 62px); letter-spacing: -.035em; }
-.motif-search-heading > p { margin: 12px 0 0; color: var(--dia-muted); font-size: 14px; }
+.motif-header nav .motif-stage-link { gap: 6px; padding-inline: 14px; background: var(--dia-text); color: var(--dia-surface); }
+.motif-hero {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr);
+  align-items: center;
+  width: var(--motif-width);
+  margin: 0 auto;
+  gap: clamp(24px, 4vw, 72px);
+  padding-block: clamp(36px, 5vw, 78px);
+}
+.motif-hero-art { justify-self: end; width: min(100%, 560px); }
+.motif-search-area { min-width: 0; }
+.motif-search-heading { margin-bottom: clamp(24px, 3.2vw, 50px); }
+.motif-search-heading h1 { margin: 0; line-height: 1; font-weight: 500; }
+.motif-search-heading h1 > span { display: block; }
+.motif-search-heading h1 > span:first-child { font-size: clamp(64px, 8.1vw, 120px); letter-spacing: -.07em; }
+.motif-search-heading h1 > span:last-child { margin-top: .14em; font-size: clamp(45px, 5.4vw, 82px); letter-spacing: -.08em; }
+.motif-search-heading > p { margin: 20px 0 0; font-size: clamp(15px, 1.15vw, 18px); line-height: 1.75; }
+.motif-hero[data-searching] { display: block; max-width: 900px; padding-block: 32px 22px; }
+.motif-hero[data-searching] .motif-search-heading { margin-bottom: 15px; }
+.motif-hero[data-searching] h1 { display: flex; gap: 12px; align-items: baseline; }
+.motif-hero[data-searching] h1 > span:first-child { font-size: 32px; }
+.motif-hero[data-searching] h1 > span:last-child { margin: 0; font-size: 26px; }
+.motif-hero[data-searching] .motif-search-heading > p { margin: 6px 0 0; font-size: 13px; color: var(--dia-muted); }
 .motif-search-form { width: 100%; }
-.motif-search-field { min-height: 64px; border: 1px solid var(--dia-border); border-radius: 34px; padding: 7px 8px 7px 22px; display: flex; align-items: center; gap: 14px; background: var(--dia-surface); transition: border-color 160ms ease; }
+.motif-search-field {
+  min-height: 58px;
+  border: 1px solid var(--dia-text);
+  border-bottom-width: 2px;
+  padding: 5px 5px 5px 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--dia-raised);
+}
 .motif-search-field:focus-within { outline: 2px solid var(--dia-focus); outline-offset: 3px; }
 .motif-search-field > svg { color: var(--dia-muted); flex-shrink: 0; }
 .motif-search-field input { width: 100%; min-width: 0; padding: 6px 0; border: 0; background: transparent; color: var(--dia-text); font-size: 16px; outline: none; }
 .motif-search-field input:focus-visible { outline: none; }
 .motif-search-field input::placeholder { color: var(--dia-muted); opacity: 1; }
 .motif-search-field button { border: 0; display: inline-flex; gap: 6px; align-items: center; justify-content: center; background: transparent; flex-shrink: 0; min-height: 38px; padding: 7px; }
-.motif-search-field .motif-submit { border-radius: 25px; background: var(--dia-text); color: var(--dia-surface); min-height: 46px; padding: 10px 20px; }
-.motif-search-actions { display: flex; justify-content: center; align-items: center; gap: 12px; margin-top: 10px; }
+.motif-search-field .motif-submit { background: var(--dia-text); color: var(--dia-surface); min-height: 43px; padding: 9px 18px; }
+.motif-search-actions { display: flex; align-items: center; gap: 10px; margin-top: 6px; }
 .motif-search-actions button { display: inline-flex; align-items: center; justify-content: center; width: 32px; min-height: 32px; }
 .motif-search-actions button:disabled { cursor: default; }
 .motif-search-hint { margin: 4px 0 0; color: var(--dia-muted); font-size: 12px; }
-.motif-categories { display: flex; justify-content: center; flex-wrap: wrap; gap: 4px 20px; margin-top: 18px; }
+.motif-categories { display: grid; grid-template-columns: repeat(4, max-content); gap: 3px clamp(10px, 1.5vw, 24px); margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--dia-divider); }
 .motif-categories button { display: inline-flex; align-items: center; gap: 5px; padding: 4px 1px 7px; min-height: 32px; color: var(--dia-muted); border-bottom: 1px solid transparent; }
-.motif-categories button[aria-pressed=true] { border-color: var(--dia-text); color: var(--dia-text); }
+.motif-categories button[aria-pressed=true] { border-color: var(--motif-red); color: var(--motif-red); font-weight: 600; }
 .motif-categories button[aria-expanded=true] svg { transform: rotate(180deg); }
 .motif-category-group { position: relative; }
-.motif-subcategories { position: absolute; top: 100%; left: 0; z-index: 5; display: flex; flex-direction: column; width: max-content; min-width: 100%; max-height: min(320px, 50dvh); overflow-y: auto; overscroll-behavior: contain; padding: 0 1px; border: 0; border-radius: 3px; background: var(--dia-surface); font-size: 12px; }
-.motif-subcategories button { display: block; min-height: 32px; padding: 1px 12px 9px 0; border: 0; color: var(--dia-muted); text-align: left; white-space: nowrap; }
+.motif-subcategories { position: absolute; top: 100%; left: 0; z-index: 5; display: flex; flex-direction: column; width: max-content; min-width: 100%; max-height: min(320px, 50dvh); overflow-y: auto; overscroll-behavior: contain; padding: 5px; border: 1px solid var(--dia-border); background: var(--dia-raised); font-size: 13px; }
+.motif-subcategories button { display: block; min-height: 32px; padding: 4px 10px; border: 0; color: var(--dia-muted); text-align: left; white-space: nowrap; }
 .motif-subcategories button:hover { background: var(--dia-divider); color: var(--dia-text); }
 .motif-subcategories button[aria-pressed=true] { color: var(--dia-text); text-decoration: underline; }
 .motif-results-toggle { display: inline-flex; align-items: center; gap: 6px; min-height: 32px; margin-top: 10px; font-size: 12px; color: var(--dia-muted); text-decoration: underline; }
-.motif-search-area[data-expanded=true] { margin-top: 24px; margin-bottom: 24px; }
-.motif-search-area[data-expanded=true] .motif-search-heading { margin-bottom: 20px; }
-.motif-search-area[data-expanded=true] .motif-search-heading h1 > span:first-child { font-size: 36px; }
-.motif-search-area[data-expanded=true] .motif-search-heading h1 > span:last-child { font-size: 31px; }
-.motif-search-area[data-expanded=true] .motif-search-heading > p { margin-top: 8px; font-size: 12px; }
-.motif-results { width: min(800px, calc(100% - 48px)); margin: 0 auto 48px; }
+.motif-results { width: var(--motif-width); max-width: 900px; margin: 0 auto 56px; }
 .motif-result-toolbar { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--dia-divider); padding-bottom: 12px; margin-bottom: 24px; gap: 16px; }
 .motif-result-toolbar p { margin: 0; color: var(--dia-muted); font-size: 12px; }
 .motif-notice { font-size: 13px; padding: 14px 0; margin: 0 0 16px; border-bottom: 1px solid var(--dia-divider); }
@@ -96,7 +109,7 @@ html:has(.motif-home) { overflow-y: auto; }
 .motif-answer small { color: var(--dia-muted); font-size: 12px; }
 .motif-citations { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 12px 0; font-size: 12px; }
 .motif-citations a { text-decoration: underline; }
-.motif-resource { margin-bottom: 30px; scroll-margin-top: 24px; }
+.motif-resource { padding-block: 0 20px; margin-bottom: 22px; border-bottom: 1px solid var(--dia-divider); scroll-margin-top: 24px; }
 .motif-resource-source { display: flex; align-items: baseline; gap: 14px; color: var(--dia-muted); font-size: 12px; }
 .motif-resource h2 { margin: 5px 0 6px; font-weight: 500; font-size: 21px; line-height: 1.45; }
 .motif-resource h2 a { display: inline; }
@@ -118,25 +131,34 @@ html:has(.motif-home) { overflow-y: auto; }
 .motif-stage-follow button { display: inline-flex; align-items: center; gap: 10px; min-height: 34px; }
 .motif-pagination { display: flex; gap: 24px; align-items: center; justify-content: center; margin-block: 32px; font-size: 12px; }
 .motif-pagination button { min-height: 34px; text-decoration: underline; }
-.motif-brand { border-top: 1px solid var(--dia-divider); }
-.motif-brand-heading { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 4px 16px; min-height: 48px; padding: 8px 20px; }
-.motif-brand h2 { display: flex; justify-content: center; align-items: center; gap: 8px; min-height: 32px; margin: 0; font-size: 13px; font-weight: 400; line-height: 24px; }
-.motif-brand h2 svg { color: var(--dia-muted); }
-.motif-brand-details { padding: 16px max(20px, 4vw) 20px; }
-.motif-brand-companion { margin: 0 0 6px; font-size: 14px; line-height: 1.5; }
-.motif-brand-product { margin: 0 0 16px; font-size: 14px; line-height: 1.5; }
-.motif-brand dl { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin: 0; }
-.motif-brand dt { font-size: 16px; line-height: 24px; }
-.motif-brand dd { margin: 8px 0 0; color: var(--dia-muted); font-size: 12px; line-height: 1.5; }
-.motif-intake-policy { margin-top: 16px; color: var(--dia-muted); font-size: 12px; }
-.motif-intake-policy summary { cursor: pointer; text-decoration: underline; }
-.motif-intake-policy p { margin: 8px 0 0; line-height: 1.8; }
-.motif-brand-motto { margin: 0; color: var(--dia-muted); font-size: 12px; }
-@supports (animation-timeline: view()) {
-  .motif-brand { animation: motif-brand-reveal linear both; animation-timeline: view(); animation-range: entry 0% entry 100%; }
+.motif-brand {
+  display: grid;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+  grid-template-rows: auto 1fr;
+  column-gap: clamp(28px, 6vw, 110px);
+  align-items: start;
+  width: var(--motif-width);
+  margin: 0 auto;
+  padding-block: clamp(35px, 5.5vw, 80px);
+  border-top: 1px solid var(--dia-text);
 }
-@keyframes motif-brand-reveal { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
-.motif-footer { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 6px; margin-top: auto; padding: 16px 36px; border-top: 1px solid var(--dia-divider); font-size: 12px; color: var(--dia-muted); text-align: center; }
+.motif-brand-art { grid-column: 1; grid-row: 1 / span 2; align-self: center; width: min(100%, 390px); }
+.motif-brand-heading, .motif-brand-details { grid-column: 2; }
+.motif-brand-heading { grid-row: 1; }
+.motif-brand-details { grid-row: 2; }
+.motif-brand:has(.motif-brand-details:last-child) { display: block; max-width: 900px; }
+.motif-brand h2 { display: flex; align-items: center; gap: 10px; margin: 0 0 14px; font-size: clamp(22px, 2vw, 34px); font-weight: 500; letter-spacing: -.035em; line-height: 1.3; }
+.motif-brand h2 svg { color: var(--motif-red); }
+.motif-brand-companion, .motif-brand-product { margin: 3px 0; color: var(--dia-muted); line-height: 1.65; }
+.motif-brand dl { margin: 20px 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 24px; }
+.motif-brand dl > div { padding-top: 8px; border-top: 1px solid var(--dia-divider); }
+.motif-brand dt { font-size: 16px; line-height: 1.5; }
+.motif-brand dd { margin: 5px 0 0; color: var(--dia-muted); font-size: 13px; line-height: 1.65; }
+.motif-intake-policy { margin-top: 20px; color: var(--dia-muted); font-size: 13px; }
+.motif-intake-policy summary { cursor: pointer; text-decoration: underline; text-underline-offset: 4px; }
+.motif-intake-policy p { margin: 8px 0 0; line-height: 1.8; }
+.motif-brand-motto { margin: 0; }
+.motif-footer { width: var(--motif-width, calc(100% - 48px)); margin: auto auto 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 22px; padding: 16px 0; border-top: 1px solid var(--dia-divider); color: var(--dia-muted); font-size: 12px; }
 .motif-contact-links { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 8px 22px; }
 .motif-footer a { min-height: 30px; display: inline-flex; align-items: center; }
 .motif-home .stage-entry-dialog { color: var(--dia-text); background: var(--dia-surface); border: 1px solid var(--dia-border); color-scheme: light dark; }
@@ -147,19 +169,39 @@ html:has(.motif-home) { overflow-y: auto; }
 .motif-home .dia-space-about a { text-decoration: underline; }
 .motif-loading { animation: motif-spin 1s linear infinite; }
 @keyframes motif-spin { to { transform: rotate(360deg); } }
-@media (max-width: 760px) {
-  .motif-header { padding: 14px 20px; gap: 12px; flex-wrap: wrap; }
-  .motif-header nav { gap: 12px; }
-  .motif-header .dia-account-menu { gap: 10px; }
-  .motif-search-area { margin-top: 60px; }
-  .motif-search-heading h1 { gap: 12px; }
-  .motif-search-field { padding-left: 15px; gap: 10px; }
-  .motif-search-field input { font-size: 14px; }
+@media (max-width: 940px) {
+  .motif-header { align-items: flex-start; flex-wrap: wrap; gap: 8px 20px; }
+  .motif-header nav { justify-content: flex-start; }
+  .motif-hero { gap: 24px; }
   .motif-search-field .motif-submit { padding-inline: 12px; }
   .motif-submit > span { display: none; }
-  .motif-categories { gap: 4px 17px; }
-  .motif-brand dl { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
-  .motif-footer { padding-inline: 22px; }
+}
+@media (max-width: 760px) {
+  .motif-header { position: relative; min-height: 0; padding-block: 10px; gap: 2px; }
+  .motif-home-space .motif-brand-lockup { align-items: center; min-height: 38px; padding-right: 105px; }
+  .motif-home-space .motif-header nav { width: 100%; column-gap: 12px; }
+  .motif-header .motif-stage-link { position: absolute; right: 0; top: 10px; }
+  .motif-header .dia-account-menu { gap: 9px; }
+  .motif-hero { grid-template-columns: minmax(0,1fr); gap: 24px; padding-block: 28px; }
+  .motif-hero-art { justify-self: center; width: min(100%, 440px); }
+  .motif-search-heading { margin-bottom: 20px; }
+  .motif-search-heading h1 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 9px 17px; }
+  .motif-search-heading h1 > span:first-child { font-size: clamp(54px, 13vw, 75px); }
+  .motif-search-heading h1 > span:last-child { margin: 0; font-size: clamp(38px, 8.5vw, 54px); }
+  .motif-search-heading > p { margin-top: 9px; }
+  .motif-search-field { padding-left: 12px; gap: 8px; }
+  .motif-categories { gap: 2px 12px; }
+  .motif-brand { grid-template-columns: minmax(0,1fr); gap: 0; }
+  .motif-brand-heading, .motif-brand-details, .motif-brand-art { grid-column: 1; grid-row: auto; }
+  .motif-brand-art { width: min(100%, 330px); margin: 24px auto 0; }
+  .motif-brand dl { gap: 14px 18px; }
+  .motif-footer { flex-direction: column; align-items: flex-start; }
+}
+@media (max-width: 480px) {
+  .motif-categories { position: relative; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .motif-category-group { position: static; }
+  .motif-subcategories { inset-inline: 0; width: auto; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .motif-subcategories button { white-space: normal; }
 }
 .motif-contribute { width: min(720px, calc(100% - 40px)); margin: 12px auto 64px; }
 .motif-contribute h1 { margin: 0 0 12px; font-size: 28px; font-weight: 500; letter-spacing: 0.04em; }

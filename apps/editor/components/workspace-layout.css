@@ -1,4 +1,10 @@
 .dia-stage-layout { position: relative; }
+.studio-workspace .stage-view-toolbar { flex-direction: row; align-items: flex-start; }
+.stage-view-toolbar > button { white-space: nowrap; }
+@media(max-width:767px) {
+  .studio-workspace .diastage-viewer-column .diastage-viewer-toolbar { display:flex; justify-content:flex-end; }
+  .studio-workspace .diastage-viewer-column .diastage-viewer-toolbar > div:first-child { display:none; }
+}
 .stage-overview-mini { position:absolute; top:56px; right:12px; z-index:40; width:min(260px,32%); max-height:42%; overflow:auto; padding:8px; border:1px solid var(--dia-border); border-radius:4px; background:var(--dia-panel); color:var(--dia-text); font:12px/1.5 var(--dia-font-ui); }
 .stage-overview-mini h2 { margin:0 0 6px; font-size:12px; font-weight:500; }
 .stage-overview-mini .stage-plan-drawing svg { display:block; width:100%; max-height:180px; }

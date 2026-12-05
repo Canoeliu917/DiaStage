@@ -142,7 +142,7 @@ export const SEARCH_RESOURCES = selectPublicationResources(
       ...ownerApprovedReview.searchResources,
       ...registered,
       ...ownerOcrFulltexts.searchResources,
-    ])
+    ].filter((resource) => !('publicSearch' in resource) || resource.publicSearch !== false))
     .map((resource) =>
       SearchResourceSchema.parse({
         ...resource,

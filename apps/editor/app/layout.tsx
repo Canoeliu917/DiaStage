@@ -12,6 +12,7 @@ import { DevDiagnostics } from './dev-diagnostics'
 import './globals.css'
 import './brand-paper.css'
 import './stage-theme.css'
+import './ink-stage.css'
 
 export const metadata = {
   title: '咫台 DiaStage: Stage Build & Remount Preview',

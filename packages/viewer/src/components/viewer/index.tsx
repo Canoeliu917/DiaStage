@@ -358,7 +358,7 @@ function Viewer({
   renderPaused = false,
 }: ViewerProps) {
   const stable = useStableRenderMode()
-  const blackLine = useViewer((state) => state.viewStyle === 'black-line' && !state.isExporting)
+  const viewStyle = useViewer((state) => (state.isExporting ? 'default' : state.viewStyle))
   const neutral = useNeutralRenderEnvironment()
   const coarse = typeof window !== 'undefined' && window.matchMedia('(pointer: coarse)').matches
   const budget = stableRenderBudget(coarse)
@@ -643,8 +643,8 @@ function Viewer({
             kind's `def.system` is loaded via lazy() and rendered here,
             ordered by `system.priority`. */}
           <RegisteredSystems />
-          {blackLine ? (
-            <BlackLineView />
+          {viewStyle === 'black-line' || viewStyle === 'ink-paper' ? (
+            <BlackLineView paper={viewStyle === 'ink-paper'} />
           ) : (
             <PostProcessing disablePostFx={disablePostFx || stable} hoverStyles={hoverStyles} />
           )}

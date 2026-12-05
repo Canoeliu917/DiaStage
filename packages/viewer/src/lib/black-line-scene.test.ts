@@ -11,7 +11,7 @@ import {
   Scene,
 } from 'three'
 import { createBlackLineScene } from './black-line-scene'
-import { OVERLAY_LAYER } from './layers'
+import { GRID_LAYER, OVERLAY_LAYER } from './layers'
 
 test('line display follows live poses, selection and overlays without changing source assets', () => {
   const root = new Scene()
@@ -89,4 +89,35 @@ test('instanced props keep their individual transforms and counts', () => {
   display.sync(root, new Set())
   expect(display.scene.children.length).toBe(1)
   display.dispose()
+})
+
+test('paper preview occludes rear edges and retains grid, tool colors, and original materials', () => {
+  const root = new Group()
+  root.name = 'scene-renderer'
+  const geometry = new BoxGeometry()
+  const original = new MeshBasicMaterial({ color: '#bbb7aa' })
+  const prop = new Mesh(geometry, original)
+  const yarn = new Mesh(geometry, new MeshBasicMaterial({ color: '#c01829' }))
+  const grid = new Mesh(geometry, new MeshBasicMaterial())
+  grid.layers.set(GRID_LAYER)
+  const tool = new Mesh(geometry, new MeshBasicMaterial({ color: '#4578af' }))
+  tool.userData.viewerLineStyle = 'colored'
+  root.add(prop, yarn, grid, tool)
+  const before = JSON.stringify(root.toJSON())
+  const display = createBlackLineScene(true)
+  display.sync(root, new Set())
+  const [outline, red, gridCopy, toolCopy] = display.scene.children as Mesh[]
+  expect(display.scene.background?.getHexString()).toBe('fefaf5')
+  expect(outline.material.depthTest).toBe(true)
+  expect((outline.children[0] as Mesh).geometry).toBe(geometry)
+  expect((outline.children[0] as Mesh).material).not.toBe((red.children[0] as Mesh).material)
+  expect(gridCopy.material).toBe(grid.material)
+  expect(toolCopy.material).toBe(tool.material)
+  grid.visible = false
+  display.sync(root, new Set([prop]))
+  expect(display.scene.children).not.toContain(gridCopy)
+  expect(outline.material.color.getHexString()).toBe('b91f37')
+  display.dispose()
+  grid.visible = true
+  expect(JSON.stringify(root.toJSON())).toBe(before)
 })

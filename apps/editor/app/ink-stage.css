@@ -1,0 +1,96 @@
+/* Paper is the reading surface. The woven accent marks a contact or selection. */
+.ink-stage-plate {
+  display: block;
+  position: relative;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  overflow: hidden;
+  background: #fefaf5;
+  touch-action: manipulation;
+  cursor: crosshair;
+}
+.ink-stage-plate > img { display: block; width: 100%; height: auto; }
+.ink-stage-plate > canvas { position: absolute; pointer-events: none; }
+.ink-stage-plate:focus-visible { outline: 2px solid var(--dia-focus); outline-offset: 4px; }
+.ink-stage-spot { display: none; position: absolute; pointer-events: none; width: 22px; height: 22px; transform: translate(-50%, -50%); border: 2px dashed #8c2631; border-radius: 50%; box-shadow: 0 0 0 2px #fff; }
+.ink-stage-plate:focus-visible .ink-stage-spot { display: block; }
+
+html[data-stage-theme] :is(.ds-document, .dia-scene-gallery, .dia-account-page, .remote-voice-page) {
+  background: var(--dia-surface);
+  color: var(--dia-text);
+}
+html[data-stage-theme=night] { color-scheme: dark; }
+html[data-stage-theme] :is(.ds-document, .dia-scene-gallery, .dia-account-page, .remote-voice-page, .photo-stage-page, .motif-contribute)
+  :is(a, button, input, select, textarea, summary):focus-visible { outline: 2px solid var(--dia-focus); outline-offset: 4px; }
+
+/* The account entry pairs the existing form with the threshold scene. */
+html[data-stage-theme] .dia-account-page {
+  place-content: center;
+  grid-template-columns: minmax(280px, 500px) minmax(285px, 405px);
+  gap: 14px clamp(30px, 6vw, 92px);
+  padding: clamp(24px, 5vw, 72px);
+}
+.dia-account-page::before {
+  content: '';
+  grid-column: 1;
+  grid-row: 1 / span 4;
+  align-self: center;
+  aspect-ratio: 1;
+  background: #fefaf5 url('/visual/ink-stage/threshold.webp') center / contain no-repeat;
+}
+.dia-account-page > * { grid-column: 2; }
+.dia-account-page > a { align-self: end; color: var(--dia-muted); text-underline-offset: 4px; }
+html[data-stage-theme] .dia-account-page .dia-account-card {
+  width: 100%; padding: clamp(18px, 3vw, 38px) 0; align-self: start;
+  color: var(--dia-text); background: transparent; border: 0; border-top: 2px solid var(--dia-text);
+  border-radius: 0; box-shadow: none;
+}
+html[data-stage-theme] .dia-account-card .dia-account-form h2 { font-family: var(--dia-font-reading); font-size: clamp(26px, 3vw, 38px); line-height: 1.25; }
+html[data-stage-theme] .dia-account-card { color: var(--dia-text); background: var(--dia-raised); border-color: var(--dia-divider); }
+html[data-stage-theme] .dia-account-form :is(p, .dia-account-privacy), html[data-stage-theme] .dia-account-tabs button { color: var(--dia-muted); }
+html[data-stage-theme] .dia-account-tabs { border-color: var(--dia-divider); }
+html[data-stage-theme] .dia-account-tabs button[aria-pressed=true] { color: var(--dia-text); border-color: var(--dia-thread); }
+html[data-stage-theme] .dia-account-form input { border-color: var(--dia-border); color: var(--dia-text); background: var(--dia-raised); border-radius: 2px; }
+html[data-stage-theme] .dia-account-form .dia-account-submit { color: var(--dia-on-active); background: var(--dia-active); border-color: var(--dia-active); border-radius: 2px; }
+html[data-stage-theme] .dia-account-form .dia-account-error { color: var(--dia-thread); }
+
+html[data-stage-theme] :is(.ds-document header, .dia-scene-gallery .ds-library-header) {
+  background: var(--dia-surface); color: var(--dia-text); border-bottom: 1px solid var(--dia-text);
+}
+html[data-stage-theme] .ds-document { --foreground: var(--dia-text); --muted-foreground: var(--dia-muted); }
+.ds-document main { width: min(100%, 54rem); padding-block: clamp(2.2rem, 5vw, 5rem); }
+.ds-document article > h1 { font-family: var(--dia-font-reading); font-size: clamp(1.8rem, 4vw, 3rem); }
+.ds-document article > section { margin-block-start: 1.8rem; padding-top: 1.2rem; border-top: 1px solid var(--dia-divider); }
+.ds-document article a { color: var(--dia-thread); text-underline-offset: .24em; }
+html[data-stage-theme] :is(.remote-voice-page, .ds-document) .studio-wordmark { color: var(--dia-text); }
+html[data-stage-theme] .remote-voice-page .remote-voice-page__privacy { color: var(--dia-muted); }
+html[data-stage-theme] .remote-voice-card { color: var(--dia-text); background: var(--dia-raised); border: 1px solid var(--dia-divider); border-top: 2px solid var(--dia-text); }
+html[data-stage-theme] .motif-contribute { padding-top: clamp(1.6rem, 4vw, 3.5rem); border-top: 2px solid var(--dia-text); }
+html[data-stage-theme] .motif-contribute h1 { font-family: var(--dia-font-reading); }
+
+/* Emphasize the chosen workspace and proposal; keep numerical tools quiet. */
+html[data-stage-theme] .studio-workspace .studio-navigation { background: var(--dia-surface); border-bottom: 1px solid var(--dia-text); }
+html[data-stage-theme] .studio-workspace .studio-navigation .studio-wordmark { color: var(--dia-text); }
+html[data-stage-theme] .studio-workspace :is(.studio-workspaces, .studio-property-tabs, .diastage-mobile-tabs) button[aria-pressed=true] {
+  color: var(--dia-text); background: var(--dia-raised) var(--dia-thread-texture) center bottom / 34px 3px repeat-x;
+  border-color: var(--dia-border); border-radius: 2px;
+}
+html[data-stage-theme] .studio-workspace .stage-library-grid button[aria-pressed=true] { border-color: var(--dia-thread); box-shadow: inset 3px 0 var(--dia-thread); }
+html[data-stage-theme] .studio-workspace .dia-dialogue .dia-proposal { border-inline-start: 3px solid var(--dia-thread); background: var(--dia-panel); }
+html[data-stage-theme] .studio-workspace :is(.stage-manual h2, .dia-panel-header h2, .theatre-panel h2) { font-family: var(--dia-font-reading); font-weight: 600; }
+html[data-stage-theme] .studio-workspace :is(.stage-edit-toolbar, .stage-grid-popover, .stage-more-tools > div) {
+  background-color: var(--dia-raised); color: var(--dia-text); border-color: var(--dia-border);
+}
+html[data-stage-theme] .studio-workspace :is(.stage-view-toolbar, .diastage-tool-rail) button[aria-pressed=true] {
+  color: var(--dia-on-active);
+  background: var(--dia-active) var(--dia-thread-texture) center bottom / 32px 5px repeat-x;
+}
+
+@media (max-width: 720px) {
+  html[data-stage-theme] .dia-account-page { grid-template-columns: minmax(0, 410px); justify-content: center; align-content: start; padding: 24px clamp(20px, 6vw, 36px); }
+  .dia-account-page > * { grid-column: 1; }
+  .dia-account-page::before { grid-column: 1; grid-row: auto; order: 1; width: min(68%, 240px); justify-self: center; margin-top: 12px; }
+  .ds-document header nav { flex-wrap: wrap; }
+}
