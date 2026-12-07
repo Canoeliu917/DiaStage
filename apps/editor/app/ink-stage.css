@@ -1,4 +1,55 @@
-/* Paper is the reading surface. The woven accent marks a contact or selection. */
+/* A continuous warp on paper. Local gestures move only the touched end. */
+:root {
+  --dia-woven-strand: var(--dia-thread) var(--dia-thread-texture) center / 38px 7px repeat;
+  --dia-strand-mask: url('/visual/ink-stage/thread-route.svg') center / 100% 100% no-repeat;
+  --dia-thread-loop: url('/visual/ink-stage/thread-loop.svg') center / 100% 100% no-repeat;
+  --dia-thread-corner: url('/visual/ink-stage/thread-corner.svg') center / 100% 100% no-repeat;
+  --dia-pencil-rule: url('/visual/ink-stage/pencil-rule.svg');
+  --dia-ink-frame: url('/visual/ink-stage/ink-frame.svg');
+  --dia-zhitai: url('/visual/ink-stage/zhitai.svg');
+  --dia-stage-mark: url('/diastage-mark.svg#day');
+  --dia-figure-filter: none;
+}
+/* Type and registration marks from a theatre designer's working sheet. */
+html[data-stage-theme] :is(h1, h2, .motif-brand dt, .motif-search-heading > p, .ds-document article > section > h3) {
+  font-family: var(--dia-font-reading);
+}
+html[data-stage-theme] :is(.motif-resource h2, .ds-scene-info h2, .photo-stage-section h2, .ds-document article > h1) {
+  font-weight: 650;
+}
+html[data-stage-theme] .motif-header nav :is(a, button),
+html[data-stage-theme] .motif-category-group > button,
+html[data-stage-theme] .motif-search-field :is(input, .motif-submit) {
+  font-family: var(--dia-font-reading) !important;
+  font-weight: 600;
+}
+.motif-header .stage-theme-control .lucide-sun circle { fill: var(--dia-thread); stroke: var(--dia-thread); }
+.motif-brand dl > div { border-top: 1px solid var(--dia-border); padding-top: 8px; }
+@media (min-width: 1000px) {
+  .motif-home-space { position: relative; }
+  .motif-home-space::before {
+    content: ''; position: absolute; pointer-events: none; inset: 70px 14px 12px;
+    --rule: linear-gradient(var(--dia-border), var(--dia-border));
+    background: var(--rule) left top / 15px 1px, var(--rule) left top / 1px 15px,
+      var(--rule) right top / 15px 1px, var(--rule) right top / 1px 15px,
+      var(--rule) left bottom / 15px 1px, var(--rule) left bottom / 1px 15px,
+      var(--rule) right bottom / 15px 1px, var(--rule) right bottom / 1px 15px;
+    background-repeat: no-repeat;
+  }
+}
+/* The original text reserves the baseline and supplies the accessible name. */
+@media (forced-colors: none) {
+  html[data-stage-theme] :is(.motif-search-heading h1 > span[lang], .motif-small-brand > span, .studio-wordmark .studio-brand-cn) {
+    position: relative; color: transparent;
+  }
+  :is(.motif-search-heading h1 > span[lang], .motif-small-brand > span, .studio-wordmark .studio-brand-cn)::before {
+    content: ''; position: absolute; inset: 0; pointer-events: none;
+    background: var(--dia-zhitai) center / contain no-repeat;
+  }
+}
+html[data-stage-theme] :is(.studio-navigation .studio-brand-mark, .dia-scene-gallery .studio-identity > img) {
+  content: var(--dia-stage-mark); filter: none;
+}
 .ink-stage-plate {
   display: block;
   position: relative;
@@ -7,7 +58,7 @@
   border: 0;
   border-radius: 0;
   overflow: hidden;
-  background: #fefaf5;
+  background: var(--dia-surface);
   touch-action: manipulation;
   cursor: crosshair;
 }
@@ -21,12 +72,12 @@ html[data-stage-theme] :is(.ds-document, .dia-scene-gallery, .dia-account-page, 
   background: var(--dia-surface);
   color: var(--dia-text);
 }
-html[data-stage-theme=night] { color-scheme: dark; }
 html[data-stage-theme] :is(.ds-document, .dia-scene-gallery, .dia-account-page, .remote-voice-page, .photo-stage-page, .motif-contribute)
   :is(a, button, input, select, textarea, summary):focus-visible { outline: 2px solid var(--dia-focus); outline-offset: 4px; }
 
-/* The account entry pairs the existing form with the threshold scene. */
+/* The actor stands on the same paper as the form. */
 html[data-stage-theme] .dia-account-page {
+  color-scheme: inherit;
   place-content: center;
   grid-template-columns: minmax(280px, 500px) minmax(285px, 405px);
   gap: 14px clamp(30px, 6vw, 92px);
@@ -38,7 +89,8 @@ html[data-stage-theme] .dia-account-page {
   grid-row: 1 / span 4;
   align-self: center;
   aspect-ratio: 1;
-  background: #fefaf5 url('/visual/ink-stage/threshold.webp') center / contain no-repeat;
+  background: url('../public/visual/ink-stage/v60/point.webp') center / 87% auto no-repeat;
+  filter: var(--dia-figure-filter);
 }
 .dia-account-page > * { grid-column: 2; }
 .dia-account-page > a { align-self: end; color: var(--dia-muted); text-underline-offset: 4px; }
@@ -53,6 +105,7 @@ html[data-stage-theme] .dia-account-form :is(p, .dia-account-privacy), html[data
 html[data-stage-theme] .dia-account-tabs { border-color: var(--dia-divider); }
 html[data-stage-theme] .dia-account-tabs button[aria-pressed=true] { color: var(--dia-text); border-color: var(--dia-thread); }
 html[data-stage-theme] .dia-account-form input { border-color: var(--dia-border); color: var(--dia-text); background: var(--dia-raised); border-radius: 2px; }
+html[data-stage-theme] .dia-account-form input::placeholder { color: var(--dia-muted); }
 html[data-stage-theme] .dia-account-form .dia-account-submit { color: var(--dia-on-active); background: var(--dia-active); border-color: var(--dia-active); border-radius: 2px; }
 html[data-stage-theme] .dia-account-form .dia-account-error { color: var(--dia-thread); }
 
@@ -69,6 +122,17 @@ html[data-stage-theme] .remote-voice-page .remote-voice-page__privacy { color: v
 html[data-stage-theme] .remote-voice-card { color: var(--dia-text); background: var(--dia-raised); border: 1px solid var(--dia-divider); border-top: 2px solid var(--dia-text); }
 html[data-stage-theme] .motif-contribute { padding-top: clamp(1.6rem, 4vw, 3.5rem); border-top: 2px solid var(--dia-text); }
 html[data-stage-theme] .motif-contribute h1 { font-family: var(--dia-font-reading); }
+html[data-stage-theme] .motif-contribute input[type=checkbox] { accent-color: var(--dia-thread); }
+
+html[data-stage-theme] .stage-entry-dialog,
+html[data-stage-theme] .stage-script-dialog > header,
+html[data-stage-theme] .stage-entry-dialog .stage-script-groups h3 {
+  background-color: var(--dia-raised);
+  color: var(--dia-text);
+  border-color: var(--dia-border);
+}
+html[data-stage-theme] .stage-entry-dialog .stage-plan-status { border-inline-start-color: var(--dia-thread); }
+html[data-stage-theme] .stage-entry-dialog :focus-visible { outline-color: var(--dia-focus); }
 
 /* Emphasize the chosen workspace and proposal; keep numerical tools quiet. */
 html[data-stage-theme] .studio-workspace .studio-navigation { background: var(--dia-surface); border-bottom: 1px solid var(--dia-text); }
@@ -86,6 +150,86 @@ html[data-stage-theme] .studio-workspace :is(.stage-edit-toolbar, .stage-grid-po
 html[data-stage-theme] .studio-workspace :is(.stage-view-toolbar, .diastage-tool-rail) button[aria-pressed=true] {
   color: var(--dia-on-active);
   background: var(--dia-active) var(--dia-thread-texture) center bottom / 32px 5px repeat-x;
+}
+
+/* One edge in each work area carries a piece of the same thread. */
+:where(.motif-header, .studio-navigation, .stage-library-heading, .photo-stage-header,
+    .ds-library-count, .ds-document header, .dia-account-card, .motif-contribute, .motif-answer, .motif-footer) { position: relative; }
+:where(.motif-header, .studio-navigation, .stage-library-heading, .stage-overview-mini,
+    .photo-stage-header, .ds-library-count, .ds-document header, .dia-account-card,
+    .motif-contribute, .motif-answer, .motif-footer)::after {
+  content: ''; position: absolute; pointer-events: none;
+  left: 0; bottom: -5px; width: min(210px, 48%); height: 12px;
+  background: var(--dia-woven-strand); mask: var(--dia-strand-mask);
+}
+.motif-header::after { left: clamp(20px, 2.5vw, 36px); width: clamp(88px, 10vw, 160px); bottom: 6px; }
+.studio-navigation::after { left: 12px; width: min(38%, 390px); }
+.stage-library-heading::after { bottom: -4px; width: 45%; height: 9px; }
+.stage-overview-mini::after { inset: 0 6% auto auto; width: 60%; height: 8px; }
+.dia-account-card::after, .motif-contribute::after, .ds-library-count::after { top: -7px; bottom: auto; }
+.motif-footer::after { top: -6px; bottom: auto; left: calc(50% - 46px); width: 92px; }
+
+/* The same photographed fibre turns a corner, gathers into a loop or runs taut. */
+:is(.motif-source-detail summary, .dia-account-tabs button[aria-pressed=true],
+    .photo-stage-number, .ds-scene-open, .stage-object > legend,
+    .stage-plan-evidence, .motif-intake-policy summary)::after {
+  content: ''; display: inline-block; width: 30px; height: 12px; margin-inline-start: 5px;
+  vertical-align: middle; pointer-events: none;
+  background: var(--dia-woven-strand); mask: var(--dia-thread-loop);
+}
+.stage-object > legend, .stage-library-grid strong, .stage-plan-review :is(legend, h3) {
+  font-family: var(--dia-font-reading);
+}
+:is(.photo-stage-upload, .stage-script-dropzone) { position: relative; }
+:is(.photo-stage-upload, .stage-script-dropzone)::after,
+.stage-overview-mini::after {
+  content: ''; position: absolute; pointer-events: none; inset: 1px 2px auto auto;
+  width: 34px; height: 26px; background: var(--dia-woven-strand); mask: var(--dia-thread-corner);
+}
+html[data-stage-theme] :is(.motif-resource, .stage-entry-dialog > header, .studio-workspace .stage-overview-heading,
+    .photo-stage-section, .ds-document article > section, .remote-voice-card > header) {
+  background-image: var(--dia-pencil-rule); background-size: 100% 3px;
+  background-repeat: no-repeat; background-position: left top; border-top-color: transparent;
+}
+html[data-stage-theme] .motif-resource[data-status="web-candidate"] { border-top-color: var(--dia-border); background-image: none; }
+html[data-stage-theme] :is(.stage-script-dropzone, .stage-entry-form input, .stage-entry-form select,
+    .stage-input textarea, .studio-workspace .stage-edit-toolbar, .studio-workspace .stage-view-toolbar > button,
+    .studio-workspace .stage-library-grid > button, .studio-workspace .stage-library-dialog,
+    .studio-workspace .studio-venue button, .photo-stage-field :is(input, select)) {
+  border: 1px solid transparent; border-radius: 1px;
+  border-image: var(--dia-ink-frame) 7 9 / 4px 5px stretch;
+}
+html[data-stage-theme] .stage-library-grid button[aria-pressed=true] {
+  border-image: none; border-color: var(--dia-thread);
+}
+.studio-workspace .stage-library-copy small, .photo-stage-objects li {
+  border-inline-start: 1px solid var(--dia-divider); padding-inline-start: 7px;
+}
+.motif-source-detail summary, .stage-plan-evidence, .photo-stage-hint { text-underline-offset: 3px; }
+.stage-plan-item blockquote, .photo-stage-badge, .motif-resource[data-status="web-candidate"] .motif-resource-meta {
+  padding-inline-start: 12px;
+  background: repeating-linear-gradient(132deg, transparent 0 3px, var(--dia-thread) 3px 4px, transparent 4px 7px)
+    left center / 5px 1.05em no-repeat;
+}
+@media (forced-colors: active) {
+  html[data-stage-theme] :is(.stage-script-dropzone, .stage-entry-form input, .stage-entry-form select, .stage-input textarea,
+      .stage-edit-toolbar, .stage-view-toolbar > button, .stage-library-grid > button, .stage-library-dialog, .studio-venue button,
+      .photo-stage-field :is(input, select)) { border-image: none; border-color: CanvasText; }
+}
+html[data-stage-theme] :is(.motif-stage-link, .dia-account-form input, .motif-contribute-form :is(input:not([type=checkbox]), textarea),
+    .photo-stage-upload, .photo-stage-empty, .stage-overview-mini, .stage-entry-dialog, .remote-voice-card,
+    .studio-workspace .stage-grid-popover, .studio-workspace .stage-more-tools > div) {
+  border-image: var(--dia-ink-frame) 7 9 / 5px 7px stretch;
+}
+@media (min-width: 800px) {
+  .photo-stage-intro { position: relative; }
+  .photo-stage-intro::after { content: ''; position: absolute; pointer-events: none; inset: -8px 3% -14px auto;
+    width: 140px; background: url('../public/visual/ink-stage/v60/answer.webp') center right / contain no-repeat; filter: var(--dia-figure-filter); }
+}
+@media (forced-colors: active) {
+  html[data-stage-theme] :is(.motif-stage-link, .dia-account-form input, .motif-contribute-form :is(input:not([type=checkbox]), textarea),
+    .photo-stage-upload, .photo-stage-empty, .stage-overview-mini, .stage-entry-dialog, .remote-voice-card,
+    .studio-workspace .stage-grid-popover, .studio-workspace .stage-more-tools > div) { border-image: none; border-color: CanvasText; }
 }
 
 @media (max-width: 720px) {

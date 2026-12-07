@@ -90,7 +90,7 @@ test('review footnotes distinguish explicit script evidence, inference and confi
   expect(JSON.stringify(plan)).toBe(before)
 })
 
-test('the live stage remains neutral while a pending proposal uses Dia blue', () => {
+test('live props use ink and proposals have a distinct red dashed outline', () => {
   const object = {
     id: 'item_prop-preview',
     name: '台件',
@@ -117,9 +117,10 @@ test('the live stage remains neutral while a pending proposal uses Dia blue', ()
   }
   const live = renderToStaticMarkup(<PlanDrawing plan={plan} context={context} live />)
   expect(live).toMatch(new RegExp(`<polygon[^>]*fill="${DIA_COLORS.ink}"`))
-  expect(live).not.toContain(`fill="${DIA_COLORS.blue}"`)
+  expect(live).not.toMatch(new RegExp(`<polygon[^>]*fill="${DIA_COLORS.thread}"`))
+  expect(live).toContain(`<rect width="24" height="5" fill="${DIA_COLORS.thread}"`)
   const pending = renderToStaticMarkup(<PlanDrawing plan={plan} context={context} />)
-  expect(pending).toMatch(new RegExp(`<polygon[^>]*fill="${DIA_COLORS.blue}"`))
+  expect(pending).toMatch(new RegExp(`<polygon[^>]*fill="${DIA_COLORS.thread}"[^>]*stroke-dasharray`))
   const review = renderToStaticMarkup(
     <StagePlanReview
       plan={plan}
@@ -201,7 +202,7 @@ test('compact previews keep full names outside the SVG and draw identifiers abov
   expect(markup.match(/aria-label="选中布景 /g)).toHaveLength(context.objects.length)
   expect(markup).toContain('aria-pressed="true" aria-label="选中布景 20：')
   expect(svg.indexOf('data-preview-labels="true"')).toBeGreaterThan(svg.lastIndexOf('<polygon'))
-  expect(markup).toContain('红色表示穿模或边界问题')
+  expect(markup).toContain('叹号标出穿模或越界')
   const full = renderToStaticMarkup(<PlanDrawing plan={plan} context={context} />)
   expect(full).not.toContain('stage-plan-legend')
   expect(full).toContain(`>${context.objects[0]!.name}</text>`)

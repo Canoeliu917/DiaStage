@@ -146,9 +146,9 @@ export function StagePlanPreviewFloorplan({ enabled }: { enabled: boolean }) {
             key={`clearance-${index}`}
             data-spatial-clearance={region.type}
             points={region.polygon.map(([x, z]) => project(x, z)).join(' ')}
-            fill={DIA_COLORS.blue}
-            fillOpacity={0.2}
-            stroke={DIA_COLORS.blue}
+            fill={DIA_COLORS.ink}
+            fillOpacity={0.12}
+            stroke={DIA_COLORS.ink}
             strokeWidth={unit}
             strokeDasharray={`${5 * unit} ${3 * unit}`}
           />
@@ -162,7 +162,7 @@ export function StagePlanPreviewFloorplan({ enabled }: { enabled: boolean }) {
             project(-visiblePlan.venue.widthMeters / 2, visiblePlan.venue.depthMeters),
           ].join(' ')}
           fill="none"
-          stroke={DIA_COLORS.blue}
+          stroke={DIA_COLORS.thread}
           strokeWidth={unit}
         />
       )}
@@ -197,9 +197,9 @@ export function StagePlanPreviewFloorplan({ enabled }: { enabled: boolean }) {
               <polygon
                 key={index}
                 points={part.map(([x, z]) => project(x, z)).join(' ')}
-                fill={invalid ? DIA_COLORS.error : DIA_COLORS.blue}
+                fill={invalid ? DIA_COLORS.error : DIA_COLORS.thread}
                 fillOpacity={0.18}
-                stroke={invalid ? DIA_COLORS.error : DIA_COLORS.blue}
+                stroke={invalid ? DIA_COLORS.error : DIA_COLORS.thread}
                 strokeWidth={2 * unit}
                 strokeDasharray={`${5 * unit} ${3 * unit}`}
               />

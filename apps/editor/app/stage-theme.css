@@ -2,16 +2,16 @@
   --dia-type-ui: 14px;
   --dia-type-body: 15px;
   --dia-line-body: 1.65;
-  --dia-surface: #fcfaf6;
-  --dia-panel: #f5f1e9;
-  --dia-raised: #fffdf9;
-  --dia-text: #231f1c;
-  --dia-muted: #635b54;
-  --dia-border: #92867a;
-  --dia-divider: #d5cdc1;
-  --dia-hover: #ece4d8;
-  --dia-active: #26201c;
-  --dia-on-active: #fffaf3;
+  --dia-surface: #ffffff;
+  --dia-panel: #ffffff;
+  --dia-raised: #ffffff;
+  --dia-text: #242322;
+  --dia-muted: #595858;
+  --dia-border: #888888;
+  --dia-divider: #d6d6d6;
+  --dia-hover: #f0f0f0;
+  --dia-active: #272524;
+  --dia-on-active: #ffffff;
   --dia-focus: #a3212b;
   --dia-thread: #ae202e;
   --dia-thread-texture: url('/visual/ink-stage/yarn.webp');
@@ -19,18 +19,22 @@
 }
 
 html[data-stage-theme="night"] {
-  --dia-surface: #201d1c;
-  --dia-panel: #292522;
-  --dia-raised: #322d29;
-  --dia-text: #f5eee4;
-  --dia-muted: #c4b9ac;
-  --dia-border: #91867a;
-  --dia-divider: #544c45;
-  --dia-hover: #443b36;
-  --dia-active: #f5eee4;
-  --dia-on-active: #26211e;
-  --dia-focus: #ff9d9f;
-  --dia-thread: #ff969a;
+  --dia-surface: #ffffff;
+  --dia-panel: #ffffff;
+  --dia-raised: #ffffff;
+  --dia-text: #191819;
+  --dia-muted: #494649;
+  --dia-border: #716d70;
+  --dia-divider: #b8b5b7;
+  --dia-hover: #f2eff0;
+  --dia-active: #221f21;
+  --dia-on-active: #ffffff;
+  --dia-focus: #93182c;
+  --dia-thread: #991a30;
+}
+
+html, body {
+  background-color: var(--dia-surface);
 }
 
 html[data-stage-theme] body {
@@ -73,11 +77,6 @@ html[data-stage-theme] .studio-workspace .dark {
   color-scheme: light;
 }
 
-html[data-stage-theme="night"] .studio-workspace,
-html[data-stage-theme="night"] .studio-workspace .dark {
-  color-scheme: dark;
-}
-
 html[data-stage-theme] .studio-workspace :is(.editor-sidebar-split, .diastage-viewer-column) {
   color: var(--dia-text);
 }
@@ -109,10 +108,6 @@ html[data-stage-theme] .studio-workspace .studio-navigation {
   color: var(--dia-text);
   background-color: var(--dia-panel);
   border-color: var(--dia-divider);
-}
-
-html[data-stage-theme="day"] .studio-navigation .studio-brand-mark {
-  filter: brightness(0);
 }
 
 html[data-stage-theme] .studio-navigation :is(.studio-project-name, .studio-slogan, .studio-save-status) {

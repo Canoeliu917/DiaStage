@@ -16,7 +16,7 @@ import {
 import { useEditor, useFloorplanRender } from '@pascal-app/editor'
 import { GRID_LAYER, useViewer } from '@pascal-app/viewer'
 import { Html } from '@react-three/drei'
-import { useLoader, useThree } from '@react-three/fiber'
+import { useThree } from '@react-three/fiber'
 import { Suspense, useEffect, useMemo, useRef } from 'react'
 import {
   BufferGeometry,
@@ -24,8 +24,6 @@ import {
   Float32BufferAttribute,
   Plane,
   Raycaster,
-  SRGBColorSpace,
-  TextureLoader,
   Vector2,
   Vector3,
 } from 'three'
@@ -47,6 +45,7 @@ import {
   useStagePlacement,
 } from './manual-stage-panel'
 import { StageCameraGuard } from './stage-camera-guard'
+import { StageYarnGuides } from './stage-yarn'
 import { StageTransformGizmo } from './transform-gizmo'
 
 function usePlacementEnabled(enabled: boolean) {
@@ -74,7 +73,7 @@ export function stagePlacementPreview(
   return {
     draft,
     context,
-    color: !result.valid || contact ? DIA_COLORS.error : DIA_COLORS.blue,
+    color: !result.valid || contact ? DIA_COLORS.error : DIA_COLORS.thread,
     valid: result.valid,
     message: result.warnings
       .filter((warning) => warning.blocking || warning.code === 'collision')
@@ -123,34 +122,14 @@ function PlacementVolume({ item, color }: { item: StageItemProposal; color: stri
   ))
 }
 
-// A small downstage mark reads like a strip of spike tape. It sits on the
-// editor guide layer, outside the production graph and its camera exports.
-function StageFrontThread({ width }: { width: number }) {
-  const texture = useLoader(TextureLoader, '/visual/ink-stage/yarn.webp')
-  texture.colorSpace = SRGBColorSpace
-  const length = Math.min(width * 0.52, 4)
-  return (
-    <mesh
-      layers={GRID_LAYER}
-      position={stageToWorldPosition({ x: 0, y: 0.018, z: 0 }, stageFrame())}
-      rotation={[-Math.PI / 2, 0, 0]}
-      raycast={() => null}
-      renderOrder={2}
-    >
-      <planeGeometry args={[length, Math.min(0.14, length / 12)]} />
-      <meshBasicMaterial map={texture} toneMapped={false} depthWrite={false} />
-    </mesh>
-  )
-}
-
 export function StagePlacementSystem({ enabled }: { enabled: boolean }) {
   const active = usePlacementEnabled(enabled)
   const draft = useStagePlacement((state) => state.draft)
   const context = useStageContext()
   const paper = useViewer((viewer) => viewer.viewStyle === 'ink-paper' && !viewer.isExporting)
-  const frontMark = active && paper && context.venue && (
+  const yarn = enabled && paper && context.venue && (
     <Suspense fallback={null}>
-      <StageFrontThread width={context.venue.widthMeters} />
+      <StageYarnGuides width={context.venue.widthMeters} />
     </Suspense>
   )
   const state = useMemo(() => stagePlacementPreview(draft, context), [draft, context])
@@ -196,12 +175,12 @@ export function StagePlacementSystem({ enabled }: { enabled: boolean }) {
   if (!draft)
     return (
       <>
-        {frontMark}
+        {yarn}
         <StageCameraGuard enabled={active} />
         <StageTransformGizmo enabled={active} />
       </>
     )
-  if (!active) return null
+  if (!active) return yarn || null
   if (!state?.context.venue) return null
   const frame = stageFrame()
   const { height } = draft.item.dimensionsMeters
@@ -218,7 +197,7 @@ export function StagePlacementSystem({ enabled }: { enabled: boolean }) {
   const venue = state.context.venue
   return (
     <group userData={{ viewerLineStyle: 'colored' }}>
-      {frontMark}
+      {yarn}
       <StageCameraGuard enabled={active} />
       <mesh
         position={[frame.origin[0], frame.origin[1] + 0.015, frame.origin[2]]}

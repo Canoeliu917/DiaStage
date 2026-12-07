@@ -107,16 +107,23 @@ test('paper preview occludes rear edges and retains grid, tool colors, and origi
   const display = createBlackLineScene(true)
   display.sync(root, new Set())
   const [outline, red, gridCopy, toolCopy] = display.scene.children as Mesh[]
-  expect(display.scene.background?.getHexString()).toBe('fefaf5')
+  expect(display.scene.background?.getHexString()).toBe('ffffff')
   expect(outline.material.depthTest).toBe(true)
   expect((outline.children[0] as Mesh).geometry).toBe(geometry)
-  expect((outline.children[0] as Mesh).material).not.toBe((red.children[0] as Mesh).material)
+  const face = outline.children[0] as Mesh
+  const paper = face.material
+  expect(outline.geometry.type).toBe('LineSegmentsGeometry')
+  expect(outline.geometry.getAttribute('instanceStart').count).toBe(12)
+  expect(paper).not.toBe((red.children[0] as Mesh).material)
   expect(gridCopy.material).toBe(grid.material)
   expect(toolCopy.material).toBe(tool.material)
   grid.visible = false
   display.sync(root, new Set([prop]))
   expect(display.scene.children).not.toContain(gridCopy)
   expect(outline.material.color.getHexString()).toBe('b91f37')
+  expect(face.material).not.toBe(paper)
+  display.sync(root, new Set())
+  expect(face.material).toBe(paper)
   display.dispose()
   grid.visible = true
   expect(JSON.stringify(root.toJSON())).toBe(before)

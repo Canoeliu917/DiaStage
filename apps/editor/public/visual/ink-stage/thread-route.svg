@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 20" preserveAspectRatio="none" fill="none" stroke="black" stroke-linecap="round" stroke-linejoin="round">
+  <!-- The small breaks let the strand pass behind an ink edge. Used as a mask for the photographed wool. -->
+  <path stroke-width="3.8" d="M4 12 Q48 6 81 9 C138 16 167 10 203 10 M211 10 C299 6 352 17 432 12 S545 9 595 9 Q645 11 699 7"/>
+  <path stroke-width="2.9" d="M589 9c7-9 13-7 8-2s-8 10-2 9c4-1 7-7 14-7"/>
+  <path stroke-width="1.1" d="M1 15l12-4M2 10l16 1m679-3 21-5m-18 5 13 2m-121 4-3 5"/>
+</svg>

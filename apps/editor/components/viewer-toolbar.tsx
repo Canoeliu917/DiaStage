@@ -114,7 +114,7 @@ const wallModeLabels: Record<string, string> = {
 }
 
 const SHADING_OPTIONS = [
-  { id: 'ink-paper', name: '纸上墨线', detail: '暖白纸底、墨色轮廓与红色织纹', icon: PenLine },
+  { id: 'ink-paper', name: '纸上墨线', detail: '纯白纸底、墨色轮廓与红色织纹', icon: PenLine },
   { id: 'solid', name: '实体', detail: '快速实体显示，不计算环境光遮蔽', icon: Box },
   { id: 'rendered', name: '渲染', detail: '计算环境光遮蔽', icon: Sparkles },
   { id: 'black-line', name: '黑场线稿', detail: '三维黑底白线，仅影响当前视图', icon: PenLine },

@@ -38,3 +38,38 @@
 .stage-plan-review .stage-plan-evidence { margin-top:8px; padding-top:6px; border-top:1px solid var(--dia-divider); color:var(--dia-muted); }
 .stage-plan-review .stage-plan-evidence p { margin:2px 0; font-size:12px; line-height:1.5; }
 .stage-plan-evidence span { font-variant-numeric:tabular-nums; }
+
+.stage-plan-review button[data-stage-action],
+.studio-workspace .stage-plan-adopted { position:relative; }
+.stage-plan-review button[data-stage-action]:enabled::after,
+.studio-workspace .stage-plan-adopted::after {
+  content:"";
+  position:absolute;
+  pointer-events:none;
+  inset-inline-start:50%;
+  bottom:3px;
+  width:26px;
+  transform:translateX(-50%) rotate(-2deg);
+}
+.stage-plan-review button[data-stage-action=preview]:enabled::after {
+  height:1px;
+  border-bottom:1px dashed currentColor;
+}
+.stage-plan-review button[data-stage-action=adopt]:enabled::after,
+.studio-workspace .stage-plan-adopted::after {
+  height:3px;
+  border-radius:40% 30% 50% 20%;
+  background:var(--dia-thread) var(--dia-thread-texture) center / auto 100% repeat-x;
+}
+.studio-workspace .stage-plan-adopted::after {
+  inset-inline-start:0;
+  bottom:-2px;
+  transform:rotate(-2deg);
+  width:3em;
+}
+@media (prefers-reduced-motion:no-preference) {
+  .stage-plan-review button[data-stage-action]:enabled::after { transition:transform 180ms ease-out; }
+  .stage-plan-review button[data-stage-action]:enabled:is(:hover,:focus-visible)::after {
+    transform:translateX(-50%) rotate(0deg) scaleX(1.2);
+  }
+}

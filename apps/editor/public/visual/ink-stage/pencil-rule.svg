@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 5" preserveAspectRatio="none">
+  <style>#night:target ~ g {color:#e9e5e0}</style>
+  <view id="night" viewBox="0 0 280 5"/>
+  <g fill="currentColor" color="#302e2c">
+    <path d="M0 3.6C20 1.4 35 1.9 56 2.2L141 2l53-.6 30 .4-30 .5-55 .6-79 .1C34 2.7 17 3.1 1 4.1Z"/>
+    <path opacity=".55" d="M8 1.6 52 1l19 .5-35 .2ZM186 3.4l49-1.8 45-.4-18 1-25 .4Z"/>
+  </g>
+</svg>

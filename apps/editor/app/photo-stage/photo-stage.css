@@ -15,8 +15,8 @@
 .photo-stage-section { min-width: 0; padding: 20px 0; background: transparent; border-top: 2px solid var(--dia-text); }
 .photo-stage-section h2 { font: 500 24px/1.4 var(--dia-font-reading); margin: 6px 0 20px; }
 .photo-stage-section p { line-height: 1.7; margin: 12px 0; }
-.photo-stage-number, .photo-stage-badge { color: var(--dia-thread); font-size: 12px; }
-.photo-stage-number { letter-spacing: .12em; }
+.photo-stage-number, .photo-stage-badge { color: var(--dia-muted); font-size: 12px; }
+.photo-stage-number { display: inline-block; border-bottom: 1px solid var(--dia-thread); letter-spacing: .12em; }
 .photo-stage-page .photo-stage-hint { font-size: 13px; }
 .photo-stage-upload { display: block; padding: 20px; border: 1px dashed var(--dia-border); background: var(--dia-raised); cursor: pointer; margin-bottom: 12px; }
 .photo-stage-upload span { display: block; margin-bottom: 12px; font-size: 17px; }
@@ -29,7 +29,7 @@
 .photo-stage-page button:hover:not(:disabled) { background: var(--dia-hover); }
 .photo-stage-page button:disabled { opacity: .52; cursor: default; }
 .photo-stage-page .photo-stage-primary { background: var(--dia-active); color: var(--dia-on-active); border-color: var(--dia-active); font-weight: 600; }
-.photo-stage-page .photo-stage-primary:hover:not(:disabled) { background: var(--dia-thread); color: var(--dia-surface); }
+.photo-stage-page .photo-stage-primary:is(:hover,:focus-visible):not(:disabled) { background: var(--dia-active) var(--dia-thread-texture) 16px calc(100% - 5px) / 30px 3px no-repeat; color: var(--dia-on-active); }
 .photo-stage-notice { padding: 12px 16px; border-inline-start: 3px solid var(--dia-thread); background: var(--dia-panel); font-size: 13px; }
 .photo-stage-map { padding: 16px; background: var(--dia-panel); }
 .photo-stage-map svg { display: block; width: 100%; max-height: 330px; }

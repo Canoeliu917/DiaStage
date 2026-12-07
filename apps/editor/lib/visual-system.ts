@@ -1,6 +1,7 @@
 export const DIA_COLORS = {
   ink: '#171819',
-  ivory: '#F2EEE5',
+  ivory: '#FFFFFF',
+  thread: '#AE202E',
   blue: '#243A52',
   error: '#B8453F',
 } as const

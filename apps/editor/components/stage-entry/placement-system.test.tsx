@@ -37,7 +37,7 @@ test('manual previews mark penetration red while exact contact remains legal', (
     }
     const result = stagePlacementPreview(draft, context)!
     expect(result.valid).toBe(true)
-    expect(result.color).toBe(x < 1 ? DIA_COLORS.error : DIA_COLORS.blue)
+    expect(result.color).toBe(x < 1 ? DIA_COLORS.error : DIA_COLORS.thread)
   }
   const blocked = stagePlacementPreview(
     {

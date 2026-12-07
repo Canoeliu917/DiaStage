@@ -3,6 +3,7 @@ import { headers } from 'next/headers'
 import Script from 'next/script'
 import type { CSSProperties } from 'react'
 import { AccountSessionBoundary } from '@/components/account-session-boundary'
+import { PaperThread } from '@/components/paper-thread'
 import { StageThemeProvider } from '@/components/stage-theme'
 import { getSession } from '@/lib/auth/server'
 import { DIASTAGE_BRAND } from '@/lib/brand'
@@ -13,6 +14,7 @@ import './globals.css'
 import './brand-paper.css'
 import './stage-theme.css'
 import './ink-stage.css'
+import './thread-score.css'
 
 export const metadata = {
   title: '咫台 DiaStage: Stage Build & Remount Preview',
@@ -30,10 +32,18 @@ const sourceHanSans = localFont({
   adjustFontFallback: false,
 })
 
-const huiwenMincho = localFont({
-  src: './fonts/huiwen-mincho/HuiwenMinchoGBK-Regular.woff2',
-  variable: '--font-huiwen-mincho',
-  weight: '500',
+const sheetType = localFont({
+  src: './fonts/source-han-serif/DiaStageSheetCN.woff2',
+  variable: '--font-dia-sheet',
+  weight: '250 900',
+  display: 'swap',
+  adjustFontFallback: false,
+})
+
+const sourceHanSerif = localFont({
+  src: './fonts/source-han-serif/SourceHanSerifCN-VF.ttf.woff2',
+  variable: '--font-source-han-serif',
+  weight: '250 900',
   display: 'swap',
   preload: false,
   adjustFontFallback: false,
@@ -50,7 +60,7 @@ export default async function RootLayout({
 
   return (
     <html
-      className={`${sourceHanSans.variable} ${huiwenMincho.variable}`}
+      className={`${sourceHanSans.variable} ${sheetType.variable} ${sourceHanSerif.variable}`}
       lang="zh-CN"
       style={DIA_CSS_VARIABLES as CSSProperties}
       suppressHydrationWarning
@@ -60,6 +70,7 @@ export default async function RootLayout({
           {STAGE_THEME_BOOTSTRAP}
         </Script>
         <StageThemeProvider>{children}</StageThemeProvider>
+        <PaperThread />
         <AccountSessionBoundary userId={session?.user.id ?? null} />
         <DevDiagnostics enabled={enableDevDiagnostics} />
       </body>

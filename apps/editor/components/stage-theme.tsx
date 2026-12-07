@@ -49,7 +49,6 @@ export function StageThemeProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     if (ready) {
       document.documentElement.dataset.stageTheme = theme
-      document.documentElement.classList.toggle('dark', theme === 'night')
       useViewer.getState().setSceneTheme(theme === 'night' ? 'night' : 'studio')
     }
   }, [ready, theme])
@@ -70,7 +69,7 @@ export function StageThemeControl({ systemOnly = false }: { systemOnly?: boolean
   const { preference, theme, choose } = useContext(StageThemeContext)
   const day = theme === 'day'
   return (
-    <div aria-label="界面明暗" className="stage-theme-control" role="group">
+    <div aria-label="舞台日夜" className="stage-theme-control" role="group">
       {!systemOnly && (
         <button
           aria-label={day ? '切换到夜场' : '切换到日场'}

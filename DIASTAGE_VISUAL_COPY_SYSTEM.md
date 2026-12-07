@@ -2,6 +2,8 @@
 
 2026-09-13 · Design Foundation & UI Hierarchy Pass
 
+现行网站使用纯白纸面、思源宋体标题和思源黑体小字。所有界面与分享图的角色只使用 v60《门槛》《对峙》定稿的四份原画裁切。人物笔触、姿态、比例、表情和道具已锁定；排版只调整位置和等比尺寸。具体取图与版本依据见[《咫台网站视觉与行为规范》](docs/dia-ink-yarn-web-language.md)。
+
 ## Scope
 
 Product Backbone remains **Venue → Build → Rehearse → Remount**. The three visible workspaces remain **置景 / 排演 / 复台**. Version / History / Journal are shared infrastructure. Dia remains the single theatre intelligence entry. This pass changes presentation and existing control access; it adds no product capabilities or asset types.
@@ -15,7 +17,7 @@ Sources: repository AGENTS.md, DIASTAGE_PRODUCT_BACKBONE_FREEZE_REPORT.md, the s
 | Token | Value | Meaning |
 | --- | --- | --- |
 | Stage Ink | #171819 | Theatre, tools and structure |
-| Rehearsal Ivory | #F2EEE5 | Script and rehearsal reading surfaces |
+| Rehearsal Paper | #FFFFFF | Page, script and rehearsal reading surfaces in both day and night modes |
 | Dia Blue | #243A52 | A proposal or preview awaiting human decision |
 | Error Red | #B8453F | Invalid, destructive, collision or dangerous states |
 

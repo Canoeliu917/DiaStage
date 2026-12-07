@@ -39,7 +39,7 @@ describe('stage appearance preferences', () => {
         expect(document.documentElement.dataset.stageTheme).toBe(
           resolveStageTheme(stageThemePreference(stored), dark),
         )
-        expect(classes.has('dark')).toBe(document.documentElement.dataset.stageTheme === 'night')
+        expect(classes.has('dark')).toBe(false)
       }
     }
   })
@@ -73,6 +73,7 @@ test('day and night text, placeholder, action and control tokens meet the contra
       expect(contrast(tokens.muted!, tokens[surface]!)).toBeGreaterThanOrEqual(4.5)
     }
     for (const surface of ['surface', 'panel', 'raised']) {
+      expect(tokens[surface]).toBe('#ffffff')
       expect(contrast(tokens.border!, tokens[surface]!)).toBeGreaterThanOrEqual(3)
     }
     expect(contrast(tokens['on-active']!, tokens.active!)).toBeGreaterThanOrEqual(4.5)

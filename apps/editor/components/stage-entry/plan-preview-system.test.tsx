@@ -204,7 +204,7 @@ if (!process.env.BUILD_GHOST_RUNTIME_TEST) {
   assert(draftElements.some((entry) => entry.props.color === DIA_COLORS.error))
   assert.equal(store.plan.items[0]!.transform.position.x, 1)
   store.draft = null
-  assert(all(render()).some((entry) => entry.props.color === DIA_COLORS.blue))
+  assert(all(render()).some((entry) => entry.props.color === DIA_COLORS.thread))
   assert.equal(scene.updates, 0)
   scene.nodes = {
     level_test: {

@@ -171,6 +171,7 @@ export function PlanDrawing({
   if (!venue) return <p className="stage-preview-empty">填写舞台宽深后，即可查看台位预览。</p>
   const w = venue.widthMeters,
     d = venue.depthMeters
+  const downstageThread = Math.min(w * 0.56, 4.6)
   const contextDepthShift = plan.venue && context.venue ? (d - context.venue.depthMeters) / 2 : 0
   const unit = Math.max(w, d) / 28,
     horizontalMargin = unit * 0.4,
@@ -287,6 +288,17 @@ export function PlanDrawing({
           stroke={DIA_COLORS.ink}
           strokeWidth={unit / 15}
         />
+        <defs>
+          <pattern id={`${gridId}-wool`} width="24" height="5" patternUnits="userSpaceOnUse">
+            <rect width="24" height="5" fill={DIA_COLORS.thread} />
+            <image href="/visual/ink-stage/yarn.webp" width="24" height="5" preserveAspectRatio="none" />
+          </pattern>
+        </defs>
+        <g aria-hidden="true" pointerEvents="none"
+          transform={`translate(${-downstageThread / 2} ${d}) scale(${downstageThread / 300} ${unit / 23})`}>
+          <path data-downstage-thread="" fill="none" stroke={`url(#${gridId}-wool)`} strokeWidth="3.4"
+            strokeLinecap="round" d="M1 1C52-4 110 5 171 2s58-7 77-10c13-2 15 2 5 6s-23 4-22-1 15-4 27-1c14 3 26 3 41 0" />
+        </g>
         <path
           d={`M0 0V${d}`}
           stroke={DIA_COLORS.ink}
@@ -344,9 +356,9 @@ export function PlanDrawing({
             id: item.existingNodeId ?? item.proposalId,
           }).map((part) => part.map(([x, z]) => [p.x - x, p.z - z] as const))
           const appearance = {
-            fill: invalid ? DIA_COLORS.error : unchanged ? DIA_COLORS.ink : DIA_COLORS.blue,
-            fillOpacity: 0.35,
-            stroke: invalid ? DIA_COLORS.error : unchanged ? DIA_COLORS.ink : DIA_COLORS.blue,
+            fill: invalid ? DIA_COLORS.error : unchanged ? DIA_COLORS.ink : DIA_COLORS.thread,
+            fillOpacity: invalid ? 0.35 : 0.14,
+            stroke: invalid ? DIA_COLORS.error : unchanged ? DIA_COLORS.ink : DIA_COLORS.thread,
             strokeWidth: unit / 12,
             strokeDasharray: unchanged ? undefined : `${unit / 4} ${unit / 5}`,
           }
@@ -468,6 +480,12 @@ export function PlanDrawing({
                   <polygon key={index} points={outline.join(' ')} {...appearance} />
                 ))
               )}
+              {invalid && (
+                <g aria-hidden="true" pointerEvents="none" transform={`translate(${size.width / 2} ${-size.depth / 2}) scale(${unitsPerPixel})`}>
+                  <circle r="6" fill={DIA_COLORS.error} />
+                  <path d="M0 -3v3.4m0 1.6v.3" fill="none" stroke="#fff" strokeWidth="1.5" strokeLinecap="round" />
+                </g>
+              )}
               {!compact && (
                 <text
                   textAnchor="middle"
@@ -559,10 +577,10 @@ export function PlanDrawing({
         )}
         <p>
           {compact
-            ? '编号对应完整图例；点选图例定位物件。红色表示穿模或边界问题。网格仅作简化显示。'
+            ? '点选图例定位物件。叹号标出穿模或越界。'
             : live
-              ? '点选布景，拖动整件；圆点调整折叠。红色表示穿模或边界问题，合法贴合不标红。'
-              : '拖动布景调整提案；红色表示穿模或边界问题，采用后才落位。'}
+              ? '拖动布景调整台位，圆点调整折叠。叹号标出穿模或越界。'
+              : '虚线为待采用布景，可拖动调整。叹号标出穿模或越界。'}
         </p>
       </figcaption>
     </figure>
@@ -1031,6 +1049,7 @@ export function StagePlanReview({
           <button
             type="button"
             className="dia-primary"
+            data-stage-action="preview"
             disabled={busy || !result.valid}
             onClick={() => void withoutPlanTransforms(() => onPreview(result.plan))}
           >
@@ -1041,6 +1060,7 @@ export function StagePlanReview({
           <button
             type="button"
             className="dia-primary"
+            data-stage-action="adopt"
             disabled={
               busy ||
               !previewMatches ||

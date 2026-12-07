@@ -1,4 +1,4 @@
-:root { --dia-brand-paper: #f5f4f0; }
+:root { --dia-brand-paper: var(--dia-surface); }
 body { font-family: var(--dia-font-ui); font-synthesis: style; }
 button, input, select, textarea { font-family: var(--dia-font-ui) !important; }
 svg text, [style*="font-family"]:not(.studio-brand-en) { font-family: var(--dia-font-ui) !important; }
@@ -10,9 +10,9 @@ svg text, [style*="font-family"]:not(.studio-brand-en) { font-family: var(--dia-
 .studio-wordmark .studio-brand-cn { font-size: 22px; }
 .studio-brand-en { font-family: var(--dia-font-ui); font-weight: 500; letter-spacing: 0; }
 .studio-slogan { font-weight: 600; letter-spacing: 0; }
-.ds-library, .ds-document { background-color: var(--dia-brand-paper); background-image: url('/brand/paper-grain.svg'); }
+.ds-library, .ds-document { background-color: var(--dia-brand-paper); }
 .ds-library .ds-library-header, .ds-document header, .studio-workspace .studio-navigation {
-  background-color: var(--dia-brand-paper); background-image: url('/brand/paper-grain.svg'); color: var(--dia-ink); border-bottom: 1px solid #242424;
+  background-color: var(--dia-brand-paper); color: var(--dia-ink); border-bottom: 1px solid #242424;
 }
 .ds-library-header .studio-identity, .studio-navigation .studio-identity { color: inherit; }
 .ds-library-header :is(.studio-brand-cn,.studio-brand-en), .studio-navigation :is(.studio-brand-cn,.studio-brand-en) { background: transparent; color: inherit; }
@@ -28,10 +28,9 @@ svg text, [style*="font-family"]:not(.studio-brand-en) { font-family: var(--dia-
 .ds-scene-placeholder .dia-stage-drawing-labels { display: none; }
 .dia-stage-drawing { display: block; width: 100%; height: auto; color: var(--dia-ink); }
 .dia-stage-drawing-labels { font-size: 12px; font-weight: 700; letter-spacing: 0; }
-.studio-workspace .dia-dialogue { background-image: url('/brand/paper-grain.svg'); }
 .studio-workspace .dia-panel-header h2 { font-weight: 700; letter-spacing: 0; }
 .ds-library .ds-library-heading h1 { font-weight: 700; letter-spacing: -.03em; }
-.remote-voice-page { background-color: var(--dia-brand-paper); background-image: url('/brand/paper-grain.svg'); color: var(--dia-ink); }
+.remote-voice-page { background-color: var(--dia-brand-paper); color: var(--dia-ink); }
 .remote-voice-page .studio-wordmark { color: var(--dia-ink); }
 .remote-voice-page .studio-brand-en, .remote-voice-page .studio-brand-cn { background: transparent; color: inherit; }
 .remote-voice-page .remote-voice-page__privacy { color: #555; }

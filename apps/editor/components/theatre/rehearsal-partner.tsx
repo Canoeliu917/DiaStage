@@ -352,7 +352,10 @@ export function RehearsalPartner({
               </div>
             )}
             {settled || stale ? (
-              <p>
+              <p
+                role="status"
+                className={!stale && build.status === 'applied' ? 'stage-plan-adopted' : undefined}
+              >
                 {stale
                   ? '舞台已更新，图中显示当前台位。'
                   : build.status === 'applied'

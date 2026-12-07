@@ -35,6 +35,22 @@
 .stage-library-grid small { color:var(--dia-muted); font-size:11px; }
 .stage-library-grid button[aria-pressed=true] small { color:var(--dia-ink); }
 .stage-library-grid .stage-library-check { position:absolute; top:8px; right:8px; display:grid; place-items:center; width:18px; height:18px; border-radius:50%; background:var(--dia-ink); color:var(--dia-ivory); font-size:12px; }
+html[data-stage-theme] .studio-workspace .stage-library .stage-library-grid button[aria-pressed=true] {
+  border-color:var(--dia-text);
+  box-shadow:none;
+}
+.studio-workspace .stage-library-check::after {
+  content:"";
+  position:absolute;
+  width:16px;
+  height:3px;
+  top:65%;
+  right:calc(100% - 2px);
+  border-radius:50% 20% 30% 10%;
+  background:var(--dia-thread) var(--dia-thread-texture) center / auto 100% repeat-x;
+  transform:rotate(-9deg);
+  pointer-events:none;
+}
 .stage-library-preview { display:grid; grid-template-columns:44px minmax(0,1fr); gap:8px; align-items:center; flex-shrink:0; padding:6px; background:var(--dia-raised); }
 .stage-library-preview > button { padding:0; }
 .stage-library-preview img { display:block; width:100%; height:auto; aspect-ratio:1; object-fit:contain; background:var(--dia-ivory); }

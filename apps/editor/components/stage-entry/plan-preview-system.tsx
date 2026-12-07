@@ -208,7 +208,7 @@ export function StagePlanPreviewSystem({ enabled }: { enabled: boolean }) {
               args={[Math.hypot(b[0] - a[0], b[2] - a[2]), Math.hypot(d[0] - a[0], d[2] - a[2])]}
             />
             <meshBasicMaterial
-              color={DIA_COLORS.blue}
+              color={DIA_COLORS.ink}
               transparent
               opacity={0.25}
               depthTest={false}
@@ -224,7 +224,7 @@ export function StagePlanPreviewSystem({ enabled }: { enabled: boolean }) {
               <mesh position={[0, 0.025, (side * venue.depthMeters) / 2]} raycast={() => null}>
                 <boxGeometry args={[venue.widthMeters, 0.015, 0.015]} />
                 <meshBasicMaterial
-                  color={DIA_COLORS.blue}
+                  color={DIA_COLORS.thread}
                   transparent
                   opacity={0.9}
                   depthWrite={false}
@@ -233,7 +233,7 @@ export function StagePlanPreviewSystem({ enabled }: { enabled: boolean }) {
               <mesh position={[(side * venue.widthMeters) / 2, 0.025, 0]} raycast={() => null}>
                 <boxGeometry args={[0.015, 0.015, venue.depthMeters]} />
                 <meshBasicMaterial
-                  color={DIA_COLORS.blue}
+                  color={DIA_COLORS.thread}
                   transparent
                   opacity={0.9}
                   depthWrite={false}
@@ -277,7 +277,7 @@ export function StagePlanPreviewSystem({ enabled }: { enabled: boolean }) {
             (warning) => warning.blocking && warning.itemIds.includes(item.proposalId),
           )
             ? DIA_COLORS.error
-            : DIA_COLORS.blue
+            : DIA_COLORS.thread
         return (
           <group
             key={item.proposalId}

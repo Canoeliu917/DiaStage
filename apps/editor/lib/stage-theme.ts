@@ -16,5 +16,4 @@ export const STAGE_THEME_BOOTSTRAP = `(() => {
   const theme = preference === 'day' || preference === 'night'
     ? preference : (matchMedia('(prefers-color-scheme: dark)').matches ? 'night' : 'day');
   document.documentElement.dataset.stageTheme = theme;
-  document.documentElement.classList.toggle('dark', theme === 'night');
 })();`

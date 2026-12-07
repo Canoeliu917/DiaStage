@@ -12,16 +12,34 @@ import {
   type Object3D,
   Scene,
 } from 'three'
-import { color, mix, normalView, positionLocal, positionViewDirection } from 'three/tsl'
-import { MeshBasicNodeMaterial } from 'three/webgpu'
+import { LineSegmentsGeometry } from 'three/addons/lines/LineSegmentsGeometry.js'
+import { color, fwidth, mix, normalView, normalWorld, positionLocal, positionViewDirection, uv } from 'three/tsl'
+import { Line2NodeMaterial, MeshBasicNodeMaterial } from 'three/webgpu'
 import { GRID_LAYER, OVERLAY_LAYER, SCENE_LAYER } from './layers'
 
 type Style = 'white' | 'colored' | 'hidden' | undefined
 
+function makeContour(geometry: BufferGeometry, paper: boolean) {
+  const edges = new EdgesGeometry(geometry, 20)
+  if (!paper) {
+    return new LineSegments(edges, new LineBasicMaterial({
+      color: '#ffffff', toneMapped: false, depthTest: false,
+    }))
+  }
+  const ribbon = new LineSegmentsGeometry().fromEdgesGeometry(edges)
+  edges.dispose()
+  const ink = new Line2NodeMaterial({ linewidth: 2.25, toneMapped: false, depthTest: true })
+  // A stroke starts fine, gathers pressure, and lifts. Its profile travels with the edge.
+  const t = uv().y.mul(0.5).add(0.5).clamp()
+  const pressure = t.mul(Math.PI).sin().mul(0.51).add(t.mul(0.12)).add(0.34)
+  ink.maskNode = uv().x.add(t.mul(2 * Math.PI).sin().mul(0.09)).abs().lessThan(pressure)
+  return new Mesh(ribbon, ink)
+}
+
 /** Detached display geometry: never replace asset materials or attach exportable helpers. */
 export function createBlackLineScene(paper = false) {
   const scene = new Scene()
-  scene.background = new Color(paper ? '#fefaf5' : '#000000')
+  scene.background = new Color(paper ? '#ffffff' : '#000000')
   // Opaque paper hides rear edges. A narrow grazing-angle stroke also describes
   // smooth objects whose curved silhouettes do not appear in EdgesGeometry.
   const paperFill = paper
@@ -34,20 +52,29 @@ export function createBlackLineScene(paper = false) {
       })
     : null
   const yarnFill = paperFill?.clone()
-  if (paperFill && yarnFill) {
+  const stitchedEdge = paperFill?.clone()
+  if (paperFill && yarnFill && stitchedEdge) {
     const facing = normalView.dot(positionViewDirection).abs()
-    paperFill.colorNode = mix(color(0x342e28), color(0xfdf9f4), facing.smoothstep(0.015, 0.11))
-    const twist = positionLocal.y.add(positionLocal.x.mul(0.45)).mul(290)
-    const fibre = twist.sin().mul(0.5).add(0.5)
-    yarnFill.colorNode = mix(color(0x891627), color(0xcb2036), fibre.mul(facing).clamp(0, 1))
+    // Sparse oblique strokes on the shaded sides; suppress strokes below pixel size.
+    const phase = positionLocal.x.mul(8).add(positionLocal.y.mul(13)).add(positionLocal.z.mul(5))
+    const resolved = fwidth(phase).smoothstep(0.15, 0.5).oneMinus()
+    const pencil = phase.fract().sub(0.5).abs().smoothstep(0.025, 0.11).oneMinus()
+    const shade = normalWorld.x.sub(normalWorld.z.mul(0.4)).smoothstep(0.12, 0.9)
+    const sheet = mix(color(0xffffff), color(0xa8a8a8), pencil.mul(resolved).mul(shade).mul(0.7))
+    paperFill.colorNode = mix(color(0x302d2c), sheet, facing.smoothstep(0.018, 0.13))
+    const twist = positionLocal.y.add(positionLocal.x.mul(0.45)).add(positionLocal.z.mul(0.27)).mul(235)
+    const ridges = mix(0.5, twist.sin().mul(0.5).add(0.5), fwidth(twist).smoothstep(1, 3).oneMinus())
+    const wool = mix(color(0x761228), color(0xe43742), ridges.mul(facing.mul(0.55).add(0.45)))
+    yarnFill.colorNode = wool
+    stitchedEdge.colorNode = mix(wool, sheet, facing.smoothstep(0.025, 0.18))
   }
   const entries = new Map<
     Mesh | Line,
     {
       geometry: BufferGeometry
       copies: Object3D[]
-      edges?: EdgesGeometry
-      material?: LineBasicMaterial
+      edges?: BufferGeometry
+      material?: LineBasicMaterial | Line2NodeMaterial
       native: boolean
     }
   >()
@@ -111,13 +138,11 @@ export function createBlackLineScene(paper = false) {
               entry = undefined
             }
             if (!entry) {
-              const edges = isLine || native ? undefined : new EdgesGeometry(object.geometry, 20)
-              const material = edges
-                ? new LineBasicMaterial({ color: '#ffffff', toneMapped: false, depthTest: paper })
-                : undefined
+              const contour = isLine || native ? undefined : makeContour(object.geometry, paper)
+              const edges = contour?.geometry
+              const material = contour?.material
               const copies = Array.from({ length: count }, () => {
-                const copy =
-                  edges && material ? new LineSegments(edges, material) : object.clone(false)
+                const copy = (contour ?? object).clone(false)
                 copy.matrixAutoUpdate = false
                 copy.frustumCulled = false
                 copy.layers.set(grid ? GRID_LAYER : SCENE_LAYER)
@@ -144,7 +169,7 @@ export function createBlackLineScene(paper = false) {
               if (preview) stroke = paper ? '#95364c' : '#60a5fa'
               if (colored && pigment) stroke = pigment
               entry.material.color.set(stroke)
-              entry.material.transparent = colored || preview
+              entry.material.transparent = !paper && (colored || preview)
               entry.material.opacity = colored || preview ? 0.85 : 1
             }
             for (const [index, copy] of entry.copies.entries()) {
@@ -160,9 +185,9 @@ export function createBlackLineScene(paper = false) {
                 copy.instanceColor = object.instanceColor
                 copy.count = object.count
               }
-              if (paperFill && yarnFill && entry.edges) {
+              if (paperFill && yarnFill && stitchedEdge && entry.edges) {
                 const face = copy.children[0] as Mesh
-                face.material = red ? yarnFill : paperFill
+                face.material = red ? yarnFill : active || preview ? stitchedEdge : paperFill
                 face.visible = !original.transparent || original.opacity >= 0.95
               }
               copy.matrixWorldNeedsUpdate = true
@@ -183,6 +208,7 @@ export function createBlackLineScene(paper = false) {
       for (const source of entries.keys()) remove(source)
       paperFill?.dispose()
       yarnFill?.dispose()
+      stitchedEdge?.dispose()
     },
   }
 }
