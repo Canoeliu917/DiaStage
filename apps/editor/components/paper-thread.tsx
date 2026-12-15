@@ -28,6 +28,8 @@ interface HomeScene {
   palm: Point
   fold: number
   headerBottom: number
+  withArtwork: boolean
+  sideMargin: number
 }
 
 interface ThreadSegment {
@@ -118,11 +120,14 @@ function measureSheet(sheet: HTMLElement): SheetMetrics | null {
         y: headingBox.bottom - Number.parseFloat(style.bottom) - (height - y) * scale,
       }
     }
+    const manuscript = toBox(sheet.querySelector('.dia-manuscript'))
     scene = {
       envelope: grip('::before', 755, 710, 738, 192),
       palm: grip('::after', 624, 762, 598, 99),
       fold: front.bottom,
       headerBottom: toBox(sheet.querySelector('.motif-header'))?.bottom ?? 0,
+      withArtwork: !!sheet.querySelector('.dia-scene'),
+      sideMargin: manuscript && manuscript.right < headingBox.left ? manuscript.right + 18 : 0,
     }
   }
 
@@ -211,8 +216,10 @@ function buildSpatialSegments(m: SheetMetrics): ThreadSegment[] {
 
   if (scene) {
     const { palm, headerBottom } = scene
-    const top = Math.min(palm.y - 12, headerBottom + Math.max(12, (palm.y - headerBottom) * 0.25))
-    const lintel = palm.x - Math.min(174, w * 0.18)
+    const top = scene.withArtwork
+      ? palm.y - (w < 1100 ? 15 : 43)
+      : Math.min(palm.y - 12, headerBottom + Math.max(12, (palm.y - headerBottom) * 0.25))
+    const lintel = palm.x - (scene.withArtwork ? Math.min(112, w * 0.09) : Math.min(174, w * 0.18))
     const tilt = Math.min(24, (palm.y - top) * 0.22)
     const jamb = Math.min(right - 2, Math.max(palm.x, s.right + 9))
     segments.push({
@@ -256,12 +263,12 @@ function buildSpatialSegments(m: SheetMetrics): ThreadSegment[] {
   if (scene) {
     const { envelope, fold } = scene
     const turnX = right - Math.min(120, w * 0.14)
-    const turnY = fold - Math.min(96, (fold - sy) * 0.38)
+    const turnY = fold - Math.min(scene.withArtwork ? 54 : 96, (fold - sy) * 0.38)
     const loop = Math.min(44, w * 0.045, Math.max(10, (turnY - sy) * 0.16))
-    const foot = Math.max(margin + loop + 5, w * 0.09)
-    const floor = turnY - Math.min(42, (turnY - sy) * 0.15)
+    const foot = Math.max(margin + loop + 5, w * 0.09, scene.sideMargin + loop)
+    const floor = turnY - Math.min(scene.withArtwork ? 19 : 42, (turnY - sy) * 0.15)
     const wing = Math.max(margin, Math.min(envelope.x - 12, s.left - 8))
-    const aisle = margin + (foot - margin) * 0.18
+    const aisle = scene.sideMargin || margin + (foot - margin) * 0.18
     const stitch = Math.min(9, w * 0.017)
     const step = Math.min(103, w * 0.13)
     const stepY = floor + loop * 0.48
@@ -536,6 +543,8 @@ function DualPlaneStrand({ sheet }: { sheet: HTMLElement }) {
       '.motif-stage-ribbon',
       '.motif-results',
       '.motif-search-front',
+      '.dia-scene',
+      '.dia-manuscript',
       '.motif-footer-terms',
       '.motif-footer',
       '[data-thread-anchor]',

@@ -131,7 +131,7 @@ export default async function Roles({
   const { mode, hand } = await searchParams
   const current = versions.find(([key]) => key === mode)?.[0] ?? 'training'
   return (
-    <main className={styles.page}>
+    <main className={`dia-roles ${styles.page}`}>
       <header className={styles.top}>
         <Link href="/" className={styles.brand} aria-label="咫台首页">
           DiaStage <span>咫台</span>

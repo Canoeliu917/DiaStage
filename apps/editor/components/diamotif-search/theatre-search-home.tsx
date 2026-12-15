@@ -15,6 +15,8 @@ import {
 import Link from 'next/link'
 import { useCallback, useEffect, useId, useLayoutEffect, useRef, useState } from 'react'
 import { AccountMenu, type AccountUser } from '@/components/account-panel'
+import { EditionPicker, EditionScene } from '@/components/dia-editions'
+import { searchLocation } from '@/components/dia-editions/settings'
 import { DIASTAGE_BRAND } from '@/lib/brand'
 import {
   AI_INVOLVEMENT_LABELS,
@@ -141,7 +143,7 @@ export function TheatreSearchHome({
       if (text.trim()) params.set('q', text.trim())
       if (nextCategory !== 'all') params.set('category', nextCategory)
       if (nextTopic !== 'all') params.set('topic', nextTopic)
-      window.history.replaceState(null, '', params.size ? `/?${params}` : '/')
+      window.history.replaceState(null, '', searchLocation(window.location.search, params))
       try {
         const result = await fetch('/api/diamotif/search', {
           method: 'POST',
@@ -256,7 +258,7 @@ export function TheatreSearchHome({
     setExpanded(false)
     setShowSearchHint(false)
     setExpandedCategoryGroup(null)
-    window.history.replaceState(null, '', '/')
+    window.history.replaceState(null, '', searchLocation(window.location.search))
     input.current?.focus()
   }
 
@@ -301,6 +303,7 @@ export function TheatreSearchHome({
             </Link>
             {showBeta ? <span className="motif-beta-badge">内测</span> : null}
           </div>
+          <EditionPicker />
           <nav aria-label="账号与舞台">
             <Link href="/roles" prefetch={false}>
               人物关系
@@ -313,6 +316,16 @@ export function TheatreSearchHome({
             )}
           </nav>
         </header>
+
+        {!expanded && (
+          <EditionScene
+            pick={chooseCategory}
+            cue={(term) => {
+              setQuery(term)
+              input.current?.focus()
+            }}
+          />
+        )}
 
         <section className="motif-search-area" data-expanded={expanded} aria-label="戏剧艺术检索">
           <div className="motif-search-heading">
@@ -661,6 +674,7 @@ export function TheatreSearchHome({
                 id={`resource-${resource.id}`}
                 key={resource.id}
                 className="motif-resource"
+                data-kind={resource.category}
                 data-status={resource.status}
               >
                 <div className="motif-resource-source">

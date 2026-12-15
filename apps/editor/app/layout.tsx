@@ -1,8 +1,9 @@
 import localFont from 'next/font/local'
 import { headers } from 'next/headers'
-import Script from 'next/script'
 import type { CSSProperties } from 'react'
 import { AccountSessionBoundary } from '@/components/account-session-boundary'
+import { EditionProvider } from '@/components/dia-editions'
+import { EDITION_BOOTSTRAP } from '@/components/dia-editions/settings'
 import { PaperThread } from '@/components/paper-thread'
 import { StageThemeProvider } from '@/components/stage-theme'
 import { getSession } from '@/lib/auth/server'
@@ -16,6 +17,7 @@ import './stage-theme.css'
 import './ink-stage.css'
 import './thread-score.css'
 import './atelier-lines.css'
+import '@/components/dia-editions/editions.css'
 
 export const metadata = {
   title: '咫台 DiaStage: Stage Build & Remount Preview',
@@ -75,11 +77,13 @@ export default async function RootLayout({
       style={DIA_CSS_VARIABLES as CSSProperties}
       suppressHydrationWarning
     >
+      <head>
+        <script id="diastage-stage-theme">{STAGE_THEME_BOOTSTRAP + EDITION_BOOTSTRAP}</script>
+      </head>
       <body className="font-sans">
-        <Script id="diastage-stage-theme" strategy="beforeInteractive">
-          {STAGE_THEME_BOOTSTRAP}
-        </Script>
-        <StageThemeProvider>{children}</StageThemeProvider>
+        <StageThemeProvider>
+          <EditionProvider>{children}</EditionProvider>
+        </StageThemeProvider>
         <PaperThread />
         <AccountSessionBoundary userId={session?.user.id ?? null} />
         <DevDiagnostics enabled={enableDevDiagnostics} />
