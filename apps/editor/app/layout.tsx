@@ -15,6 +15,7 @@ import './brand-paper.css'
 import './stage-theme.css'
 import './ink-stage.css'
 import './thread-score.css'
+import './atelier-lines.css'
 
 export const metadata = {
   title: '咫台 DiaStage: Stage Build & Remount Preview',
@@ -24,11 +25,20 @@ export const metadata = {
 
 export const viewport = { width: 'device-width', initialScale: 1, viewportFit: 'cover' }
 
+const interfaceType = localFont({
+  src: './fonts/source-han-sans/DiaStageInterfaceCN.woff2',
+  variable: '--font-dia-interface',
+  weight: '250 900',
+  display: 'swap',
+  adjustFontFallback: false,
+})
+
 const sourceHanSans = localFont({
   src: './fonts/source-han-sans/SourceHanSansSC-VF.ttf.woff2',
   variable: '--font-source-han-sans',
   weight: '250 900',
   display: 'swap',
+  preload: false,
   adjustFontFallback: false,
 })
 
@@ -60,7 +70,7 @@ export default async function RootLayout({
 
   return (
     <html
-      className={`${sourceHanSans.variable} ${sheetType.variable} ${sourceHanSerif.variable}`}
+      className={`${interfaceType.variable} ${sourceHanSans.variable} ${sheetType.variable} ${sourceHanSerif.variable}`}
       lang="zh-CN"
       style={DIA_CSS_VARIABLES as CSSProperties}
       suppressHydrationWarning

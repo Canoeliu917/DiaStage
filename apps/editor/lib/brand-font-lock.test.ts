@@ -1,5 +1,5 @@
 import { expect, test } from 'bun:test'
-import { existsSync, readFileSync, readdirSync } from 'node:fs'
+import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -8,12 +8,15 @@ test('the website serves the licensed display and small-text faces across routes
   const tokens = readFileSync(new URL('app/design-tokens.css', editor), 'utf8')
   expect(tokens).toContain('--font-dia-latin: "Courier New"')
   expect(tokens).toContain(
-    '--dia-font-ui: var(--font-dia-latin), var(--font-source-han-sans), "Microsoft YaHei", sans-serif',
+    '--dia-font-ui: var(--font-dia-latin), var(--font-dia-interface), var(--font-source-han-sans), "Microsoft YaHei", sans-serif',
   )
-  expect(tokens).toContain('--dia-font-reading: var(--font-dia-latin), var(--font-dia-sheet), var(--font-source-han-serif)')
+  expect(tokens).toContain(
+    '--dia-font-reading: var(--font-dia-latin), var(--font-dia-sheet), var(--font-source-han-serif)',
+  )
 
   const layout = readFileSync(new URL('app/layout.tsx', editor), 'utf8')
   for (const [variable, font] of [
+    ['--font-dia-interface', 'source-han-sans/DiaStageInterfaceCN.woff2'],
     ['--font-dia-sheet', 'source-han-serif/DiaStageSheetCN.woff2'],
     ['--font-source-han-serif', 'source-han-serif/SourceHanSerifCN-VF.ttf.woff2'],
     ['--font-source-han-sans', 'source-han-sans/SourceHanSansSC-VF.ttf.woff2'],
@@ -21,10 +24,15 @@ test('the website serves the licensed display and small-text faces across routes
     expect(layout).toContain(`variable: '${variable}'`)
     expect(layout).toContain(`./fonts/${font}`)
     expect(existsSync(new URL(`app/fonts/${font}`, editor))).toBe(true)
+    if (variable.startsWith('--font-dia-')) {
+      expect(readFileSync(new URL(`app/fonts/${font}`, editor)).byteLength).toBeLessThan(1_000_000)
+    }
   }
   for (const family of ['source-han-serif', 'source-han-sans']) {
     const license = readFileSync(new URL(`app/fonts/${family}/LICENSE.txt`, editor), 'utf8')
-    expect(readFileSync(new URL(`public/fonts/${family}-LICENSE.txt`, editor), 'utf8')).toBe(license)
+    expect(readFileSync(new URL(`public/fonts/${family}-LICENSE.txt`, editor), 'utf8')).toBe(
+      license,
+    )
   }
 
   for (const folder of ['app', 'components']) {
@@ -34,7 +42,9 @@ test('the website serves the licensed display and small-text faces across routes
       const css = readFileSync(join(directory, file), 'utf8')
       if (file !== 'design-tokens.css') expect(css).not.toMatch(/--dia-font-ui\s*:/)
       for (const match of css.matchAll(/font-family:\s*([^;}]+)/g)) {
-        expect(match[1]!.trim()).toMatch(/^var\(--dia-font-(ui|notation|reading)\)(?:\s*!important)?$|^inherit$/)
+        expect(match[1]!.trim()).toMatch(
+          /^var\(--dia-font-(ui|notation|reading)\)(?:\s*!important)?$|^inherit$/,
+        )
       }
     }
   }

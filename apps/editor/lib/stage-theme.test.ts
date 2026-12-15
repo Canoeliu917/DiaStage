@@ -60,7 +60,19 @@ function contrast(a: string, b: string) {
 
 test('day and night text, placeholder, action and control tokens meet the contrast floor', () => {
   const css = readFileSync(new URL('../app/stage-theme.css', import.meta.url), 'utf8')
-  for (const selector of [':root', 'html[data-stage-theme="night"]']) {
+  const palettes = {
+    ':root': { surface: '#ffffff', panel: '#ffffff', raised: '#ffffff' },
+    'html[data-stage-theme="night"] .diastage-viewer-column': {
+      surface: '#121214',
+      panel: '#18181b',
+      raised: '#202024',
+    },
+  }
+  expect(css).not.toMatch(/html\[data-stage-theme="night"\]\s*\{/)
+  expect(css).toMatch(
+    /html\[data-stage-theme="night"\] \.diastage-viewer-column :is\(button, input, select, textarea\)\s*\{\s*--dia-border: var\(--dia-muted\)/,
+  )
+  for (const [selector, palette] of Object.entries(palettes)) {
     const block = css.slice(css.indexOf(selector)).split('}')[0]!
     const tokens = Object.fromEntries(
       Array.from(block.matchAll(/--dia-([\w-]+):\s*(#[\da-f]{6});/g), (match) => [
@@ -72,9 +84,11 @@ test('day and night text, placeholder, action and control tokens meet the contra
       expect(contrast(tokens.text!, tokens[surface]!)).toBeGreaterThanOrEqual(4.5)
       expect(contrast(tokens.muted!, tokens[surface]!)).toBeGreaterThanOrEqual(4.5)
     }
-    for (const surface of ['surface', 'panel', 'raised']) {
-      expect(tokens[surface]).toBe('#ffffff')
-      expect(contrast(tokens.border!, tokens[surface]!)).toBeGreaterThanOrEqual(3)
+    const controlBorder = selector === ':root' ? tokens.border! : tokens.muted!
+    for (const [surface, expected] of Object.entries(palette)) {
+      expect(tokens[surface]).toBe(expected)
+      expect(contrast(controlBorder, tokens[surface]!)).toBeGreaterThanOrEqual(3)
+      expect(contrast(tokens.focus!, tokens[surface]!)).toBeGreaterThanOrEqual(3)
     }
     expect(contrast(tokens['on-active']!, tokens.active!)).toBeGreaterThanOrEqual(4.5)
   }

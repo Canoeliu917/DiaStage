@@ -1,0 +1,27 @@
+.score {
+  container-type: inline-size;
+  grid-row: span 2;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 5%;
+  padding-inline: 13%;
+  aspect-ratio: 680 / 380;
+  background: var(--dia-pencil-rule) center 85% / 88% 2px no-repeat;
+  color: var(--dia-text);
+}
+
+.score b {
+  font: 650 clamp(16px, 11cqi, 48px)/1.2 var(--dia-font-reading);
+  letter-spacing: .06em;
+}
+
+.score b:first-child { transform: translateY(-25%); }
+.score b:last-child { transform: translateY(25%); }
+
+.score i {
+  height: clamp(4px, 2cqi, 8px);
+  transform: rotate(10deg);
+  background: var(--dia-woven-strand);
+  mask: var(--dia-strand-mask);
+}

@@ -1,0 +1,133 @@
+html[data-stage-theme] .motif-home .motif-stage-ribbon > .motif-stage-entry {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  grid-template-rows: auto 1fr;
+  align-items: center;
+  gap: 8px 10px;
+  /* The foreground yarn crosses at 18–22px from the card's top. */
+  padding: 30px 16px 14px;
+  border-radius: 0;
+  box-shadow: none;
+}
+html[data-stage-theme] .motif-home .motif-stage-ribbon > .motif-stage-entry::before {
+  content: none;
+}
+.motif-stage-ribbon .motif-stage-index {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 24px;
+  letter-spacing: 0;
+  font-size: 12px;
+}
+.motif-stage-ribbon .motif-stage-entry > span:last-child {
+  grid-column: 1 / -1;
+  align-self: start;
+  padding-top: 8px;
+  text-wrap: balance;
+}
+.motif-stage-ribbon .motif-stage-entry:is(:hover, :focus-visible) strong {
+  color: var(--dia-thread);
+}
+
+.motif-results .motif-resource-source {
+  flex-wrap: wrap;
+  gap: 3px 12px;
+}
+.motif-results .motif-resource-source > span:last-child {
+  display: flex;
+  align-items: center;
+  flex: 1 0 auto;
+  gap: 10px;
+}
+.motif-results .motif-resource-source > span:first-child,
+.motif-results .motif-resource :is(h2, p, li) {
+  overflow-wrap: anywhere;
+}
+.photo-stage-page .photo-stage-number {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 0;
+}
+.photo-stage-page .photo-stage-number::before {
+  order: 1;
+}
+.photo-stage-page .photo-stage-section .photo-stage-number::after {
+  content: none;
+}
+
+.dia-scene-gallery .dia-gallery-artwork .ds-scene-image {
+  width: auto;
+  margin: 4px 5px 0;
+  border: 0;
+}
+.dia-scene-gallery .ds-scene-meta > :is(.dia-gallery-modified, .dia-gallery-dimensions) {
+  display: grid;
+  grid-template-columns: 7.5em minmax(0, 1fr) auto;
+  overflow-wrap: anywhere;
+  gap: 2px 10px;
+}
+.dia-scene-gallery .ds-scene-meta > p > span {
+  order: -1;
+  align-self: stretch;
+  border-inline-end: 1px solid var(--dia-divider);
+  padding-inline-end: 8px;
+}
+
+@media (max-width: 370px) {
+  .dia-scene-gallery .dia-gallery-modified small {
+    grid-column: 2;
+  }
+}
+
+@media (forced-colors: none) {
+  html[data-stage-theme] .dia-scene-gallery .ds-scene-meta > p {
+    border-image: none;
+  }
+  html[data-stage-theme] .motif-home .motif-stage-ribbon > .motif-stage-entry,
+  html[data-stage-theme] .dia-scene-gallery .dia-gallery-artwork {
+    border-image: var(--dia-ink-frame) 7 9 / 4px 5px stretch;
+  }
+  .motif-stage-ribbon .motif-stage-index::before {
+    content: '';
+    position: absolute;
+    inset: -2px;
+    pointer-events: none;
+    background: var(--dia-text);
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 28'%3E%3Cpath d='M24 4C17-1 2 6 2 15S14 29 24 24 32 4 19 3Q11 3 6 9' fill='none' stroke='black' stroke-width='1.3'/%3E%3Cpath d='M30 14Q29 25 15 26Q27 23 30 14'/%3E%3C/svg%3E") center / contain no-repeat;
+  }
+  .motif-stage-entry:is(:hover, :focus-visible) .motif-stage-index::before {
+    background: var(--dia-thread);
+  }
+  .motif-stage-ribbon .motif-stage-entry > span:last-child {
+    background: var(--dia-pencil-rule) top left / 100% 3px no-repeat;
+  }
+  .motif-results .motif-resource-source > span:last-child::before,
+  .photo-stage-page .photo-stage-number::before {
+    content: '';
+    flex: 1;
+    height: 6px;
+    background: var(--dia-pencil-rule) center / 100% 100% no-repeat;
+    opacity: 0.4;
+  }
+  .motif-results .motif-resource:is(:target, :focus-within) .motif-resource-source > span:last-child::before,
+  .photo-stage-page .photo-stage-section:focus-within .photo-stage-number::before {
+    background: var(--dia-woven-strand);
+    clip-path: polygon(0 60%, 15% 40%, 61% 22%, 90% 30%, 100% 15%, 85% 64%, 50% 66%, 12% 85%);
+    opacity: 1;
+  }
+  .studio-workspace .stage-library-grid button[aria-pressed=true]::before,
+  .studio-workspace .stage-overview tr[data-selected=true] td:first-child::before {
+    content: '';
+    position: absolute;
+    inset: 15% auto 15% 1px;
+    width: 5px;
+    pointer-events: none;
+    background: repeating-linear-gradient(135deg, transparent 0 3px, var(--dia-thread) 3px 4px);
+  }
+  .studio-workspace .stage-overview tr[data-selected=true] td:first-child {
+    position: relative;
+  }
+}

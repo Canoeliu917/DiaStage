@@ -1,10 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
   <style>#night:target ~ .ink {fill:#f5eee4} @media(prefers-color-scheme:dark){.ink{fill:#f5eee4}#day:target ~ .ink{fill:#242322}}</style>
   <view id="night" viewBox="0 0 48 48"/><view id="day" viewBox="0 0 48 48"/>
-  <path stroke="#a71929" stroke-width="3.2" stroke-linecap="round" d="M4 39Q19 35 29 23L38 13"/>
+  <defs><pattern id="actor-wool" width="23" height="4" patternUnits="userSpaceOnUse"><image width="23" height="4" preserveAspectRatio="none" href="data:image/webp;base64,UklGRqQDAABXRUJQVlA4TJcDAAAvN0ACAE2obduGxSmrGNH/4EMVFgbStsn2+9d7rkRB2gYsyo7aNpKUPfz0vv8embP+h8e19URRLH2fYJOAApABO7Ltts297wGicw5f7r88RRMkgPduGxIjSVIkKbuqe49Jf5leC2aY256GqkxJkSRJkmTmObu/xXTyZzQdFvH34ZfTGq43rKpzs/ky3297M2uNrWq2N5K2f39R9DxqzWpxhTzova8ena2MZXKysNcnHcDQttFtfnzxVC3NvGN9cLSvJVjSJfFR453NB9v9zbIyvVudIzmzzIrNBL3ScZpGMV+nLO82v9fNLqtZnbP9DFStaWZcX45kYMRF2/n+HdmdAQRZcYYKVLIlW/aQe7xZiA67BloJy8FMstLQflSFE0xdJwsZeCO01JJx3Hk9Hdqq1LkpeAFjPTHHs0L4p8fcMtCNeZb/icVutkard23cmaaEEgI8grHazgZ9gC/VhjoYkFvLGc6LETQyau83q9UOdpYM4R4o4cSD/P+5/ng8gklbMSboIxuLeBaZGP3mwtrcySBI9sX7tuC/9C/X7bYHNhBB5VW8/+N7pta4h49OK21aaqQQEC617L2ePj5gN9tLk0RshmOeabbhTkf9m/goqzRopNIa8oFDqiln0XU85UmOns6nzrzaNltcDMa7e3+JjDiz5HJE6Y+Ux92ZG+opNUFJKEps578bJ8U5VJqx6wtZkMgO+ZRgx4X+gJ+Hv1OVQIYoUzqQBnMufz9SSNCcIdV8OYzO2Oa6GcRqnjNSgzltB1bjk+UJ3thgZIaRUCRgyUl0xj8R2cVRjK224lg4cOEq4Cq7+QsOcY4FFSHNEUQRpkGkmEOqAA5NNnW+7MMV5cM65WFf7jHJzjhki2/YYzJiJ2qaqiJSTAGxzf+in1XU0CZzxpNGiZYIQ5/jf3IMBJbwnwW4poB/FMTfpG6CQ5dNe9Aa8r/Zf6CLrjhxmWJd6EUSx1g/9hpvCDeGzFxTARLEEvhENVEfIqvIB8KNKSCHICltmRNdYaDYp7fqhhQMfzUrUYAEeQEe1HLjlNvWFoykM5CUgSpyiERThxvthixywEQmIKQkIQAWCJVyZYBW8i8FMIYIAVLalkmOIKzk1o9nKhTW1euV+BbqrUOt4mbzUm/RcX/PvYBSEyZuuBUUomr4oTpfDJZrWGqLPAkY1IoQjdCrtXBQmX9n/PPLP/fVpGQqLNnz0WH89Q2ZNe7zc4fffvMXAA=="/></pattern></defs>
+  <path stroke="url(#actor-wool)" stroke-width="3.2" stroke-linecap="round" d="M4 39Q19 35 29 23L38 13"/>
   <path class="ink" fill="#242322" d="M6 35 5 6Q19 5 35 5L34 7Q19 7 8.5 8L8 31ZM13 41l28-.7L40 13l-2 2-.6 22.6-21.3 1.1ZM12 32l11-15 2 .2-8.7 14.1 11-.5-.3 2.5Z"/>
   <g stroke-linecap="round">
-    <path stroke="#c22232" stroke-width="2.8" d="m19 32 8-7c3.7-3.5 7-.8 3.1 1.4-2.6 1.5-7.3.8-5.1-2.4l3-3.8"/>
+    <path stroke="url(#actor-wool)" stroke-width="2.8" d="m19 32 8-7c3.7-3.5 7-.8 3.1 1.4-2.6 1.5-7.3.8-5.1-2.4l3-3.8"/>
     <path stroke="#f27e76" stroke-width=".65" d="m20 31.8 1.4-.2m1.1-2 1.2.1m3.2-4.7 1.3 1.4m1-2.4.8 1.2"/>
   </g>
 </svg>

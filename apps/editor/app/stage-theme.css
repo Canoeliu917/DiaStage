@@ -18,19 +18,24 @@
   color-scheme: light;
 }
 
-html[data-stage-theme="night"] {
-  --dia-surface: #ffffff;
-  --dia-panel: #ffffff;
-  --dia-raised: #ffffff;
-  --dia-text: #191819;
-  --dia-muted: #494649;
-  --dia-border: #716d70;
-  --dia-divider: #b8b5b7;
-  --dia-hover: #f2eff0;
-  --dia-active: #221f21;
-  --dia-on-active: #ffffff;
-  --dia-focus: #93182c;
-  --dia-thread: #991a30;
+html[data-stage-theme="night"] .diastage-viewer-column {
+  --dia-surface: #121214;
+  --dia-panel: #18181b;
+  --dia-raised: #202024;
+  --dia-text: #ece9e2;
+  --dia-muted: #9e9a92;
+  --dia-border: #4a4743;
+  --dia-divider: #2c2b29;
+  --dia-hover: #252529;
+  --dia-active: #ece9e2;
+  --dia-on-active: #121214;
+  --dia-focus: #e63946;
+  --dia-thread: #e63946;
+  color-scheme: dark;
+}
+
+html[data-stage-theme="night"] .diastage-viewer-column :is(button, input, select, textarea) {
+  --dia-border: var(--dia-muted);
 }
 
 html, body {
@@ -74,7 +79,7 @@ html[data-stage-theme] .studio-workspace .dark {
   --sidebar-accent-foreground: var(--dia-text);
   --sidebar-border: var(--dia-border);
   --sidebar-ring: var(--dia-focus);
-  color-scheme: light;
+  color-scheme: inherit;
 }
 
 html[data-stage-theme] .studio-workspace :is(.editor-sidebar-split, .diastage-viewer-column) {

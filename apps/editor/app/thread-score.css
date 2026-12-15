@@ -1,6 +1,4 @@
 :root {
-  --dia-ensemble: url('/visual/ink-stage/rehearsal-ensemble-v60.webp');
-  --dia-crossing: url('/visual/ink-stage/rehearsal-company-v60.webp');
   --dia-wool-edge: #861827;
   --dia-wool-core: #c52136;
   --dia-wool-light: #ed6570;
@@ -8,12 +6,43 @@
   --dia-hang: url('/visual/ink-stage/thread-notation.svg#hang');
   --dia-axes: url('/visual/ink-stage/thread-notation.svg#axes');
 }
-:where(.motif-home-space, .motif-home, .studio-workspace, .dia-scene-gallery, .photo-stage-page,
-    .dia-account-page, .ds-document, .remote-voice-page) { position: relative; }
-.dia-paper-thread {
-  position: absolute; inset: 0; width: 100%; height: 100%; overflow: hidden;
-  z-index: 1; pointer-events: none; user-select: none;
+
+html[data-stage-theme="night"] .diastage-viewer-column {
+  --dia-wool-edge: #9b1628;
+  --dia-wool-core: #e63946;
+  --dia-wool-light: #ff7b86;
 }
+
+/* 建立独立堆叠上下文，确保 BG (z:0) < 纸本景片 (z:2–3) < FG (z:6) 精准穿插 */
+:where(.motif-home-space, .motif-home, .studio-workspace, .dia-scene-gallery, .photo-stage-page,
+    .dia-account-page, .ds-document, .remote-voice-page) {
+  position: relative;
+  isolation: isolate;
+}
+
+.dia-paper-thread {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* 远景红绒线：轻微大气景深虚焦，退入标题、线稿人物与纸片背后 */
+.dia-paper-thread--bg {
+  z-index: 0;
+  opacity: 0.8;
+  filter: blur(0.25px);
+}
+
+/* 近景红绒线：高锐度毛绒质感，悬空浮于景片上方 */
+.dia-paper-thread--fg {
+  z-index: 6;
+  filter: drop-shadow(0 .7px .5px rgba(36, 35, 34, .08));
+}
+
 .dia-account-page > .dia-paper-thread { grid-column: auto; }
 /* Once the measured strand reaches these edges it replaces their small standalone ends. */
 :is(.motif-home-space, .motif-home, .studio-workspace, .dia-scene-gallery, .photo-stage-page,
@@ -24,18 +53,10 @@
     .motif-source-detail summary, .photo-stage-number, .ds-scene-open, .stage-object > legend,
     .stage-plan-evidence, .motif-intake-policy summary)::after { content: none; }
 
-/* The engraving occupies the unused apron below the search controls. */
-.motif-home-space .motif-search-area { position: relative; }
-.motif-ensemble-print {
-  position: absolute; pointer-events: none; left: 50%; transform: translateX(-50%);
-  bottom: clamp(0px, 1.6vh, 16px);
-  width: min(1550px, calc(100vw - 32px), calc((100dvh - 550px) * 5.625)); aspect-ratio: 1440 / 256;
-  background: var(--dia-ensemble) center / 100% 100% no-repeat;
-}
 .motif-home-space .motif-categories { position: relative; z-index: 2; }
 .motif-home .motif-subcategories {
-  background-image: linear-gradient(var(--dia-wool-core), var(--dia-wool-core));
-  background-size: 1.5px 100%; background-position: right 4px top; background-repeat: no-repeat;
+  background-image: var(--dia-thread-texture);
+  background-size: 2px 12px; background-position: right 4px top; background-repeat: repeat-y;
 }
 .motif-home .motif-subcategories button { position: relative; }
 .motif-home .motif-subcategories button { padding-inline-end: 25px; }
@@ -60,7 +81,7 @@
   mask: var(--dia-hang) center / 100% 100% no-repeat; width: 50px; height: 23px;
 }
 /* One pen for rules and frames, keeping the existing widths and state indicators. */
-html[data-stage-theme] :is(.motif-brand, .motif-footer, .motif-brand dl > div, .motif-result-toolbar,
+html[data-stage-theme] :is(.motif-footer, .motif-result-toolbar,
     .motif-resource, .motif-answer, .motif-stage-follow, .motif-intake-policy, .ds-library-heading,
     .ds-library-count, .dia-gallery-artwork, .ds-scene-image, .ds-scene-info, .ds-scene-meta > p,
     .ds-library-footer, .photo-stage-header, .photo-stage-section, .photo-stage-details,
@@ -81,13 +102,6 @@ html[data-stage-theme] .motif-resource[data-status="web-candidate"] { border-ima
   content: ''; position: absolute; top: 1px; right: 8%; width: min(24%, 124px); height: 37px;
   pointer-events: none; background: var(--dia-woven-strand); mask: var(--dia-hang) center / 100% 100% no-repeat;
 }
-@media (min-width: 820px) {
-  .dia-scene-gallery .ds-library-heading { position: relative; }
-  .dia-scene-gallery .ds-library-heading::before {
-    content: ''; position: absolute; pointer-events: none; inset: -10px 17% 18px auto;
-    width: min(30%, 310px); background: var(--dia-crossing) center / contain no-repeat;
-  }
-}
 .dia-scene-gallery .ds-scene-image { position: relative; }
 .dia-scene-gallery .ds-scene-image::after {
   content: ''; position: absolute; pointer-events: none; bottom: 0; right: 0;
@@ -99,19 +113,10 @@ html[data-stage-theme] .motif-resource[data-status="web-candidate"] { border-ima
   .ds-scene-entry:is(:hover, :focus-visible) .ds-scene-image::after { transform: scaleX(1.13); }
   .photo-stage-upload:is(:hover, :focus-within)::after { transform: translateY(2px); }
 }
-@media (max-width: 700px) {
-  .motif-ensemble-print {
-    left: auto; right: 0; transform: none; width: min(71vw, 285px, calc((100dvh - 550px) * 1.82));
-    aspect-ratio: 420 / 230; bottom: 10px; background-image: var(--dia-crossing);
-  }
-}
-@media (max-height: 595px) {
-  .motif-ensemble-print { display: none; }
-}
 @media (forced-colors: active) {
   .dia-paper-thread, .stage-entry-dialog::before,
-  .motif-ensemble-print, .motif-subcategories button::after,
-  .ds-library-heading::before, .ds-scene-image::after,
+  .motif-subcategories button::after,
+  .ds-scene-image::after,
   .photo-stage-empty::before { display: none; }
   .motif-home .motif-source-detail ul { border-inline-start-color: CanvasText; }
   html[data-stage-theme] :is(.motif-home, .dia-scene-gallery, .photo-stage-page, .studio-workspace,

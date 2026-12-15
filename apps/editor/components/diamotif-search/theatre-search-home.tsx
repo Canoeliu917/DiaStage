@@ -13,9 +13,8 @@ import {
   X,
 } from 'lucide-react'
 import Link from 'next/link'
-import { useCallback, useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useId, useLayoutEffect, useRef, useState } from 'react'
 import { AccountMenu, type AccountUser } from '@/components/account-panel'
-import { StageThemeControl } from '@/components/stage-theme'
 import { DIASTAGE_BRAND } from '@/lib/brand'
 import {
   AI_INVOLVEMENT_LABELS,
@@ -63,6 +62,7 @@ export function TheatreSearchHome({
   openScript: () => void
   showBeta?: boolean
 }) {
+  const trackUid = useId()
   const [query, setQuery] = useState(initialQuery?.slice(0, 500) ?? '')
   const [category, setCategory] = useState<SearchCategory>(
     SEARCH_CATEGORIES.some((item) => item.id === initialCategory)
@@ -82,6 +82,12 @@ export function TheatreSearchHome({
   const [expanded, setExpanded] = useState(false)
   const [showSearchHint, setShowSearchHint] = useState(false)
   const [expandedCategoryGroup, setExpandedCategoryGroup] = useState<string | null>(null)
+  const [categoryTrack, setCategoryTrack] = useState<{
+    left: number
+    top: number
+    width: number
+  } | null>(null)
+
   const input = useRef<HTMLInputElement>(null)
   const categoryNav = useRef<HTMLElement>(null)
   const request = useRef<AbortController | null>(null)
@@ -120,6 +126,9 @@ export function TheatreSearchHome({
       setShowSearchHint(false)
       setExpandedCategoryGroup(null)
       setExpanded(true)
+      if (offset === 0 && window.scrollY > window.innerHeight / 2) {
+        window.scrollTo({ top: 0, behavior: 'instant' })
+      }
       setResponse((previous) =>
         !useWeb &&
         previous?.query === text.trim() &&
@@ -198,6 +207,43 @@ export function TheatreSearchHome({
     return () => document.removeEventListener('pointerdown', closeOnOutside)
   }, [expandedCategoryGroup])
 
+  const trackedGroup =
+    expandedCategoryGroup ??
+    SEARCH_CATEGORY_GROUPS.find((group) => group.categories.some((id) => id === category))?.id
+
+  useLayoutEffect(() => {
+    const nav = categoryNav.current
+    if (!nav) return
+    let disposed = false
+    const syncTrack = () => {
+      if (disposed) return
+      const active = nav.querySelector<HTMLButtonElement>(`#motif-category-${trackedGroup}`)
+      if (!active) {
+        setCategoryTrack(null)
+        return
+      }
+      const navRect = nav.getBoundingClientRect()
+      const btnRect = active.getBoundingClientRect()
+      setCategoryTrack({
+        left: btnRect.left - navRect.left,
+        top: btnRect.bottom - navRect.top - 5,
+        width: btnRect.width,
+      })
+    }
+    syncTrack()
+    const observer = new ResizeObserver(syncTrack)
+    observer.observe(nav)
+    for (const button of nav.querySelectorAll('.motif-category-group > button'))
+      observer.observe(button)
+    window.addEventListener('resize', syncTrack, { passive: true })
+    document.fonts?.ready.then(syncTrack)
+    return () => {
+      disposed = true
+      observer.disconnect()
+      window.removeEventListener('resize', syncTrack)
+    }
+  }, [trackedGroup])
+
   function clear() {
     request.current?.abort()
     submittedSearch.current = null
@@ -246,120 +292,139 @@ export function TheatreSearchHome({
       <a className="motif-skip" href="#motif-query">
         跳到检索
       </a>
-      <header className="motif-header">
-        <div className="motif-brand-lockup">
-          <Link href="/" className="motif-small-brand" aria-label="咫台 DiaStage 首页">
-            DiaStage<span>咫台</span>
-          </Link>
-          {showBeta ? <span className="motif-beta-badge">内测</span> : null}
-        </div>
-        <nav aria-label="账号与舞台">
-          {showBeta ? <Link href="/contribute">投稿</Link> : null}
-          <StageThemeControl />
-          <button type="button" onClick={openScript}>
-            导入剧本
-          </button>
-          <Link href="/photo-stage">照片置景</Link>
-          <Link href="/scenes">我的舞台</Link>
-          {user ? (
-            <AccountMenu user={user} showScenesLink={false} />
-          ) : (
-            <Link href="/login?next=%2F">登录 / 注册</Link>
-          )}
-          <button className="motif-stage-link" onClick={openStage} type="button">
-            进入舞台
-            <ArrowUpRight size={15} aria-hidden="true" />
-          </button>
-        </nav>
-      </header>
 
-      <section className="motif-search-area" data-expanded={expanded} aria-label="戏剧艺术检索">
-        {!expanded && <span className="motif-ensemble-print" aria-hidden="true" />}
-        <div className="motif-search-heading">
-          <h1>
-            <span lang="zh-CN">咫台</span>
-            <span>DiaStage</span>
-          </h1>
-          <p>用 AI 汇聚戏剧资讯，让创作有迹可循。</p>
-        </div>
-        <form
-          className="motif-search-form"
-          role="search"
-          aria-busy={busy !== null}
-          onSubmit={(event) => {
-            event.preventDefault()
-            void search(query, category, !!query.trim(), 0, !!query.trim(), topic, !!query.trim())
-          }}
-        >
-          <label className="motif-search-field">
-            <Search aria-hidden="true" size={23} />
-            <span className="sr-only">检索戏剧资料</span>
-            <input
-              ref={input}
-              id="motif-query"
-              name="q"
-              value={query}
-              maxLength={500}
-              placeholder="搜剧本、表导演知识、戏剧视频、院校与演出…"
-              autoComplete="off"
-              onChange={(event) => setQuery(event.target.value)}
-            />
-            {query && (
-              <button type="button" aria-label="清空检索" onClick={clear}>
-                <X size={19} aria-hidden="true" />
-              </button>
+      <div className="motif-search-front" data-expanded={expanded}>
+        <header className="motif-header">
+          <div className="motif-brand-lockup">
+            <Link href="/" className="motif-small-brand" aria-label="咫台 DiaStage 首页">
+              DiaStage<span>咫台</span>
+            </Link>
+            {showBeta ? <span className="motif-beta-badge">内测</span> : null}
+          </div>
+          <nav aria-label="账号与舞台">
+            <Link href="/roles" prefetch={false}>
+              人物关系
+            </Link>
+            <Link href="/scenes">我的剧目</Link>
+            {user ? (
+              <AccountMenu user={user} showScenesLink={false} />
+            ) : (
+              <Link href="/login?next=%2F">登录 / 注册</Link>
             )}
-            <button
-              className="motif-submit"
-              type="submit"
-              disabled={busy !== null}
-              aria-label="智能搜索戏剧资料"
-            >
-              {busy !== null ? (
-                <LoaderCircle className="motif-loading" size={19} aria-hidden="true" />
-              ) : (
-                <span className="motif-thread-arrow" aria-hidden="true" />
+          </nav>
+        </header>
+
+        <section className="motif-search-area" data-expanded={expanded} aria-label="戏剧艺术检索">
+          <div className="motif-search-heading">
+            <h1>
+              <span lang="zh-CN">咫台</span>
+              <span>DiaStage</span>
+            </h1>
+          </div>
+
+          <form
+            className="motif-search-form"
+            role="search"
+            aria-busy={busy !== null}
+            onSubmit={(event) => {
+              event.preventDefault()
+              void search(query, category, !!query.trim(), 0, !!query.trim(), topic, !!query.trim())
+            }}
+          >
+            <div className="motif-search-field">
+              <Search aria-hidden="true" size={20} />
+              <label htmlFor="motif-query" className="sr-only">
+                检索戏剧资料
+              </label>
+              <input
+                ref={input}
+                id="motif-query"
+                name="q"
+                value={query}
+                maxLength={500}
+                placeholder="搜索戏剧资料，或向 Dia 提问"
+                autoComplete="off"
+                onChange={(event) => setQuery(event.target.value)}
+              />
+              {query && (
+                <button type="button" aria-label="清空检索" onClick={clear}>
+                  <X size={18} aria-hidden="true" />
+                </button>
               )}
-              <span>搜索</span>
-            </button>
-          </label>
-        </form>
+              <button
+                className="motif-submit"
+                type="submit"
+                disabled={busy !== null}
+                aria-label="智能搜索戏剧资料"
+              >
+                {busy !== null ? (
+                  <LoaderCircle className="motif-loading" size={18} aria-hidden="true" />
+                ) : (
+                  <span className="motif-thread-arrow" aria-hidden="true" />
+                )}
+                <span>搜索</span>
+              </button>
+            </div>
+          </form>
+        </section>
+        {!expanded && (
+          <a
+            className="motif-browse-jump"
+            href="#motif-browse-tools"
+            aria-label="浏览检索分类和舞台工具"
+          >
+            <ArrowDown size={16} aria-hidden="true" />
+          </a>
+        )}
+      </div>
+
+      <section
+        id="motif-browse-tools"
+        className="motif-search-tools"
+        aria-label="检索分类和舞台工具"
+      >
         <div className="motif-search-actions" role="group" aria-label="联网与知识问答">
           <button
             type="button"
-            aria-label="联网检索"
             title="仅查联网来源"
+            data-active={busy === 'web'}
             disabled={busy !== null}
             onClick={() => searchWithAi(true)}
           >
             {busy === 'web' ? (
-              <LoaderCircle className="motif-loading" size={16} aria-hidden="true" />
+              <LoaderCircle className="motif-loading" size={14} aria-hidden="true" />
             ) : (
-              <Globe size={16} aria-hidden="true" />
+              <Globe size={14} aria-hidden="true" />
             )}
+            <span>联网查来源</span>
           </button>
+          <span className="motif-action-dot" aria-hidden="true" />
           <button
             type="button"
-            aria-label="问 DIA"
             title="仅解读已收录资料"
+            data-active={busy === 'ai'}
             disabled={busy !== null}
             onClick={() => searchWithAi()}
           >
             {busy === 'ai' ? (
-              <LoaderCircle className="motif-loading" size={16} aria-hidden="true" />
+              <LoaderCircle className="motif-loading" size={14} aria-hidden="true" />
             ) : (
-              <MessageCircle size={16} aria-hidden="true" />
+              <MessageCircle size={14} aria-hidden="true" />
             )}
+            <span>仅问资料库</span>
           </button>
         </div>
+
         {showSearchHint && !query.trim() && (
           <p className="motif-search-hint" role="status">
-            先输入关键词，再选择联网检索或问 DIA。
+            先输入关键词，再选择联网查来源或仅问资料库。
           </p>
         )}
+
         <nav
           ref={categoryNav}
           className="motif-categories"
+          data-tracked={categoryTrack ? 'true' : 'false'}
           aria-label="检索分类"
           onKeyDown={(event) => {
             if (event.key === 'Escape' && expandedCategoryGroup) {
@@ -421,25 +486,88 @@ export function TheatreSearchHome({
                     role="group"
                     aria-label={`${group.label}细分`}
                   >
-                    {items.map((item) => {
-                      return (
-                        <button
-                          key={item.id}
-                          type="button"
-                          aria-pressed={category === item.category && topic === item.topic}
-                          title={item.description}
-                          onClick={() => chooseCategory(item.category, item.topic)}
-                        >
-                          {item.label}
-                        </button>
-                      )
-                    })}
+                    {items.map((item) => (
+                      <button
+                        key={item.id}
+                        type="button"
+                        aria-pressed={category === item.category && topic === item.topic}
+                        title={item.description}
+                        onClick={() => chooseCategory(item.category, item.topic)}
+                      >
+                        {item.label}
+                      </button>
+                    ))}
                   </div>
                 )}
               </div>
             )
           })}
+
+          {categoryTrack && (
+            <svg
+              className="motif-category-track"
+              aria-hidden="true"
+              focusable="false"
+              viewBox="0 0 100 10"
+              preserveAspectRatio="none"
+              style={{
+                width: `${categoryTrack.width}px`,
+                transform: `translate3d(${categoryTrack.left}px, ${categoryTrack.top}px, 0)`,
+              }}
+            >
+              <defs>
+                <path id={`${trackUid}-line`} d="M 2 5.5 Q 50 4.2 98 5.5" />
+                <pattern id={`${trackUid}-ply`} width="26" height="4" patternUnits="userSpaceOnUse">
+                  <image
+                    href="/visual/ink-stage/yarn.webp"
+                    width="26"
+                    height="4"
+                    preserveAspectRatio="none"
+                  />
+                </pattern>
+              </defs>
+              <g fill="none" strokeLinecap="round">
+                <use href={`#${trackUid}-line`} stroke="var(--dia-wool-edge)" strokeWidth="3.2" />
+                <use
+                  href={`#${trackUid}-line`}
+                  stroke={`url(#${trackUid}-ply)`}
+                  strokeWidth="2.1"
+                />
+              </g>
+            </svg>
+          )}
         </nav>
+
+        {!expanded && (
+          <div className="motif-stage-ribbon" role="group" aria-label="舞台建构入口">
+            <button
+              type="button"
+              className="motif-stage-entry"
+              data-thread-anchor="stage-0"
+              onClick={openScript}
+            >
+              <span className="motif-stage-index">01</span>
+              <strong>从剧本起台</strong>
+              <span>导入 PDF / Word，梳理空间与大型布景</span>
+            </button>
+            <Link href="/photo-stage" className="motif-stage-entry" data-thread-anchor="stage-1">
+              <span className="motif-stage-index">02</span>
+              <strong>照片复原舞台</strong>
+              <span>上传演出剧照，估算还原可编辑场景</span>
+            </Link>
+            <button
+              type="button"
+              className="motif-stage-entry"
+              data-thread-anchor="stage-2"
+              onClick={openStage}
+            >
+              <span className="motif-stage-index">03</span>
+              <strong>空白舞台推演</strong>
+              <span>按真实场地尺寸，进入三维排练工作台</span>
+            </button>
+          </div>
+        )}
+
         {hasSearch && (
           <button
             className="motif-results-toggle"
@@ -529,7 +657,12 @@ export function TheatreSearchHome({
           )}
           <div className="motif-result-list">
             {response?.results.map((resource) => (
-              <article id={`resource-${resource.id}`} key={resource.id} className="motif-resource" data-status={resource.status}>
+              <article
+                id={`resource-${resource.id}`}
+                key={resource.id}
+                className="motif-resource"
+                data-status={resource.status}
+              >
                 <div className="motif-resource-source">
                   <span>{resource.organization}</span>
                   {resource.sourceTier && <span>{sourceTierLabels[resource.sourceTier]}</span>}
@@ -650,34 +783,21 @@ export function TheatreSearchHome({
         </section>
       )}
 
-      <section className="motif-brand" aria-labelledby="motif-brand-title">
-        <div className="motif-brand-heading">
-          <h2 id="motif-brand-title">
-            认识 Dia 与 DiaStage
-            <ArrowDown size={14} aria-hidden="true" />
-          </h2>
-        </div>
-        <div className="motif-brand-details">
-          <p className="motif-brand-companion">{DIASTAGE_BRAND.companion}</p>
-          <p className="motif-brand-product">{DIASTAGE_BRAND.product}</p>
-          <dl>
-            {DIASTAGE_BRAND.capabilities.map(([name, description]) => (
-              <div key={name}>
-                <dt>{name}</dt>
-                <dd>{description}</dd>
-              </div>
-            ))}
-          </dl>
-          <details className="motif-intake-policy">
-            <summary>Dia 收录准则</summary>
-            <p>
-              剧本与影视作品只收已核完整版本，知识注明机构或文献依据；不收采访、片段与宣发内容，存在出入先核对，正文与视频按许可访问。
-            </p>
-          </details>
-        </div>
-      </section>
-
       <footer className="motif-footer">
+        <dl id="motif-brand-title" className="motif-footer-terms" aria-label="Dia 的四个名词">
+          {DIASTAGE_BRAND.capabilities.map(([name, description]) => (
+            <div key={name}>
+              <dt>{name}</dt>
+              <dd>{description}</dd>
+            </div>
+          ))}
+        </dl>
+        <details className="motif-intake-policy">
+          <summary>Dia 收录准则</summary>
+          <p>
+            剧本与影视作品只收已核完整版本，知识注明机构或文献依据；不收采访、片段与宣发内容，存在出入先核对，正文与视频按许可访问。
+          </p>
+        </details>
         <p className="motif-brand-motto">AI 虽能拓展想象，但还请你坚信直觉。</p>
         <div className="motif-contact-links">
           {showBeta ? <Link href="/contribute">投稿资料</Link> : null}

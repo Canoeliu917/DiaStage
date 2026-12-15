@@ -11,7 +11,7 @@
   --dia-figure-filter: none;
 }
 /* Type and registration marks from a theatre designer's working sheet. */
-html[data-stage-theme] :is(h1, h2, .motif-brand dt, .motif-search-heading > p, .ds-document article > section > h3) {
+html[data-stage-theme] :is(h1, h2, .motif-footer-terms dt, .motif-search-heading > p, .ds-document article > section > h3) {
   font-family: var(--dia-font-reading);
 }
 html[data-stage-theme] :is(.motif-resource h2, .ds-scene-info h2, .photo-stage-section h2, .ds-document article > h1) {
@@ -24,7 +24,6 @@ html[data-stage-theme] .motif-search-field :is(input, .motif-submit) {
   font-weight: 600;
 }
 .motif-header .stage-theme-control .lucide-sun circle { fill: var(--dia-thread); stroke: var(--dia-thread); }
-.motif-brand dl > div { border-top: 1px solid var(--dia-border); padding-top: 8px; }
 @media (min-width: 1000px) {
   .motif-home-space { position: relative; }
   .motif-home-space::before {
