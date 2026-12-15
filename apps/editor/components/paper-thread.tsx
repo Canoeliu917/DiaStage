@@ -44,7 +44,7 @@ interface SheetMetrics {
   maxScroll: number
   stage: boolean
   isHome: boolean
-  isForm: boolean
+  followMargin: boolean
   expanded: boolean
   margin: number
   right: number
@@ -132,7 +132,9 @@ function measureSheet(sheet: HTMLElement): SheetMetrics | null {
     maxScroll: Math.max(0, document.documentElement.scrollHeight - window.innerHeight),
     stage,
     isHome,
-    isForm: sheet.matches('.dia-account-page') || !!sheet.querySelector('.motif-contribute'),
+    followMargin:
+      sheet.matches('.dia-account-page, .dia-scene-gallery, .photo-stage-page, .ds-document') ||
+      !!sheet.querySelector('.motif-contribute'),
     expanded,
     margin,
     right,
@@ -177,7 +179,7 @@ function buildSpatialSegments(m: SheetMetrics): ThreadSegment[] {
     segments.push({
       plane: 'bg',
       isHero: true,
-      d: m.isForm
+      d: m.followMargin
         ? `M ${gutter} 0 C ${gutter + 3} ${sy * 0.3}, ${gutter - 3} ${sy * 0.7}, ${gutter} ${sy - 20} Q ${gutter} ${sy} ${sx} ${sy}`
         : `M ${margin + 20} 0 C ${margin + 20} ${sy * 0.45}, ${sx - 28} ${sy - 20}, ${sx + 18} ${sy}`,
     })
@@ -193,7 +195,7 @@ function buildSpatialSegments(m: SheetMetrics): ThreadSegment[] {
     segments.push({
       plane: 'bg',
       isHero: true,
-      d: m.isForm
+      d: m.followMargin
         ? `M ${ex} ${sy} C ${right} ${sy}, ${right - 3} ${sy + (h - sy) * 0.2}, ${right} ${h}`
         : `M ${ex - 18} ${sy} C ${Math.min(right, ex + 44)} ${sy + 18}, ${right - 12} ${h * 0.55}, ${right - 22} ${h}`,
     })
