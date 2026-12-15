@@ -8,22 +8,28 @@ test('the website serves the licensed display and small-text faces across routes
   const tokens = readFileSync(new URL('app/design-tokens.css', editor), 'utf8')
   expect(tokens).toContain('--font-dia-latin: "Courier New"')
   expect(tokens).toContain(
-    '--dia-font-ui: var(--font-dia-latin), var(--font-dia-interface), var(--font-source-han-sans), "Microsoft YaHei", sans-serif',
+    '--dia-font-ui: var(--font-dia-latin), var(--font-dia-interface), var(--font-dia-catalog-sans), var(--font-source-han-sans), "Microsoft YaHei", sans-serif',
   )
   expect(tokens).toContain(
-    '--dia-font-reading: var(--font-dia-latin), var(--font-dia-sheet), var(--font-source-han-serif)',
+    '--dia-font-reading: var(--font-dia-latin), var(--font-dia-sheet), var(--font-dia-catalog-serif), var(--font-source-han-serif)',
   )
 
   const layout = readFileSync(new URL('app/layout.tsx', editor), 'utf8')
   for (const [variable, font] of [
     ['--font-dia-interface', 'source-han-sans/DiaStageInterfaceCN.woff2'],
     ['--font-dia-sheet', 'source-han-serif/DiaStageSheetCN.woff2'],
+    ['--font-dia-catalog-serif', 'source-han-serif/DiaStageCatalogSerifCN.woff2'],
     ['--font-source-han-serif', 'source-han-serif/SourceHanSerifCN-VF.ttf.woff2'],
+    ['--font-dia-catalog-sans', 'source-han-sans/DiaStageCatalogSansCN.woff2'],
     ['--font-source-han-sans', 'source-han-sans/SourceHanSansSC-VF.ttf.woff2'],
   ]) {
     expect(layout).toContain(`variable: '${variable}'`)
     expect(layout).toContain(`./fonts/${font}`)
     expect(existsSync(new URL(`app/fonts/${font}`, editor))).toBe(true)
+    if (variable.startsWith('--font-dia-catalog-')) {
+      const face = layout.slice(layout.indexOf(`variable: '${variable}'`)).split('})')[0]!
+      expect(face).toContain('preload: false')
+    }
     if (variable.startsWith('--font-dia-')) {
       expect(readFileSync(new URL(`app/fonts/${font}`, editor)).byteLength).toBeLessThan(1_000_000)
     }

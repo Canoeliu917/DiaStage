@@ -35,6 +35,15 @@ const interfaceType = localFont({
   adjustFontFallback: false,
 })
 
+const catalogSans = localFont({
+  src: './fonts/source-han-sans/DiaStageCatalogSansCN.woff2',
+  variable: '--font-dia-catalog-sans',
+  weight: '250 900',
+  display: 'swap',
+  preload: false,
+  adjustFontFallback: false,
+})
+
 const sourceHanSans = localFont({
   src: './fonts/source-han-sans/SourceHanSansSC-VF.ttf.woff2',
   variable: '--font-source-han-sans',
@@ -49,6 +58,15 @@ const sheetType = localFont({
   variable: '--font-dia-sheet',
   weight: '250 900',
   display: 'swap',
+  adjustFontFallback: false,
+})
+
+const catalogSerif = localFont({
+  src: './fonts/source-han-serif/DiaStageCatalogSerifCN.woff2',
+  variable: '--font-dia-catalog-serif',
+  weight: '250 900',
+  display: 'swap',
+  preload: false,
   adjustFontFallback: false,
 })
 
@@ -72,7 +90,7 @@ export default async function RootLayout({
 
   return (
     <html
-      className={`${interfaceType.variable} ${sourceHanSans.variable} ${sheetType.variable} ${sourceHanSerif.variable}`}
+      className={`${interfaceType.variable} ${catalogSans.variable} ${sourceHanSans.variable} ${sheetType.variable} ${catalogSerif.variable} ${sourceHanSerif.variable}`}
       lang="zh-CN"
       style={DIA_CSS_VARIABLES as CSSProperties}
       suppressHydrationWarning
