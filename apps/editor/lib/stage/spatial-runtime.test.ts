@@ -13,11 +13,12 @@ import { Group } from 'three'
 import { ItemGLTFLoader } from '../../../../packages/nodes/src/item/model-loader'
 import { bindRehearsalScene } from '../rehearsal-intelligence/authority'
 import { DiaConversation } from '../rehearsal-intelligence/conversation-controller'
-import { groundLanguage } from '../rehearsal-intelligence/language-grounding'
 import {
-  OpenLanguageRequestSchema,
-  parseOpenLanguage,
-} from '../rehearsal-intelligence/open-language'
+  dialogueTestRequest,
+  dialogueTestResponse,
+} from '../rehearsal-intelligence/dialogue.test-helpers'
+import { groundLanguage } from '../rehearsal-intelligence/language-grounding'
+import { parseOpenLanguage } from '../rehearsal-intelligence/open-language'
 import { SceneJournal } from '../scene-journal'
 import { createTheatreSceneGraph } from '../theatre/new-production'
 import { currentStageContext } from './context'
@@ -94,13 +95,13 @@ for (const [name, assets, phrase] of [
     let providerCalls = 0
     // Exercise the production grounding contract without a live model or a permission fallback.
     globalThis.fetch = (async (url: unknown, init?: RequestInit) => {
-      expect(url).toBe('/api/dia/ground')
+      expect(url).toBe('/api/dia/dialogue')
       providerCalls++
-      const request = OpenLanguageRequestSchema.parse(JSON.parse(String(init?.body)))
+      const request = dialogueTestRequest(init)
+      expect(request.rawUtterance).toBe(phrase)
       const grounding = parseOpenLanguage(request.rawUtterance)
       expect(grounding).not.toBeNull()
-      return Response.json({
-        requestId: crypto.randomUUID(),
+      return dialogueTestResponse(request, {
         grounding,
         provider: 'openai',
         model: 'mock-provider-not-live',

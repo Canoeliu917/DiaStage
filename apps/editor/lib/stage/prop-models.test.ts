@@ -54,7 +54,10 @@ test('all approved GLBs load with their real dimensions, authored pivots, hierar
       }
     })
   }
-  expect(sourceParts).toBe(222)
+  // SCN-FLAT-090 and its six source parts were retired in 87f1520.
+  expect(manifest.assets).toHaveLength(21)
+  expect(manifest.assets.map(({ model }) => model)).not.toContain('models/SCN-FLAT-090.glb')
+  expect(sourceParts).toBe(216)
 })
 
 test('folds use the fixed manipulation reference and open doors use geometry centre without rewriting authored origins', () => {
