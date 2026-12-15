@@ -1,6 +1,6 @@
 # 咫台 · 紅線四幕
 
-**DiaStage 网站预览**　·　2026 年 12 月 15 日　·　[网站代码 `4b2522a`](https://github.com/Canoeliu917/DiaStage/tree/4b2522aa5d4c55e661a06b0d91a841e05d6ff53f)
+**DiaStage 网站预览**　·　2026 年 12 月 15 日　·　[五页 PDF 对照稿](red-thread-four-acts.pdf)　·　[网站代码 `4b2522a`](https://github.com/Canoeliu917/DiaStage/tree/4b2522aa5d4c55e661a06b0d91a841e05d6ff53f)
 
 左边的人递出一封信，右边的人抬手示意止步。红线从信封牵到搜索框，再往下穿过三个舞台入口。四种新排版把纸签、批注和炭笔小画变成可点的检索入口。
 
