@@ -2,6 +2,7 @@ import { expect, test } from 'bun:test'
 import cases from '../../../../DiaMotif/evals/search-intake-20261030.json'
 import batch3Cases from '../../../../DiaMotif/evals/search-intake-20261030-batch3.json'
 import regionalResources from '../../../../DiaMotif/knowledge/theatre-regional-intake-20261030.json'
+import resources from '../../../../DiaMotif/knowledge/theatre-resources.json'
 import { SEARCH_RESOURCES, searchDiaMotif } from './search'
 import { sourceRegion } from './source-scope'
 
@@ -45,13 +46,14 @@ test.each([
   expect(original).toBeDefined()
   const result = searchDiaMotif({ query, category: original.category })
   const source = result.results.slice(0, 3).find(({ id }) => id === expectedId)
+  const current = resources.find(({ id }) => id === original.id) ?? original
   expect(source).toMatchObject({
     id: original.id,
     url: original.url,
     category: original.category,
-    status: original.status,
+    status: current.status,
     rights: 'metadata-only',
-    verifiedAt: '2026-10-30',
+    verifiedAt: current.verifiedAt,
   })
   expect(source?.sourceRefs?.some((ref) => ref.url === original.url && ref.locator)).toBe(true)
   expect(sourceRegion(original.url)).not.toBeNull()

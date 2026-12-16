@@ -12,8 +12,8 @@
   --dia-hover: #f0f0f0;
   --dia-active: #272524;
   --dia-on-active: #ffffff;
-  --dia-focus: #a3212b;
-  --dia-thread: #ae202e;
+  --dia-focus: #b70b0e;
+  --dia-thread: #b70b0e;
   --dia-thread-texture: url('/visual/ink-stage/yarn.webp');
   color-scheme: light;
 }
@@ -29,8 +29,8 @@ html[data-stage-theme="night"] .diastage-viewer-column {
   --dia-hover: #252529;
   --dia-active: #ece9e2;
   --dia-on-active: #121214;
-  --dia-focus: #e63946;
-  --dia-thread: #e63946;
+  --dia-focus: #d06062;
+  --dia-thread: color-mix(in srgb, #b70b0e 65%, white);
   color-scheme: dark;
 }
 

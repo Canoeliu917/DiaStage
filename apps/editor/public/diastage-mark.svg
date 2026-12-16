@@ -1,11 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
-  <style>#night:target ~ .ink {fill:#f5eee4} @media(prefers-color-scheme:dark){.ink{fill:#f5eee4}#day:target ~ .ink{fill:#242322}}</style>
-  <view id="night" viewBox="0 0 48 48"/><view id="day" viewBox="0 0 48 48"/>
-  <defs><pattern id="actor-wool" width="23" height="4" patternUnits="userSpaceOnUse"><image width="23" height="4" preserveAspectRatio="none" href="data:image/webp;base64,UklGRqQDAABXRUJQVlA4TJcDAAAvN0ACAE2obduGxSmrGNH/4EMVFgbStsn2+9d7rkRB2gYsyo7aNpKUPfz0vv8embP+h8e19URRLH2fYJOAApABO7Ltts297wGicw5f7r88RRMkgPduGxIjSVIkKbuqe49Jf5leC2aY256GqkxJkSRJkmTmObu/xXTyZzQdFvH34ZfTGq43rKpzs/ky3297M2uNrWq2N5K2f39R9DxqzWpxhTzova8ena2MZXKysNcnHcDQttFtfnzxVC3NvGN9cLSvJVjSJfFR453NB9v9zbIyvVudIzmzzIrNBL3ScZpGMV+nLO82v9fNLqtZnbP9DFStaWZcX45kYMRF2/n+HdmdAQRZcYYKVLIlW/aQe7xZiA67BloJy8FMstLQflSFE0xdJwsZeCO01JJx3Hk9Hdqq1LkpeAFjPTHHs0L4p8fcMtCNeZb/icVutkard23cmaaEEgI8grHazgZ9gC/VhjoYkFvLGc6LETQyau83q9UOdpYM4R4o4cSD/P+5/ng8gklbMSboIxuLeBaZGP3mwtrcySBI9sX7tuC/9C/X7bYHNhBB5VW8/+N7pta4h49OK21aaqQQEC617L2ePj5gN9tLk0RshmOeabbhTkf9m/goqzRopNIa8oFDqiln0XU85UmOns6nzrzaNltcDMa7e3+JjDiz5HJE6Y+Ux92ZG+opNUFJKEps578bJ8U5VJqx6wtZkMgO+ZRgx4X+gJ+Hv1OVQIYoUzqQBnMufz9SSNCcIdV8OYzO2Oa6GcRqnjNSgzltB1bjk+UJ3thgZIaRUCRgyUl0xj8R2cVRjK224lg4cOEq4Cq7+QsOcY4FFSHNEUQRpkGkmEOqAA5NNnW+7MMV5cM65WFf7jHJzjhki2/YYzJiJ2qaqiJSTAGxzf+in1XU0CZzxpNGiZYIQ5/jf3IMBJbwnwW4poB/FMTfpG6CQ5dNe9Aa8r/Zf6CLrjhxmWJd6EUSx1g/9hpvCDeGzFxTARLEEvhENVEfIqvIB8KNKSCHICltmRNdYaDYp7fqhhQMfzUrUYAEeQEe1HLjlNvWFoykM5CUgSpyiERThxvthixywEQmIKQkIQAWCJVyZYBW8i8FMIYIAVLalkmOIKzk1o9nKhTW1euV+BbqrUOt4mbzUm/RcX/PvYBSEyZuuBUUomr4oTpfDJZrWGqLPAkY1IoQjdCrtXBQmX9n/PPLP/fVpGQqLNnz0WH89Q2ZNe7zc4fffvMXAA=="/></pattern></defs>
-  <path stroke="url(#actor-wool)" stroke-width="3.2" stroke-linecap="round" d="M4 39Q19 35 29 23L38 13"/>
-  <path class="ink" fill="#242322" d="M6 35 5 6Q19 5 35 5L34 7Q19 7 8.5 8L8 31ZM13 41l28-.7L40 13l-2 2-.6 22.6-21.3 1.1ZM12 32l11-15 2 .2-8.7 14.1 11-.5-.3 2.5Z"/>
-  <g stroke-linecap="round">
-    <path stroke="url(#actor-wool)" stroke-width="2.8" d="m19 32 8-7c3.7-3.5 7-.8 3.1 1.4-2.6 1.5-7.3.8-5.1-2.4l3-3.8"/>
-    <path stroke="#f27e76" stroke-width=".65" d="m20 31.8 1.4-.2m1.1-2 1.2.1m3.2-4.7 1.3 1.4m1-2.4.8 1.2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="48 1 80 80">
+  <title>咫台 · i</title>
+  <view id="night" viewBox="48 1 80 80"/>
+  <style>
+    .ink { color: #151412 }
+    #night:target ~ .ink { color: white }
+  </style>
+  <g class="ink" fill="currentColor" stroke-linecap="round" stroke-linejoin="round">
+    <path fill-rule="evenodd" d="M74 35L91 30L93 31L93 72Q93 75 101 76L101 79L75 79L75 76Q83 75 83 72L83 42Q83 37 74 38Z"/>
+    <path fill="none" stroke="currentColor" stroke-width="1.1" d="M77 35L91 31M92 39L93 69M81 78L98 79"/>
+  </g>
+  <g transform="translate(88 16) scale(0.82)">
+    <g transform="rotate(22) scale(.95 1.04)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path stroke="#900305" stroke-width="2.45" d="M-8-1C-8-6-4-9 1-8C7-8 10-3 8 3Q7 8 0 8Q-8 8-8-1ZM-6 1Q-6-7 2-6Q9-4 6 2Q5 7-1 6C-7 6-8-1-4-3C0-9 8-1 3 3Q0 7-3 3C-7 0 0-4 2-1L0 1-3 1"/>
+      <path stroke="#b70b0e" stroke-width="1.28" d="M-9 1C-10-4-6-10 1-9Q8-8 9-2C11 6 2 10-4 8C-10 6-10-2-7-6M-9 2Q-2-2-1-9M-8 5Q0 1 2-9M-7 6Q3 0 4-8M-5 7Q5 3 7-6M-2 8Q6 5 9-3M0 9Q7 8 9 1"/>
+      <path stroke="#de131a" stroke-width="0.88" d="M-9-1Q-7-9 1-9M-9 4Q-1 1 1-8M-7 6Q1 3 4-7M-4 7Q5 3 7-4M0 8Q5 7 8 1"/>
+      <path stroke="#800309" stroke-width="0.62" d="M-8-3C-2-6 5-3 8 0M-8-1Q0-4 6 4M-6 2Q-1 1 5 6M-1 8Q4 7 8 4M-5-6Q1-9 5-6"/>
+      <path stroke="#b70b0e" stroke-width="1.35" d="M-8-4C-4-9 7-5 9-1M-9-2C-4-6 6-3 8 2M-8 0Q1-3 7 5M-7 2Q-2 0 5 6"/>
+      <path stroke="#ee3934" stroke-width="0.54" d="M-7-5Q-4-7 1-6M-8-2Q-4-5 0-4M-4-2Q0-2 4 1M-8 0L-6-1M-6 2Q-4 1-2 2M-3 6L0 4M4 4Q7 1 8-1"/>
+      <path stroke="#be0b0e" stroke-width="0.65" d="M-9 3C-14-6-2-13 4-9C12-10 12 4 4 7C-5 13-12 2-6-6C-2-12 9-7 9-3M-6 7C1 14 13 3 8-4M-5-6Q-4-12 3-10M-8 2C-11-5-5-10 1-9"/>
+      <path stroke="#db1117" stroke-width="0.48" d="M-8 6Q-13 0-7-5M-5-6C-13 8 8 12 9-2M-10-1C-8-5 5-9 8-4M-4 7Q-11 0-5-7M-2 9Q9 9 10 1"/>
+    </g>
   </g>
 </svg>

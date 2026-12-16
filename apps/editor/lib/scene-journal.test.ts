@@ -1,3 +1,4 @@
+import { localAccountStorageKey } from './auth/local-account'
 import { expect, test } from 'bun:test'
 import type { SceneGraph } from '@pascal-app/editor'
 import { IDBFactory, IDBKeyRange } from 'fake-indexeddb'
@@ -47,7 +48,7 @@ test('journal v1 upgrade preserves pending edits and checkpoints before adding d
   const edited: SceneGraph = { ...base, nodes: { synthetic: { position: [1, 0, 0] } } }
   try {
     const legacy = await new Promise<IDBDatabase>((resolve, reject) => {
-      const r = indexedDB.open('diastage-scene-journal', 1)
+      const r = indexedDB.open(localAccountStorageKey('diastage-scene-journal'), 1)
       r.onupgradeneeded = () => {
         r.result.createObjectStore('heads', { keyPath: 'id' })
         r.result.createObjectStore('checkpoints')

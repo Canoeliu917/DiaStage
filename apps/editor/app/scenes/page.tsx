@@ -2,6 +2,7 @@ import { ArrowRight } from 'lucide-react'
 import { headers } from 'next/headers'
 import Image from 'next/image'
 import Link from 'next/link'
+import { Gesture } from '@/components/dia-editions/animated-marks'
 import { AccountMenu } from '@/components/account-panel'
 import { CreateSceneButton } from '@/components/save-button'
 import { StageDrawing } from '@/components/stage-entry/stage-drawing'
@@ -60,7 +61,10 @@ export default async function ScenesPage({
             <p className="dia-gallery-kicker" lang="en">
               Selected stages
             </p>
-            <h1>我的剧目</h1>
+            <h1>
+              我的剧目
+              <Gesture stamp="archive-info" />
+            </h1>
             <p>从观众席，收藏每一座正在成形的舞台。</p>
           </div>
           <CreateSceneButton />

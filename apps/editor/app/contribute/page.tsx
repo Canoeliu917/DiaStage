@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { Gesture } from '@/components/dia-editions/animated-marks'
 import { ContributeForm } from '@/components/diamotif-search/contribute-form'
 import { motifClosedBetaEnabled } from '@/lib/diamotif-search/motif-beta'
 import '@/components/diamotif-search/theatre-search.css'
@@ -29,7 +30,10 @@ export default function ContributePage() {
         </nav>
       </header>
       <article className="motif-contribute" id="contribute-form">
-        <h1>投稿资料</h1>
+        <h1>
+          投稿资料
+          <Gesture stamp="submit" />
+        </h1>
         <p>
           戏剧爱好者、导演与表演者可以在这里提交剧作线索。本页免费，不必登录。我们只征集中国大陆作者的完整原作、已核完整译本，或逐卷核完的剧作集。节选、改编和排练删改不收。提交后先进入待审，审核通过前不会出现在公开检索里。
         </p>

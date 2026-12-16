@@ -21,9 +21,11 @@ const object = (
   transform: { position: { x: 0, y: 0, z: 0 }, rotationDegrees: { x: 0, y: 0, z: 0 } },
 })
 
-test('A: category display order preserves all 22 canonical identities', () => {
+test('A: category display order preserves all 21 canonical identities', () => {
   expect(STAGE_OBJECT_CATEGORIES).toEqual(['空间围合', '台块与支撑', '门窗', '沙发', '桌', '椅凳'])
-  expect(new Set(STAGE_OBJECT_REGISTRY.map((asset) => asset.canonicalId)).size).toBe(22)
+  const ids = new Set(STAGE_OBJECT_REGISTRY.map((asset) => asset.canonicalId))
+  expect(ids.size).toBe(21)
+  expect(ids.has('SCN-FLAT-090')).toBe(false)
 })
 
 test('B/C: A → B → C and ten layers have exact contact without stored clearance', () => {

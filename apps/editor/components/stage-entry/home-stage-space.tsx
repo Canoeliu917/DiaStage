@@ -4,6 +4,7 @@ import dynamic from 'next/dynamic'
 import Link from 'next/link'
 import { useEffect, useRef, useState } from 'react'
 import type { AccountUser } from '@/components/account-panel'
+import { Gesture } from '@/components/dia-editions/animated-marks'
 import { TheatreSearchHome } from '@/components/diamotif-search/theatre-search-home'
 import { VOICE_INPUT_ENABLED } from '@/lib/remote-voice/availability'
 import type { HomeSpaceAction } from './coordinate-field'
@@ -107,7 +108,10 @@ export function HomeStageSpace({
           }}
         >
           <header>
-            <h2 id="dia-space-dialog-title">{entries[entry][0]}</h2>
+            <h2 id="dia-space-dialog-title">
+              {entries[entry][0]}
+              <Gesture stamp={entry} />
+            </h2>
             <button type="button" onClick={() => dialog.current?.close()} aria-label="关闭入口">
               关闭
             </button>

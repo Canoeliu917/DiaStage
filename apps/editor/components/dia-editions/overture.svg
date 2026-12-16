@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 252" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <title>开场前，灯下留着一封信</title>
+  <defs>
+    <pattern id="actor-wool" width="23" patternTransform="rotate(-28) scale(.68)" height="4" patternUnits="userSpaceOnUse"><image width="23" height="4" preserveAspectRatio="none" href="data:image/webp;base64,UklGRqQDAABXRUJQVlA4TJcDAAAvN0ACAE2obduGxSmrGNH/4EMVFgbStsn2+9d7rkRB2gYsyo7aNpKUPfz0vv8embP+h8e19URRLH2fYJOAApABO7Ltts297wGicw5f7r88RRMkgPduGxIjSVIkKbuqe49Jf5leC2aY256GqkxJkSRJkmTmObu/xXTyZzQdFvH34ZfTGq43rKpzs/ky3297M2uNrWq2N5K2f39R9DxqzWpxhTzova8ena2MZXKysNcnHcDQttFtfnzxVC3NvGN9cLSvJVjSJfFR453NB9v9zbIyvVudIzmzzIrNBL3ScZpGMV+nLO82v9fNLqtZnbP9DFStaWZcX45kYMRF2/n+HdmdAQRZcYYKVLIlW/aQe7xZiA67BloJy8FMstLQflSFE0xdJwsZeCO01JJx3Hk9Hdqq1LkpeAFjPTHHs0L4p8fcMtCNeZb/icVutkard23cmaaEEgI8grHazgZ9gC/VhjoYkFvLGc6LETQyau83q9UOdpYM4R4o4cSD/P+5/ng8gklbMSboIxuLeBaZGP3mwtrcySBI9sX7tuC/9C/X7bYHNhBB5VW8/+N7pta4h49OK21aaqQQEC617L2ePj5gN9tLk0RshmOeabbhTkf9m/goqzRopNIa8oFDqiln0XU85UmOns6nzrzaNltcDMa7e3+JjDiz5HJE6Y+Ux92ZG+opNUFJKEps578bJ8U5VJqx6wtZkMgO+ZRgx4X+gJ+Hv1OVQIYoUzqQBnMufz9SSNCcIdV8OYzO2Oa6GcRqnjNSgzltB1bjk+UJ3thgZIaRUCRgyUl0xj8R2cVRjK224lg4cOEq4Cq7+QsOcY4FFSHNEUQRpkGkmEOqAA5NNnW+7MMV5cM65WFf7jHJzjhki2/YYzJiJ2qaqiJSTAGxzf+in1XU0CZzxpNGiZYIQ5/jf3IMBJbwnwW4poB/FMTfpG6CQ5dNe9Aa8r/Zf6CLrjhxmWJd6EUSx1g/9hpvCDeGzFxTARLEEvhENVEfIqvIB8KNKSCHICltmRNdYaDYp7fqhhQMfzUrUYAEeQEe1HLjlNvWFoykM5CUgSpyiERThxvthixywEQmIKQkIQAWCJVyZYBW8i8FMIYIAVLalkmOIKzk1o9nKhTW1euV+BbqrUOt4mbzUm/RcX/PvYBSEyZuuBUUomr4oTpfDJZrWGqLPAkY1IoQjdCrtXBQmX9n/PPLP/fVpGQqLNnz0WH89Q2ZNe7zc4fffvMXAA=="/></pattern>
+    <path id="thread" pathLength="100" d="M283 128C303 132 295 162 299 187S351 206 388 205C404 203 396 195 393 200C387 212 411 208 434 206Q515 204 515 176V49L443 64"/>
+    <g id="chair" stroke="#100c0a">
+      <path stroke-width="1.8" d="M168 155 159 123 192 120 197 148M155 125Q146 113 162 114L192 112Q195 111 195 124M162 156Q162 149 220 151L218 157 164 159Z"/>
+      <path stroke-width="1.5" d="M166 158 159 194 156 197 158 198M173 159 168 190M215 158 222 197 228 198M210 157 214 193M164 175 218 174M170 169 212 170M185 121 188 141 194 145M160 125 166 129 173 152"/>
+      <path stroke-width=".9" d="M166 159 155 199M158 123Q152 117 163 117L195 116M168 127 174 150M164 157 201 156 214 155M193 111 199 142M168 176 219 176M217 161 225 195M217 149l7 4-5 5M206 158l5 19"/>
+      <path fill="#100c0a" stroke="none" d="M157 125Q152 117 167 119L186 120 161 124 166 143ZM195 115 199 136 196 134ZM164 155 208 154 219 152 216 160 209 158 166 160ZM213 157 222 198 222 184 218 156ZM166 158 162 185 170 158ZM147 198 181 196 169 199 213 198 206 200 154 200Z"/>
+    </g>
+    <pattern id="cross" width="4" height="13" patternUnits="userSpaceOnUse"><path stroke="#524840" opacity=".55" stroke-width=".8" d="M-1 12 5 1M2 12 8 3"/></pattern>
+  </defs>
+  <g stroke="#241f1b" stroke-width="1.05">
+    <path d="M11 223 70 164 523 164 586 222 11 223 12 229 585 228 586 222" fill-rule="evenodd"/>
+    <path fill="url(#cross)" d="m12 223 573-1v6l-572 2Z"/>
+    <path d="m11 222 3-201 58 28 108-1M70 166l2-118M394 48h132l57-29 3 203M526 46l-1 118" opacity=".62"/>
+    <path d="M13 45 15 15M9 19l66 30 31 1M14 86l-4 144m57-63 4-123m500-17 19-10m-7 1 2 106M9 227l24-26m-9 29 416-2M421 223l172-2M388 164l81 1M305 227l273 3" opacity=".43"/>
+    <path d="M17 22h154m285 0h125M62 202h71m274 2h130M105 200l-19 22m62-13-9 14m393-4-33-33M60 174l101 1M145 234h401" opacity=".29"/>
+  </g>
+  <path d="M49 159l42-3-8 2 17 1-53 2ZM424 192l90-6 17 3-68 3-11 2Z" fill="#352b26"/>
+  <path d="M440 189 441 60 519 44 518 190H512L513 52 447 65 445 188Z" stroke="#26201f" stroke-width="1.25"/>
+  <path d="m437 191 2-133 82-16-1 83m-72-54-2 99m66-114-58 11M517 40l.5 83m-34-71-46 8" stroke="#352d28" opacity=".5"/>
+  <g stroke="#0c0a09">
+    <path stroke-width="1.85" d="M268 0 267.5 46"/>
+    <path fill="#0c0a09" d="M264 42h7l1 5Q291 50 301 73C301 78 238 78 235 73Q243 52 264 47ZM238 73Q264 78 298 73C290 70 248 70 238 73Z" fill-rule="evenodd"/>
+    <path stroke="#fcfaf6" stroke-width="1.55" d="m269 64 4 .5m-7-18 2-.1"/>
+    <path d="M265 72q4 6 7 0"/>
+    <use href="#chair"/>
+    <use href="#chair" transform="translate(536 0) scale(-1 1)"/>
+    <path stroke-width="1.5" d="M213 131Q208 123 254 125M280 124Q331 125 322 132 319 137 221 135L214 134ZM209 131Q229 134 281 132M282 133 325 130M212 120v13m115-22-1 23M261 140 264 185"/>
+    <path fill="#0c0a09" d="M214 135 323 133 316 139 281 139 273 146 272 187 278 193 295 198 300 199Q275 205 237 200L257 193 263 188 264 149 257 139 221 138ZM263 199 275 199 267 196Z" fill-rule="evenodd"/>
+    <path stroke-width="1.2" d="M262 145 265 189 259 194 246 197M277 195l20 4-50 2M142 199 256 201M302 199h95M219 191l40 1M276 191h40M174 204l61 1m72-1 68-1"/>
+  </g>
+  <g transform="rotate(-5 268 122)" stroke="url(#actor-wool) #b70b0e">
+    <path d="M253 114 283 113 284 129 253 130Z" fill="#fcfaf6" stroke-width="2.1"/>
+    <path d="m254 115 14 10 14-11m-28 14 8-7m13 0 8 7" stroke-width="1.55"/>
+  </g>
+  <use href="#thread" stroke="#900305" stroke-width="3.6"/>
+  <use href="#thread" stroke="url(#actor-wool) #e01920" stroke-width="2.5"/>
+  <use href="#thread" stroke="#7e111b" stroke-width="2.3" stroke-dasharray=".04 .68" opacity=".48"/>
+  <use href="#thread" class="light" stroke="#ffb6a1" stroke-width="1.5" stroke-dasharray="4 101" opacity="0"/>
+  <path d="M515 50c-12-6 2-11 0-1-4 8 12 2 1 1" stroke="#b70b0e" stroke-width="2.5"/>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .light { animation: travel 2.6s ease-in-out infinite; }
+      @keyframes travel { from {stroke-dashoffset:5} 15%,70% {opacity:.85} to {stroke-dashoffset:-100} }
+    }
+  </style>
+</svg>

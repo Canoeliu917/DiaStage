@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { Gesture } from '@/components/dia-editions/animated-marks'
 import { motifClosedBetaEnabled } from '@/lib/diamotif-search/motif-beta'
 import '@/components/diamotif-search/theatre-search.css'
 
@@ -31,7 +32,10 @@ export default async function ContributeSuccessPage({
         </nav>
       </header>
       <article className="motif-contribute">
-        <h1>已收到，正在等待审核</h1>
+        <h1>
+          已收到，正在等待审核
+          <Gesture stamp="received" />
+        </h1>
         <p>
           {shown
             ? `这条资料已记入待审队列，编号 ${shown}。`

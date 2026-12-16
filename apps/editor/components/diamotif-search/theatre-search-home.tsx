@@ -7,7 +7,6 @@ import {
   ChevronDown,
   ChevronUp,
   Globe,
-  LoaderCircle,
   MessageCircle,
   Search,
   X,
@@ -15,8 +14,11 @@ import {
 import Link from 'next/link'
 import { useCallback, useEffect, useId, useLayoutEffect, useRef, useState } from 'react'
 import { AccountMenu, type AccountUser } from '@/components/account-panel'
-import { EditionPicker, EditionScene } from '@/components/dia-editions'
+import { EditionScene, Rehearsal, ResultMark } from '@/components/dia-editions'
+import { Gesture } from '@/components/dia-editions/animated-marks'
+import { Signature, signatureEvents, ThreadInk } from '@/components/dia-editions/signature'
 import { searchLocation } from '@/components/dia-editions/settings'
+import { PaperThread } from '@/components/paper-thread'
 import { DIASTAGE_BRAND } from '@/lib/brand'
 import {
   AI_INVOLVEMENT_LABELS,
@@ -82,6 +84,7 @@ export function TheatreSearchHome({
   const [busy, setBusy] = useState<'search' | 'ai' | 'web' | null>(null)
   const [error, setError] = useState('')
   const [expanded, setExpanded] = useState(false)
+  const [blackout, setBlackout] = useState(false)
   const [showSearchHint, setShowSearchHint] = useState(false)
   const [expandedCategoryGroup, setExpandedCategoryGroup] = useState<string | null>(null)
   const [categoryTrack, setCategoryTrack] = useState<{
@@ -139,11 +142,7 @@ export function TheatreSearchHome({
           ? { ...previous, answer: null, notice: null }
           : null,
       )
-      const params = new URLSearchParams()
-      if (text.trim()) params.set('q', text.trim())
-      if (nextCategory !== 'all') params.set('category', nextCategory)
-      if (nextTopic !== 'all') params.set('topic', nextTopic)
-      window.history.replaceState(null, '', searchLocation(window.location.search, params))
+      window.history.replaceState(null, '', searchLocation(text, nextCategory, nextTopic))
       try {
         const result = await fetch('/api/diamotif/search', {
           method: 'POST',
@@ -258,7 +257,7 @@ export function TheatreSearchHome({
     setExpanded(false)
     setShowSearchHint(false)
     setExpandedCategoryGroup(null)
-    window.history.replaceState(null, '', searchLocation(window.location.search))
+    window.history.replaceState(null, '', searchLocation())
     input.current?.focus()
   }
 
@@ -295,15 +294,15 @@ export function TheatreSearchHome({
         跳到检索
       </a>
 
-      <div className="motif-search-front" data-expanded={expanded}>
+      <div className="motif-search-front" data-expanded={expanded} data-blackout={!expanded && blackout}>
+        <ThreadInk />
         <header className="motif-header">
           <div className="motif-brand-lockup">
-            <Link href="/" className="motif-small-brand" aria-label="咫台 DiaStage 首页">
-              DiaStage<span>咫台</span>
+            <Link href="/" className="motif-small-brand dia-signature" {...signatureEvents} aria-label="咫台 DiaStage 首页">
+              <Signature />
             </Link>
             {showBeta ? <span className="motif-beta-badge">内测</span> : null}
           </div>
-          <EditionPicker />
           <nav aria-label="账号与舞台">
             <Link href="/roles" prefetch={false}>
               人物关系
@@ -317,21 +316,20 @@ export function TheatreSearchHome({
           </nav>
         </header>
 
-        {!expanded && (
-          <EditionScene
-            pick={chooseCategory}
-            cue={(term) => {
-              setQuery(term)
-              input.current?.focus()
-            }}
-          />
-        )}
+        {!expanded && <PaperThread />}
+        {!expanded && <EditionScene pick={chooseCategory} />}
 
         <section className="motif-search-area" data-expanded={expanded} aria-label="戏剧艺术检索">
           <div className="motif-search-heading">
+            {!expanded && (
+              <button type="button" className="dia-house-switch" aria-pressed={blackout}
+                aria-label="切换舞台明暗与剧情" title={blackout ? '开灯，回到传声一幕' : '关灯，切到回声一幕'}
+                onClick={() => setBlackout(!blackout)} />
+            )}
             <h1>
-              <span lang="zh-CN">咫台</span>
-              <span>DiaStage</span>
+              <button type="button" className="dia-signature" aria-label="咫台 DiaStage，重播标志动画" {...signatureEvents}>
+                <Signature />
+              </button>
             </h1>
           </div>
 
@@ -371,7 +369,7 @@ export function TheatreSearchHome({
                 aria-label="智能搜索戏剧资料"
               >
                 {busy !== null ? (
-                  <LoaderCircle className="motif-loading" size={18} aria-hidden="true" />
+                  <span className="dia-wait-mark" aria-hidden="true" />
                 ) : (
                   <span className="motif-thread-arrow" aria-hidden="true" />
                 )}
@@ -386,6 +384,7 @@ export function TheatreSearchHome({
             href="#motif-browse-tools"
             aria-label="浏览检索分类和舞台工具"
           >
+            <span>检索分类与舞台工具</span>
             <ArrowDown size={16} aria-hidden="true" />
           </a>
         )}
@@ -405,7 +404,7 @@ export function TheatreSearchHome({
             onClick={() => searchWithAi(true)}
           >
             {busy === 'web' ? (
-              <LoaderCircle className="motif-loading" size={14} aria-hidden="true" />
+              <span className="dia-wait-mark" aria-hidden="true" />
             ) : (
               <Globe size={14} aria-hidden="true" />
             )}
@@ -420,7 +419,7 @@ export function TheatreSearchHome({
             onClick={() => searchWithAi()}
           >
             {busy === 'ai' ? (
-              <LoaderCircle className="motif-loading" size={14} aria-hidden="true" />
+              <span className="dia-wait-mark" aria-hidden="true" />
             ) : (
               <MessageCircle size={14} aria-hidden="true" />
             )}
@@ -556,26 +555,33 @@ export function TheatreSearchHome({
             <button
               type="button"
               className="motif-stage-entry"
-              data-thread-anchor="stage-0"
               onClick={openScript}
             >
               <span className="motif-stage-index">01</span>
-              <strong>从剧本起台</strong>
+              <strong>
+                从剧本起台
+                <Gesture stamp="script" />
+              </strong>
               <span>导入 PDF / Word，梳理空间与大型布景</span>
             </button>
-            <Link href="/photo-stage" className="motif-stage-entry" data-thread-anchor="stage-1">
+            <Link href="/photo-stage" className="motif-stage-entry">
               <span className="motif-stage-index">02</span>
-              <strong>照片复原舞台</strong>
+              <strong>
+                照片复原舞台
+                <Gesture stamp="photo" />
+              </strong>
               <span>上传演出剧照，估算还原可编辑场景</span>
             </Link>
             <button
               type="button"
               className="motif-stage-entry"
-              data-thread-anchor="stage-2"
               onClick={openStage}
             >
               <span className="motif-stage-index">03</span>
-              <strong>空白舞台推演</strong>
+              <strong>
+                空白舞台推演
+                <Gesture stamp="manual" />
+              </strong>
               <span>按真实场地尺寸，进入三维排练工作台</span>
             </button>
           </div>
@@ -608,6 +614,7 @@ export function TheatreSearchHome({
           hidden={!expanded}
         >
           <div className="motif-result-toolbar">
+            <ResultMark category={category} />
             <p role="status">
               {busy === 'web'
                 ? '正在联网查找戏剧来源…'
@@ -622,6 +629,7 @@ export function TheatreSearchHome({
                       : '检索结果'}
             </p>
           </div>
+          {busy && !response && <div className="dia-loading-plate" aria-hidden="true" />}
           {error && (
             <p className="motif-notice" role="alert">
               {error}
@@ -797,14 +805,18 @@ export function TheatreSearchHome({
         </section>
       )}
 
-      <footer className="motif-footer">
+      <footer className="motif-footer" data-blackout={!expanded && blackout}>
+        {!expanded && <Rehearsal blackout={blackout} onToggle={() => setBlackout(!blackout)} />}
         <dl id="motif-brand-title" className="motif-footer-terms" aria-label="Dia 的四个名词">
-          {DIASTAGE_BRAND.capabilities.map(([name, description]) => (
-            <div key={name}>
-              <dt>{name}</dt>
-              <dd>{description}</dd>
-            </div>
-          ))}
+          {DIASTAGE_BRAND.capabilities.map(([name, description]) => {
+            const [english, chinese] = name.split(' · ')
+            return (
+              <div key={name}>
+                <dt>{english}<span> · </span>{chinese}</dt>
+                <dd>{description}</dd>
+              </div>
+            )
+          })}
         </dl>
         <details className="motif-intake-policy">
           <summary>Dia 收录准则</summary>

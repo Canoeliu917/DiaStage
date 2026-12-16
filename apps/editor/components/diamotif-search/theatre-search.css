@@ -1,7 +1,7 @@
 html:has(.motif-home) { overflow-y: auto; }
 .motif-home { min-height: 100dvh; background: var(--dia-surface); color: var(--dia-text); font-family: var(--dia-font-ui); font-size: 14px; line-height: 1.6; color-scheme: light; caret-color: var(--dia-thread); }
 .motif-home-space { min-height: 100dvh; display: flex; flex-direction: column; }
-.motif-home ::selection { background: var(--dia-thread); color: var(--dia-surface); }
+.motif-home ::selection { background: #dedede; color: #111; }
 .motif-home :is(button,input) { font: inherit; }
 .motif-home button { cursor: pointer; }
 .motif-home button:disabled { cursor: wait; opacity: .55; }
@@ -53,8 +53,8 @@ html:has(.motif-home) { overflow-y: auto; }
   .motif-search-area[data-expanded=true] .motif-search-heading::before, .motif-search-area[data-expanded=true] .motif-search-heading::after { bottom: 18px; height: 30px; }
 }
 .motif-search-heading h1 { margin: 0; display: flex; align-items: baseline; justify-content: center; gap: 22px; font-weight: 500; line-height: 1.25; }
-.motif-search-heading h1 > span:first-child { font-size: clamp(50px, 6vw, 76px); letter-spacing: .07em; }
-.motif-search-heading h1 > span:last-child { font-size: clamp(36px, 4.8vw, 62px); letter-spacing: -.035em; }
+.motif-search-heading h1 .dia-signature > span:first-child { font-size: clamp(50px, 6vw, 76px); letter-spacing: .07em; }
+.motif-search-heading h1 .dia-signature > span:last-child { font-size: clamp(36px, 4.8vw, 62px); letter-spacing: -.035em; }
 .motif-search-heading > p { margin: 12px 0 0; color: var(--dia-muted); font-size: 14px; }
 .motif-search-form { width: 100%; }
 .motif-search-field { position: relative; min-height: 64px; border: 1px solid transparent; padding: 7px 8px 7px 22px; display: flex; align-items: center; gap: 14px; background: var(--dia-surface); }
@@ -64,11 +64,6 @@ html:has(.motif-home) { overflow-y: auto; }
   content: ''; position: absolute; pointer-events: none; height: 4px;
   background: var(--dia-thread) var(--dia-thread-texture) center / 26px 100% repeat-x;
   border-radius: 70% 30% 57% 40%; box-shadow: 0 1px 1px #241c181c;
-}
-.motif-search-field::after {
-  content: ''; position: absolute; pointer-events: none;
-  left: 3%; right: 3%; bottom: -8px; height: 19px;
-  background: var(--dia-woven-strand); mask: var(--dia-strand-mask);
 }
 .motif-search-field > svg { color: var(--dia-muted); flex-shrink: 0; }
 .motif-search-field input { width: 100%; min-width: 0; padding: 6px 0; border: 0; background: transparent; color: var(--dia-text); font-size: 16px; outline: none; }
@@ -102,8 +97,8 @@ html:has(.motif-home) { overflow-y: auto; }
 .motif-results-toggle { display: inline-flex; align-items: center; gap: 6px; min-height: 32px; margin-top: 10px; font-size: 12px; color: var(--dia-muted); text-decoration: underline; }
 .motif-search-area[data-expanded=true] { margin-top: 24px; margin-bottom: 24px; }
 .motif-search-area[data-expanded=true] .motif-search-heading { margin-bottom: 20px; }
-.motif-search-area[data-expanded=true] .motif-search-heading h1 > span:first-child { font-size: min(36px, 8.5vw); }
-.motif-search-area[data-expanded=true] .motif-search-heading h1 > span:last-child { font-size: min(31px, 7vw); }
+.motif-search-area[data-expanded=true] .motif-search-heading h1 .dia-signature > span:first-child { font-size: min(36px, 8.5vw); }
+.motif-search-area[data-expanded=true] .motif-search-heading h1 .dia-signature > span:last-child { font-size: min(31px, 7vw); }
 .motif-search-area[data-expanded=true] .motif-search-heading > p { margin-top: 8px; font-size: 12px; }
 .motif-results { width: min(800px, calc(100% - 48px)); margin: 0 auto 48px; }
 .motif-result-toolbar { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--dia-divider); padding-bottom: 12px; margin-bottom: 24px; gap: 16px; }
@@ -351,7 +346,7 @@ html[data-stage-theme] .motif-home .motif-search-actions button:hover svg {
   color: var(--dia-thread);
 }
 
-/* 5. 分类导航与同源 5 层绒毛滑轨（下拉菜单抬升至前景红线之上） */
+/* 5. 分类导航 */
 html[data-stage-theme] .motif-home .motif-categories {
   position: relative;
   gap: 6px 24px;
@@ -376,7 +371,7 @@ html[data-stage-theme] .motif-home .motif-subcategories {
   box-shadow: 0 12px 26px -12px rgba(36, 35, 34, 0.18);
 }
 
-/* 6. 后区“舞台建构三入口带”：不透明白卡纸景片，真实遮挡穿行其后的红线 */
+/* 6. 舞台搭建入口 */
 .motif-stage-ribbon {
   position: relative;
   z-index: 2;
@@ -473,6 +468,6 @@ html[data-stage-theme] .motif-home .motif-stage-entry:is(:hover, :focus-visible)
     width: clamp(48px, 16vw, 62px);
   }
   .motif-search-front[data-expanded="false"] h1 { white-space: nowrap; }
-  .motif-search-front[data-expanded="false"] h1 > span:first-child { font-size: clamp(39px, 12.4vw, 52px); }
-  .motif-search-front[data-expanded="false"] h1 > span:last-child { font-size: clamp(28px, 8.9vw, 36px); }
+  .motif-search-front[data-expanded="false"] h1 .dia-signature > span:first-child { font-size: clamp(39px, 12.4vw, 52px); }
+  .motif-search-front[data-expanded="false"] h1 .dia-signature > span:last-child { font-size: clamp(28px, 8.9vw, 36px); }
 }

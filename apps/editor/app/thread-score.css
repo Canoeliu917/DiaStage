@@ -1,85 +1,22 @@
 :root {
-  --dia-wool-edge: #861827;
-  --dia-wool-core: #c52136;
-  --dia-wool-light: #ed6570;
-  --dia-fork: url('/visual/ink-stage/thread-notation.svg#fork');
-  --dia-hang: url('/visual/ink-stage/thread-notation.svg#hang');
-  --dia-axes: url('/visual/ink-stage/thread-notation.svg#axes');
+  --dia-wool-edge: #900305;
+  --dia-wool-light: #e01920;
 }
-
-html[data-stage-theme="night"] .diastage-viewer-column {
-  --dia-wool-edge: #9b1628;
-  --dia-wool-core: #e63946;
-  --dia-wool-light: #ff7b86;
-}
-
-/* 建立独立堆叠上下文，确保 BG (z:0) < 纸本景片 (z:2–3) < FG (z:6) 精准穿插 */
-:where(.motif-home-space, .motif-home, .studio-workspace, .dia-scene-gallery, .photo-stage-page,
-    .dia-account-page, .ds-document, .remote-voice-page) {
-  position: relative;
-  isolation: isolate;
-}
-
 .dia-paper-thread {
   position: absolute;
   inset: 0;
+  z-index: 3;
   width: 100%;
   height: 100%;
   overflow: hidden;
   pointer-events: none;
   user-select: none;
 }
-
-/* 远景红绒线：轻微大气景深虚焦，退入标题、线稿人物与纸片背后 */
-.dia-paper-thread--bg {
-  z-index: 0;
-  opacity: 0.8;
-  filter: blur(0.25px);
-}
-
-/* 近景红绒线：高锐度毛绒质感，悬空浮于景片上方 */
-.dia-paper-thread--fg {
-  z-index: 6;
-  filter: drop-shadow(0 .7px .5px rgba(36, 35, 34, .08));
-}
-
-.dia-account-page > .dia-paper-thread { grid-column: auto; }
-/* Once the measured strand reaches these edges it replaces their small standalone ends. */
-:is(.motif-home-space, .motif-home, .studio-workspace, .dia-scene-gallery, .photo-stage-page,
-    .dia-account-page, .ds-document, .remote-voice-page):has(> .dia-paper-thread)
-  :is(.motif-header, .motif-search-field, .motif-footer, .motif-answer, .studio-navigation,
-    .stage-library-heading, .stage-overview-mini, .ds-library-count, .photo-stage-header,
-    .dia-account-card, .motif-contribute, .ds-document header, .remote-voice-card > header,
-    .motif-source-detail summary, .photo-stage-number, .ds-scene-open, .stage-object > legend,
-    .stage-plan-evidence, .motif-intake-policy summary)::after { content: none; }
-
+.dia-thread-cue { stroke: var(--dia-wool-light); opacity: 0; }
+.motif-search-front:has(.motif-search-field:focus-within) .dia-thread-cue { opacity: .45; }
 .motif-home-space .motif-categories { position: relative; z-index: 2; }
-.motif-home .motif-subcategories {
-  background-image: var(--dia-thread-texture);
-  background-size: 2px 12px; background-position: right 4px top; background-repeat: repeat-y;
-}
-.motif-home .motif-subcategories button { position: relative; }
-.motif-home .motif-subcategories button { padding-inline-end: 25px; }
-.motif-subcategories button::after {
-  content: ''; position: absolute; top: 0; bottom: 0; right: 3px; width: 13px;
-  pointer-events: none;
-  background: var(--dia-woven-strand); mask: var(--dia-fork) right center / 100% 60% no-repeat;
-  opacity: .52;
-}
-.motif-subcategories button:is(:hover, :focus-visible, [aria-pressed=true])::after { opacity: 1; }
-.motif-home .motif-source-detail ul { border-inline-start: 1px solid var(--dia-thread); }
-.motif-home .motif-source-detail li::before {
-  top: .75em; height: 10px; width: 11px; border: 0; pointer-events: none;
-  background: var(--dia-woven-strand); mask: var(--dia-fork) center / 100% 100% no-repeat;
-}
-/* Keep a form's thread inside its own sheet when it is in the browser's top layer. */
-.stage-entry-dialog::before {
-  content: ''; position: absolute; inset: 1px; pointer-events: none;
-  background: var(--dia-woven-strand); mask: url('/visual/ink-stage/thread-notation.svg#binding') center / 100% 100% no-repeat;
-}
-.photo-stage-page .photo-stage-upload::after, .stage-entry-dialog .stage-script-dropzone::after {
-  mask: var(--dia-hang) center / 100% 100% no-repeat; width: 50px; height: 23px;
-}
+.motif-home .motif-subcategories button[aria-pressed=true] { color: var(--dia-thread); }
+
 /* One pen for rules and frames, keeping the existing widths and state indicators. */
 html[data-stage-theme] :is(.motif-footer, .motif-result-toolbar,
     .motif-resource, .motif-answer, .motif-stage-follow, .motif-intake-policy, .ds-library-heading,
@@ -97,28 +34,8 @@ html[data-stage-theme] :is(.motif-home .motif-submit, .motif-header .motif-stage
 }
 html[data-stage-theme] .motif-search-field .motif-submit { box-shadow: none; }
 html[data-stage-theme] .motif-resource[data-status="web-candidate"] { border-image: none; }
-.photo-stage-page .photo-stage-empty { position: relative; }
-.photo-stage-empty::before {
-  content: ''; position: absolute; top: 1px; right: 8%; width: min(24%, 124px); height: 37px;
-  pointer-events: none; background: var(--dia-woven-strand); mask: var(--dia-hang) center / 100% 100% no-repeat;
-}
-.dia-scene-gallery .ds-scene-image { position: relative; }
-.dia-scene-gallery .ds-scene-image::after {
-  content: ''; position: absolute; pointer-events: none; bottom: 0; right: 0;
-  width: min(22%, 100px); height: 21px; background: var(--dia-woven-strand);
-  mask: var(--dia-axes) center / 100% 100% no-repeat; transform-origin: right bottom;
-}
-@media (prefers-reduced-motion: no-preference) {
-  .ds-scene-image::after, .photo-stage-upload::after { transition: transform 280ms ease-out; }
-  .ds-scene-entry:is(:hover, :focus-visible) .ds-scene-image::after { transform: scaleX(1.13); }
-  .photo-stage-upload:is(:hover, :focus-within)::after { transform: translateY(2px); }
-}
 @media (forced-colors: active) {
-  .dia-paper-thread, .stage-entry-dialog::before,
-  .motif-subcategories button::after,
-  .ds-scene-image::after,
-  .photo-stage-empty::before { display: none; }
-  .motif-home .motif-source-detail ul { border-inline-start-color: CanvasText; }
+  .dia-paper-thread { display: none; }
   html[data-stage-theme] :is(.motif-home, .dia-scene-gallery, .photo-stage-page, .studio-workspace,
     .stage-entry-dialog, .dia-account-page, .ds-document, .remote-voice-page) :is(button, a, input, select, textarea, header, section, fieldset, td, th, figure) {
     border-image: none;

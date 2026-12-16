@@ -14,6 +14,8 @@ Public, open-source home of `@pascal-app/{core,viewer,editor,mcp}` and the stand
 
 ## Where to look
 
+- **DiaStage 线稿** — 制作或修改场景、人物、图标和界面线条前，先查看[唯一标准草图](docs/dia-sketch-master.jpg)及[用笔与验收规则](docs/dia-ink-yarn-web-language.md)。所有新稿沿用原图笔触，禁止另创画风。
+
 - **Architecture rules** — `wiki/architecture/` (read on demand; index in `wiki/architecture/README.md`).
 - **Skills (ready workflows)** — `.agents/skills/<name>/SKILL.md`. Same content is reachable as `.claude/skills/`, `.cursor/skills/`, `.codex/skills/` (symlinks to `.agents/skills/`).
 - **Repo orientation for humans** — `README.md`, `SETUP.md`, `CONTRIBUTING.md`.

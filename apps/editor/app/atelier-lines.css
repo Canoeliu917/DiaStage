@@ -4,8 +4,7 @@ html[data-stage-theme] .motif-home .motif-stage-ribbon > .motif-stage-entry {
   grid-template-rows: auto 1fr;
   align-items: center;
   gap: 8px 10px;
-  /* The foreground yarn crosses at 18–22px from the card's top. */
-  padding: 30px 16px 14px;
+  padding: 16px;
   border-radius: 0;
   box-shadow: none;
 }

@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { Gesture } from '@/components/dia-editions/animated-marks'
 import { StudioWordmark } from '@/components/studio-wordmark'
 
 export const metadata: Metadata = {
@@ -31,7 +32,10 @@ export default function PrivacyPage() {
 
       <main className="container mx-auto max-w-3xl px-6 py-12">
         <article className="prose prose-neutral dark:prose-invert max-w-none">
-          <h1 className="mb-2 font-bold text-3xl">隐私说明（内测版）</h1>
+          <h1 className="mb-2 font-bold text-3xl">
+            隐私说明（内测版）
+            <Gesture stamp="privacy" />
+          </h1>
           <p className="mb-8 text-muted-foreground text-sm">
             更新于 2026 年 10 月 26 日。本页说明 DiaStage 当前内测版本的数据处理方式。
           </p>
