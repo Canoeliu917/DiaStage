@@ -97,18 +97,18 @@
   background: var(--dia-surface);
 }
 
-.figure img {
-  display: block;
-  width: 100%;
-  height: auto;
+.figure figcaption {
+  margin: 6px 0 10px;
+  min-height: 3.2em;
+  color: var(--dia-muted);
+  font-size: 14px;
 }
 
-.figure figcaption {
-  position: absolute;
-  left: 0;
-  top: 0;
-  color: var(--dia-muted);
-  font-size: 12px;
+.figure b { color: var(--dia-thread); font: 15px var(--dia-font-notation); }
+.views { display: flex; flex-wrap: wrap; gap: 4px 15px; }
+.views button { font-size: 13px; }
+.views button[aria-pressed="true"] {
+  background: var(--dia-pencil-rule) center bottom / 100% 2px no-repeat;
 }
 
 .bridge {

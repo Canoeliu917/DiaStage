@@ -2,33 +2,26 @@
 
 import { ArrowLeftRight, ChevronDown, PencilLine, RefreshCw, Shuffle } from 'lucide-react'
 import { useEffect, useState } from 'react'
+import { type Dimension, dimensions } from './dimensions'
+import cues from './pose-cues.json'
 import { Duet } from './duet'
 import styles from './training.module.css'
 import deck from './training-deck.json'
 
-const dimensions = [
-  ['event', '剧本事件'],
-  ['space', '限定时空'],
-  ['goal', '主角任务'],
-  ['opponent', '对手关系'],
-  ['practice', '表演练习'],
-  ['emotion', '情绪练习'],
-] as const
 const phases = [
   ['text', '读牌'],
   ['require', '上台要求'],
   ['review', '复盘观察'],
 ] as const
 const families: Record<string, string> = {
-  A: '失物认领',
-  B: '临时换位',
-  C: '共同交付',
+  A: '物件出了错',
+  B: '临时变动',
+  C: '意外失控',
   D: '误会核实',
   E: '临别挽留',
   F: '失误补救',
   G: '机会分配',
 }
-type Dimension = keyof typeof deck
 type Card = (typeof deck.emotion)[number] & { family?: string }
 type Hand = Record<Dimension, Card>
 const pools: Record<Dimension, Card[]> = deck
@@ -56,10 +49,11 @@ function parseHand(value?: string | null, previous?: Hand) {
 
 const sample = parseHand('E01,S01,G01,R01,P12,M10')!
 
-function remember(hand: Hand) {
+function remember(hand: Hand, dimension: Dimension) {
   const ids = dimensions.map(([key]) => hand[key].id).join(',')
   const url = new URL(window.location.href)
-  if (url.searchParams.get('hand') !== ids) {
+  if (url.searchParams.get('hand') !== ids || (url.searchParams.get('dimension') ?? 'event') !== dimension) {
+    url.searchParams.set('dimension', dimension)
     url.searchParams.set('hand', ids)
     window.history.replaceState(null, '', url)
   }
@@ -75,13 +69,22 @@ function pick<T>(pool: T[]) {
   return pool[Math.floor(Math.random() * pool.length)]!
 }
 
-export function Training({ initialHand }: { initialHand?: string }) {
+export function Training({
+  initialHand,
+  initialDimension,
+}: {
+  initialHand?: string
+  initialDimension: Dimension
+}) {
+  const [visible, setVisible] = useState(initialDimension)
   const [hand, setHand] = useState(() => parseHand(initialHand, sample) ?? sample)
   const [phase, setPhase] = useState<(typeof phases)[number][0]>('text')
   const [actors, setActors] = useState(['', ''])
   const [swapped, setSwapped] = useState(false)
   const [notice, setNotice] = useState('')
   const { event, goal, opponent } = hand
+  const pose = hand[visible]
+  const cue = cues[pose.id as keyof typeof cues]
 
   useEffect(() => {
     let saved: Hand | undefined
@@ -93,14 +96,21 @@ export function Training({ initialHand }: { initialHand?: string }) {
     const requested = initialHand || new URLSearchParams(window.location.search).get('hand')
     const next = requested ? parseHand(requested, saved ?? sample) : (saved ?? sample)
     if (!next) setNotice('手牌编号或情境组不匹配，已打开示范局。')
+    setVisible(initialDimension)
     setHand(next ?? sample)
-    remember(next ?? sample)
-  }, [initialHand])
+    remember(next ?? sample, initialDimension)
+  }, [initialHand, initialDimension])
 
-  function deal(next: Hand, message: string) {
+  function show(key: Dimension) {
+    setVisible(key)
+    remember(hand, key)
+  }
+
+  function deal(next: Hand, message: string, key: Dimension = visible) {
+    setVisible(key)
     setHand(next)
     setNotice(message)
-    remember(next)
+    remember(next, key)
   }
 
   function draw() {
@@ -119,7 +129,7 @@ export function Training({ initialHand }: { initialHand?: string }) {
       ? available.find((item) => item.id === id)
       : pick(available.filter((item) => item.id !== hand[key].id))
     if (!card) return
-    deal({ ...hand, [key]: card }, `${label}已换为「${card.title}」。`)
+    deal({ ...hand, [key]: card }, `${label}已换为「${card.title}」。`, key)
   }
 
   return (
@@ -142,8 +152,22 @@ export function Training({ initialHand }: { initialHand?: string }) {
       <div className={styles.columns}>
         <div>
           <figure className={styles.figure}>
-            <Duet id={event.id} alt={`${event.title}的双人动作参考，左为主角，右为对手`} />
-            <figcaption>{event.id}　动作参考</figcaption>
+            <Duet id={pose.id} alt={cue} />
+            <figcaption aria-live="polite">
+              {cue}
+            </figcaption>
+            <div className={styles.views} role="group" aria-label="动作参考">
+              {dimensions.map(([key, label]) => (
+                <button
+                  key={key}
+                  type="button"
+                  aria-pressed={key === visible}
+                  onClick={() => show(key)}
+                >
+                  {label}
+                </button>
+              ))}
+            </div>
           </figure>
           <div className={styles.bridge}>
             <button
@@ -202,6 +226,7 @@ export function Training({ initialHand }: { initialHand?: string }) {
               ))}
             </div>
           </div>
+          <p>沿用事件卡的情境和道具，再借用其他卡的动作、目标和关系。</p>
           <ol>
             {dimensions.map(([key, label]) => (
               <li key={key} data-card={hand[key].id}>

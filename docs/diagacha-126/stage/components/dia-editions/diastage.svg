@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="106" viewBox="0 0 412 106">
+  <title>DiaStage</title>
+  <view id="night" viewBox="0 0 412 106"/>
+  <style>
+    .ink { color: #151412 }
+    #night:target ~ .ink { color: white }
+  </style>
+  <g class="ink" fill="currentColor" stroke-linecap="round" stroke-linejoin="round">
+    <path fill-rule="evenodd" d="M3 11Q11 11 31 10C55 9 68 21 67 44C67 66 51 79 30 79L3 79L3 76Q12 75 12 72L12 19Q12 15 3 14ZM22 15L22 74C43 79 56 66 56 44C56 21 45 12 22 15Z"/>
+    <path fill="none" stroke="currentColor" stroke-width="1" d="M7 12L31 10M13 23L11 65M49 17C61 23 61 61 46 70M17 78L36 79"/>
+    <path fill-rule="evenodd" d="M74 35L91 30L93 31L93 72Q93 75 101 76L101 79L75 79L75 76Q83 75 83 72L83 42Q83 37 74 38Z"/>
+    <path fill="none" stroke="currentColor" stroke-width="1.1" d="M77 35L91 31M92 39L93 69M81 78L98 79"/>
+    <path fill-rule="evenodd" d="M109 39C117 29 139 26 145 39Q148 43 147 52L147 70Q147 76 154 73L155 75C151 81 140 83 138 74C129 83 109 84 108 70C106 59 118 55 138 50L138 45C137 33 126 31 119 37L114 46L110 44ZM138 54C119 58 115 63 119 72Q124 80 138 70Z"/>
+    <path fill="none" stroke="currentColor" stroke-width="0.95" d="M112 40Q119 29 136 32M146 46L147 67M110 71C113 81 127 81 134 75M118 58L133 54"/>
+    <path fill-rule="evenodd" d="M209 10L211 28L208 29C203 12 191 9 180 14C169 19 169 30 181 35L201 44C224 55 215 82 187 81C175 80 170 78 164 76L162 58L165 57C170 74 181 79 194 76C207 73 210 60 196 54L176 45C156 36 163 9 188 9Q196 8 205 12Z"/>
+    <path fill="none" stroke="currentColor" stroke-width="1.1" d="M165 33Q161 15 184 9M177 43Q189 49 200 54M205 47Q220 62 205 74M164 60L165 72"/>
+    <path fill-rule="evenodd" d="M221 34Q231 30 235 17L239 16L239 32L254 31L253 36L239 37L239 65C239 76 244 78 254 71L256 74C247 84 229 83 229 67L229 37L220 37Z"/>
+    <path fill="none" stroke="currentColor" stroke-width="1.02" d="M226 32L248 33M230 43L228 63M231 72Q236 82 247 78"/>
+    <g transform="translate(151 0) scale(1)">
+    <path fill-rule="evenodd" d="M109 39C117 29 139 26 145 39Q148 43 147 52L147 70Q147 76 154 73L155 75C151 81 140 83 138 74C129 83 109 84 108 70C106 59 118 55 138 50L138 45C137 33 126 31 119 37L114 46L110 44ZM138 54C119 58 115 63 119 72Q124 80 138 70Z"/>
+    <path fill="none" stroke="currentColor" stroke-width="0.95" d="M112 40Q119 29 136 32M146 46L147 67M110 71C113 81 127 81 134 75M118 58L133 54"/>
+  </g>
+    <path fill-rule="evenodd" d="M347 35Q354 32 361 32L360 38L351 38C361 53 348 66 327 64Q320 71 333 72L348 73C370 75 361 103 331 103C307 103 303 90 319 81Q309 74 323 63C300 54 315 20 347 35ZM333 34C319 34 318 61 333 61C349 62 347 34 333 34ZM323 82C313 91 320 100 335 99C350 99 363 84 344 83Z"/>
+    <path fill="none" stroke="currentColor" stroke-width="1.02" d="M314 44Q317 34 331 31M343 38Q349 52 339 60M321 80L343 82M318 99Q327 105 345 100"/>
+    <path fill-rule="evenodd" d="M376 52C375 74 392 81 407 67L409 69C401 84 366 89 366 56C367 25 407 20 408 51ZM376 48L398 47C398 29 380 28 376 48Z"/>
+    <path fill="none" stroke="currentColor" stroke-width="1.06" d="M369 44Q378 27 396 33M378 52L405 50M368 65Q375 85 398 78"/>
+  </g>
+  <g transform="translate(88 16) scale(0.82)">
+    <g transform="rotate(22) scale(.95 1.04)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path stroke="#900305" stroke-width="2.45" d="M-8-1C-8-6-4-9 1-8C7-8 10-3 8 3Q7 8 0 8Q-8 8-8-1ZM-6 1Q-6-7 2-6Q9-4 6 2Q5 7-1 6C-7 6-8-1-4-3C0-9 8-1 3 3Q0 7-3 3C-7 0 0-4 2-1L0 1-3 1"/>
+      <path stroke="#b70b0e" stroke-width="1.28" d="M-9 1C-10-4-6-10 1-9Q8-8 9-2C11 6 2 10-4 8C-10 6-10-2-7-6M-9 2Q-2-2-1-9M-8 5Q0 1 2-9M-7 6Q3 0 4-8M-5 7Q5 3 7-6M-2 8Q6 5 9-3M0 9Q7 8 9 1"/>
+      <path stroke="#de131a" stroke-width="0.88" d="M-9-1Q-7-9 1-9M-9 4Q-1 1 1-8M-7 6Q1 3 4-7M-4 7Q5 3 7-4M0 8Q5 7 8 1"/>
+      <path stroke="#800309" stroke-width="0.62" d="M-8-3C-2-6 5-3 8 0M-8-1Q0-4 6 4M-6 2Q-1 1 5 6M-1 8Q4 7 8 4M-5-6Q1-9 5-6"/>
+      <path stroke="#b70b0e" stroke-width="1.35" d="M-8-4C-4-9 7-5 9-1M-9-2C-4-6 6-3 8 2M-8 0Q1-3 7 5M-7 2Q-2 0 5 6"/>
+      <path stroke="#ee3934" stroke-width="0.54" d="M-7-5Q-4-7 1-6M-8-2Q-4-5 0-4M-4-2Q0-2 4 1M-8 0L-6-1M-6 2Q-4 1-2 2M-3 6L0 4M4 4Q7 1 8-1"/>
+      <path stroke="#be0b0e" stroke-width="0.65" d="M-9 3C-14-6-2-13 4-9C12-10 12 4 4 7C-5 13-12 2-6-6C-2-12 9-7 9-3M-6 7C1 14 13 3 8-4M-5-6Q-4-12 3-10M-8 2C-11-5-5-10 1-9"/>
+      <path stroke="#db1117" stroke-width="0.48" d="M-8 6Q-13 0-7-5M-5-6C-13 8 8 12 9-2M-10-1C-8-5 5-9 8-4M-4 7Q-11 0-5-7M-2 9Q9 9 10 1"/>
+    </g>
+  </g>
+</svg>

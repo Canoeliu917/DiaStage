@@ -206,7 +206,7 @@ export function Repertory({ initialHand }: { initialHand?: string }) {
   )
 
   return (
-    <section className={styles.repertory} aria-label="咫牌综合包">
+    <section className={styles.repertory} aria-label="DiaGacha 综合包">
       {notice && (
         <p role="status" className={styles.note}>
           {notice}
@@ -218,15 +218,8 @@ export function Repertory({ initialHand }: { initialHand?: string }) {
             <span>双人试排</span>
             <span>{samePlay ? '同作人物' : samePair ? '同作人物 · 跨作改编' : '跨作相遇'}</span>
           </div>
-          <Duet id={pose.id} alt={`双人姿态参考，${pose.label}`} />
-          <figcaption>
-            <strong>
-              {pose.id}　{pose.label}
-            </strong>
-            <span>
-              {pose.cue ? `从「${pose.cue}」借姿态` : '双人姿态参考'}，人物与情境以手牌为准。
-            </span>
-          </figcaption>
+          <Duet id={pose.id} alt={pose.cue ? `${pose.label}，从「${pose.cue}」借姿态` : pose.label} />
+          <figcaption><strong>{pose.label}</strong></figcaption>
         </figure>
 
         <div className={styles.hand}>
