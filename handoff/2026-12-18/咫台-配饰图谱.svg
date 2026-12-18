@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1272" viewBox="0 0 1800 1272" stroke-linejoin="miter">
+<title>咫台 DiaStage · 配饰图谱</title>
+<rect id="paper" x="0" y="0" width="1800" height="1272" fill="#fff"/>
+<g font-family="Songti SC, SimSun, Noto Serif CJK SC, serif" fill="#000">
+<text x="73" y="109" font-size="54" font-weight="bold" letter-spacing="6">配饰图谱</text>
+<text x="345" y="108" font-family="Baskerville, Times New Roman, serif" font-style="italic" font-size="31">Costume Accessories</text>
+<text x="1724" y="107" text-anchor="end" font-size="34">咫台 <tspan font-family="Baskerville, Times New Roman, serif" font-size="39">DiaStage</tspan></text>
+<path d="M74 149L597 151 1726 150 1725 152 75 154ZM76 1208L1727 1206 1725 1210Z"/>
+<path d="M76 456H1724M76 802H1724" stroke="#000" stroke-width=".85"/><g id="Hats">
+<text x="76" y="252" font-family="Baskerville, Times New Roman, serif" font-style="italic" font-size="22">01</text>
+<path d="M109 245h54l-52 2Z"/>
+<text x="75" y="298" font-size="34" font-weight="bold" letter-spacing="4">帽饰</text>
+<text x="76" y="335" font-family="Baskerville, Times New Roman, serif" font-size="24" font-style="italic">Hats</text><g transform="translate(330 315.2) scale(1.88)"><g id="H01"><title>高礼帽</title>
+<path id="H01-face" d="M-17-4L-22-32Q-4-37 19-33L17-6 31-7Q29-1 19 0L-15 4Q-27 4-31-3Z" fill="#fff" stroke="#000" stroke-width="1.45"/>
+<path id="H01-ink" d="M-22-32L-14-33-11-9 17-13 17-6Q-1-2-17-4ZM-30-3Q-13 4 22-2L30-7Q30-1 19 0L-15 4Q-27 4-30-3Z" fill="#000"/>
+<path id="H01-line" d="M-21-31Q-2-28 18-33M-12-29L-9-14M-14-12L9-14M-20-4Q-4-2 21-7" fill="none" stroke="#000" stroke-width="1"/>
+</g></g>
+<text x="330" y="403" text-anchor="middle" font-size="23" letter-spacing="1">高礼帽</text><g transform="translate(516 303.92) scale(1.88)"><g id="H02"><title>斜贝雷帽</title>
+<path id="H02-face" d="M-17-1Q-31-7-23-13Q-16-20-2-19L0-23 2-22 1-19Q18-18 25-9Q30-1 15 5L-16 2Z" fill="#fff" stroke="#000" stroke-width="1.45"/>
+<path id="H02-ink" d="M-18-1Q-31-8-22-14L-14-17Q-25-10-9-6L-16-6 9 0 23-1 12 2-16 0-16 2 16 4-16 3ZM-2-19L0-23 2-22 0-18Z" fill="#000"/>
+<path id="H02-line" d="M-19-4Q-4-2 10 1M-12-15L-5-18M20-11Q26-3 13-4" fill="none" stroke="#000" stroke-width="1"/>
+</g></g>
+<text x="516" y="403" text-anchor="middle" font-size="23" letter-spacing="1">斜贝雷帽</text><g transform="translate(702 302.04) scale(1.88)"><g id="H03"><title>波浪宽檐帽</title>
+<path id="H03-face" d="M-40-9Q-29 0-18-4Q-18-18-8-21Q8-25 15-10Q29-14 40-2Q30-7 16 0Q-13 15-40-9Z" fill="#fff" stroke="#000" stroke-width="1.45"/>
+<path id="H03-ink" d="M-40-9Q-19 6 3-4L24-10 33-7Q26-9 14-3Q-16 14-40-9ZM-18-4Q-18-18-8-21Q-14-14-11-8L14-13 15-10Q-1-4-18-4Z" fill="#000"/>
+<path id="H03-line" d="M-36-5Q-25 4-11 3M-22-3Q-10-3 18-11M-8-19L-3-21M17-1Q28-8 37-3" fill="none" stroke="#000" stroke-width="1"/>
+</g></g>
+<text x="702" y="403" text-anchor="middle" font-size="23" letter-spacing="1">波浪宽檐帽</text><g transform="translate(888 303.92) scale(1.88)"><g id="H04"><title>报童帽</title>
+<path id="H04-face" d="M-17 1L-25-7Q-22-18-6-20L-5-22-1-22 0-20Q17-18 23-6L19-4 32 2Q29 6 12 3L-16 4Z" fill="#fff" stroke="#000" stroke-width="1.45"/>
+<path id="H04-ink" d="M-17 2L-25-7-19-14-14-16-18-9-10-5 3-4-15-2 20-5 17-2-16 2ZM8 1Q19 5 32 2Q28 7 8 3ZM-5-22L0-22-1-19-7-19Z" fill="#000"/>
+<path id="H04-line" d="M-22-7L-13-4M-12-5Q-13-14-4-20M-3-20Q8-15 9-5M-1-19Q16-16 18-6M-16 2L19-3 27 1" fill="none" stroke="#000" stroke-width="1"/>
+</g></g>
+<text x="888" y="403" text-anchor="middle" font-size="23" letter-spacing="1">报童帽</text><g transform="translate(1074 315.2) scale(1.88)"><g id="H05"><title>羽饰礼帽</title>
+<path id="H05-face" d="M-13-5L-17-13-28-18-21-18Q-31-23-33-36Q-19-35-11-25L-10-29Q-4-22-6-14L8-20 19-8 26-10Q18 2-15 4L-22-1Z" fill="#fff" stroke="#000" stroke-width="1.45"/>
+<path id="H05-ink" d="M-32-35Q-20-32-9-11L-17-14-25-17-18-17-26-23-21-22ZM-12-5L-15-10-5-15-2-8 16-12 19-8-14 0-21-1ZM-15 4Q9 1 25-10Q17 2-15 4Z" fill="#000"/>
+<path id="H05-line" d="M-29-33Q-12-25-7-4M-16-28L-11-21M-13-10L6-19M-13-5L17-12" fill="none" stroke="#000" stroke-width="1"/>
+</g></g>
+<text x="1074" y="403" text-anchor="middle" font-size="23" letter-spacing="1">羽饰礼帽</text><g transform="translate(1260 307.68) scale(1.88)"><g id="H06"><title>圆顶硬礼帽</title>
+<path id="H06-face" d="M-19-4C-21-31 18-36 19-6L28-10Q30 1 16 2Q-8 6-23 1L-28-7Z" fill="#fff" stroke="#000" stroke-width="1.45"/>
+<path id="H06-ink" d="M-19-4Q-20-20-6-24Q-15-17-11-9L18-12 19-6Q-3-2-19-4ZM-28-7Q-21 4 21-1L28-10Q29 1 16 2Q-9 6-23 1Z" fill="#000"/>
+<path id="H06-line" d="M-22-5Q-4 0 22-7M-12-11L10-13M-9-20Q-7-23-1-24" fill="none" stroke="#000" stroke-width="1"/>
+</g></g>
+<text x="1260" y="403" text-anchor="middle" font-size="23" letter-spacing="1">圆顶硬礼帽</text><g transform="translate(1446 307.68) scale(1.88)"><g id="H07"><title>软呢帽</title>
+<path id="H07-face" d="M-18-4L-16-23-9-26 6-21 15-25 20-6Q31-6 36 4L14 0Q-19 6-33-6L-34-10Z" fill="#fff" stroke="#000" stroke-width="1.45"/>
+<path id="H07-ink" d="M-17-4L-16-23-9-26 6-21-11-22-7-11 18-9 20-5-6-5ZM-34-10Q-26 2 7-2L22-3 34 3 14 0Q-20 6-33-6ZM15-24L13-14 7-18Z" fill="#000"/>
+<path id="H07-line" d="M-22-6Q-10-2 23-6M-12-13L10-11M-11-21L0-19M15-22L17-15" fill="none" stroke="#000" stroke-width="1"/>
+</g></g>
+<text x="1446" y="403" text-anchor="middle" font-size="23" letter-spacing="1">软呢帽</text><g transform="translate(1632 305.8) scale(1.88)"><g id="H08"><title>平顶草帽</title>
+<path id="H08-face" d="M-36-2L-19-5-20-20Q-3-24 18-22L19-7 37-7 35-4Q4 4-32 1Z" fill="#fff" stroke="#000" stroke-width="1.45"/>
+<path id="H08-ink" d="M-20-20L-16-19-14-10 18-13 19-8-19-5ZM-36-2Q-2 1 37-7L35-4Q4 4-32 1Z" fill="#000"/>
+<path id="H08-line" d="M-19-19Q-1-18 18-22M-21-5L22-7M-13-16L-10-12M-8-16L-5-13M-3-17L0-13M3-17L6-14M10-18L12-15M-29-2L-13-3" fill="none" stroke="#000" stroke-width="1"/>
+</g></g>
+<text x="1632" y="403" text-anchor="middle" font-size="23" letter-spacing="1">平顶草帽</text></g><g id="Collars">
+<text x="76" y="559" font-family="Baskerville, Times New Roman, serif" font-style="italic" font-size="22">02</text>
+<path d="M109 552h54l-52 2Z"/>
+<text x="75" y="605" font-size="34" font-weight="bold" letter-spacing="4">衣领</text>
+<text x="76" y="642" font-family="Baskerville, Times New Roman, serif" font-size="24" font-style="italic">Collars</text><g transform="translate(330 592.2) scale(1.8)"><g id="C01"><title>立领</title>
+<path id="C01-face" d="M-20 -10Q-4 -4 19 -11L23 6L1 14L-22 7Z" fill="#fff" stroke="#000" stroke-width="1.45"/>
+<path id="C01-ink" d="M-20 -10L-15 5L1 14L-22 7ZM3 -1L19 -11L4 2L3 12Z" fill="#000"/>
+<path id="C01-line" d="M-15 -6L-2 0L-1 11M-3 4L1 5" fill="none" stroke="#000" stroke-width="1"/>
+</g></g>
+<text x="330" y="743" text-anchor="middle" font-size="23" letter-spacing="1">立领</text><g transform="translate(516 581.4) scale(1.8)"><g id="C02"><title>燕尾领</title>
+<path id="C02-face" d="M-17 -7L-1 6L16 -8L33 4L14 2L10 20L0 9L-17 22L-19 3L-34 6Z" fill="#fff" stroke="#000" stroke-width="1.45"/>
+<path id="C02-ink" d="M-33 6L-16 -6L-19 3ZM-17 22L-1 6L0 9ZM10 20L14 2L32 4L17 5Z" fill="#000"/>
+<path id="C02-line" d="M-16 -7L-12 12M15 -5L9 12" fill="none" stroke="#000" stroke-width="1"/>
+</g></g>
+<text x="516" y="743" text-anchor="middle" font-size="23" letter-spacing="1">燕尾领</text><g transform="translate(702 563.4) scale(1.8)"><g id="C03"><title>水手领</title>
+<path id="C03-face" d="M-39 5L-19 -5L0 22L18 -6L40 4L24 12L0 39L-25 12Z" fill="#fff" stroke="#000" stroke-width="1.45"/>
+<path id="C03-ink" d="M-39 5L-23 10L0 39L-26 13ZM0 22L18 -6L11 10L0 28Z" fill="#000"/>
+<path id="C03-line" d="M-32 4L-21 8L0 33L24 8L36 4M-18 7L-1 28" fill="none" stroke="#000" stroke-width="1"/>
+</g></g>
+<text x="702" y="743" text-anchor="middle" font-size="23" letter-spacing="1">水手领</text><g transform="translate(888 556.2) scale(1.8)"><g id="C04"><title>戗驳领</title>
+<path id="C04-face" d="M-17 -8L-5 12L2 36L16 -9L25 0L21 10L40 2L0 51L-36 5L-19 12L-25 1Z" fill="#fff" stroke="#000" stroke-width="1.45"/>
+<path id="C04-ink" d="M-36 5L0 51L-8 32ZM-19 12L-7 18L-25 1ZM3 34L16 -9L14 10Z" fill="#000"/>
+<path id="C04-line" d="M-16 -5L-3 31M40 2L10 32M23 0L11 16" fill="none" stroke="#000" stroke-width="1"/>
+</g></g>
+<text x="888" y="743" text-anchor="middle" font-size="23" letter-spacing="1">戗驳领</text><g transform="translate(1074 576) scale(1.8)"><g id="C05"><title>皮埃罗褶领</title>
+<path id="C05-face" d="M-19 -6Q-1 9 19 -7L40 4L32 9L34 15L21 17L18 24L7 21L-1 27L-9 21L-22 24L-24 16L-37 14L-34 8L-41 4Z" fill="#fff" stroke="#000" stroke-width="1.45"/>
+<path id="C05-ink" d="M-19 -6Q-1 9 19 -7Q5 15 -19 -6M-35 8L-18 4L-34 11ZM-22 24L-13 8L-18 23ZM7 21L6 9L13 22ZM21 17L18 6L26 16Z" fill="#000"/>
+<path id="C05-line" d="M-24 16L-17 8M-9 21L-6 9M-2 23L-2 13M18 24L14 9M32 9L20 4" fill="none" stroke="#000" stroke-width="1"/>
+</g></g>
+<text x="1074" y="743" text-anchor="middle" font-size="23" letter-spacing="1">皮埃罗褶领</text><g transform="translate(1260 565.2) scale(1.8)"><g id="C06"><title>偏襟领</title>
+<path id="C06-face" d="M-21 -9L-4 1L18 -10L20 2L34 7L22 11Q2 17 -23 43L-14 18L-27 4Z" fill="#fff" stroke="#000" stroke-width="1.45"/>
+<path id="C06-ink" d="M-21 -9L-16 4L-9 7L-4 1ZM34 7Q6 10 -23 43Q4 18 22 11Z" fill="#000"/>
+<path id="C06-line" d="M18 -8Q11 0 -13 17M1 6L6 11M-9 14L-5 20M-17 28L-13 31" fill="none" stroke="#000" stroke-width="1"/>
+</g></g>
+<text x="1260" y="743" text-anchor="middle" font-size="23" letter-spacing="1">偏襟领</text><g transform="translate(1446 558) scale(1.8)"><g id="C07"><title>披肩领</title>
+<path id="C07-face" d="M-16 -9Q-13 11 3 31Q17 9 16 -9C48 5 21 28 -2 49C-6 31 -50 7 -16 -9Z" fill="#fff" stroke="#000" stroke-width="1.45"/>
+<path id="C07-ink" d="M-16 -9Q-15 11 3 31L2 40Q-20 9 -16 -9M16 -9Q43 3 -2 49Q47 7 16 -9" fill="#000"/>
+<path id="C07-line" d="M-24 1Q-29 8 -15 22M2 31L-2 47M16 0L13 10" fill="none" stroke="#000" stroke-width="1"/>
+</g></g>
+<text x="1446" y="743" text-anchor="middle" font-size="23" letter-spacing="1">披肩领</text><g transform="translate(1632 570.6) scale(1.8)"><g id="C08"><title>方领</title>
+<path id="C08-face" d="M-33 5L-19 -5L-17 17L15 15L20 -6L34 4L26 29L-28 32Z" fill="#fff" stroke="#000" stroke-width="1.45"/>
+<path id="C08-ink" d="M-33 5L-24 26L26 29L-28 32ZM15 15L20 -6L22 0L18 17Z" fill="#000"/>
+<path id="C08-line" d="M-26 2L-22 22L19 20L26 1M-19 23L2 22" fill="none" stroke="#000" stroke-width="1"/>
+</g></g>
+<text x="1632" y="743" text-anchor="middle" font-size="23" letter-spacing="1">方领</text></g><g id="Ties">
+<text x="76" y="939" font-family="Baskerville, Times New Roman, serif" font-style="italic" font-size="22">03</text>
+<path d="M109 932h54l-52 2Z"/>
+<text x="75" y="985" font-size="34" font-weight="bold" letter-spacing="4">领饰</text>
+<text x="76" y="1022" font-family="Baskerville, Times New Roman, serif" font-size="24" font-style="italic">Ties</text><g transform="translate(330 896) scale(2)"><g id="T01"><title>斜纹领带</title>
+<path id="T01-face" d="M-9 0L10 -2L4 10L13 68L4 80L-8 70L-3 11Z" fill="#fff" stroke="#000" stroke-width="1.45"/>
+<path id="T01-ink" d="M-9 0L-3 11L4 10L10 -2L1 6ZM-3 11L-2 53L-8 70ZM-5 57L10 46L11 53L-6 65Z" fill="#000"/>
+<path id="T01-line" d="M-2 11L4 10M-5 48L9 38M-4 53L10 42M9 65L6 73" fill="none" stroke="#000" stroke-width="1"/>
+</g></g>
+<text x="330" y="1150" text-anchor="middle" font-size="23" letter-spacing="1">斜纹领带</text><g transform="translate(516 894) scale(2)"><g id="T02"><title>窄领带</title>
+<path id="T02-face" d="M-6 0L6 -1L3 8L-6 77L-12 80L-2 8Z" fill="#fff" stroke="#000" stroke-width="1.45"/>
+<path id="T02-ink" d="M-6 0L6 -1L3 8L-2 8ZM-2 9L0 10L-6 77L-12 80Z" fill="#000"/>
+<path id="T02-line" d="M-3 9L3 8M-8 62L-9 71" fill="none" stroke="#000" stroke-width="1"/>
+</g></g>
+<text x="516" y="1150" text-anchor="middle" font-size="23" letter-spacing="1">窄领带</text><g transform="translate(702 958) scale(2)"><g id="T03"><title>领结</title>
+<path id="T03-face" d="M-29 -4L-4 4L3 3L28 -6L25 8L28 19L5 12L-4 13L-27 21L-25 9Z" fill="#fff" stroke="#000" stroke-width="1.45"/>
+<path id="T03-ink" d="M-29 -4L-5 6L-23 2L-27 21L-25 9ZM-27 21L-5 9L-4 13ZM5 9L28 19L25 8L20 12ZM-4 4L3 3L5 12L-4 13Z" fill="#000"/>
+<path id="T03-line" d="M-18 7L-4 8M4 7L20 2M-1 3L1 12" fill="none" stroke="#000" stroke-width="1"/>
+</g></g>
+<text x="702" y="1150" text-anchor="middle" font-size="23" letter-spacing="1">领结</text><g transform="translate(888 908) scale(2)"><g id="T04"><title>绳结领带</title>
+<path id="T04-face" d="M-19 -4Q0 9 18 -5L6 8L2 17L-5 15L-6 8ZM-9 64L-6 58L-6 69ZM13 53L15 62L10 57Z" fill="#fff" stroke="#000" stroke-width="1.45"/>
+<path id="T04-ink" d="M-6 8L0 4L6 8L2 17L-5 15ZM-9 64L-6 58L-6 69ZM13 53L15 62L10 57Z" fill="#000"/>
+<path id="T04-line" d="M-3 15Q-1 34 -7 62M1 16Q3 38 12 55M-17 -3L-5 10M17 -3L6 8" fill="none" stroke="#000" stroke-width="1"/>
+</g></g>
+<text x="888" y="1150" text-anchor="middle" font-size="23" letter-spacing="1">绳结领带</text><g transform="translate(1074 938) scale(2)"><g id="T05"><title>斜系领巾</title>
+<path id="T05-face" d="M-20 -4Q-8 4 19 -5L18 4L34 20L16 16L5 41L7 14Q-16 10 -20 -4Z" fill="#fff" stroke="#000" stroke-width="1.45"/>
+<path id="T05-ink" d="M-20 -4Q-6 7 14 5L7 14Q-16 10 -20 -4M16 16L5 41L11 14ZM18 4L34 20L24 16Z" fill="#000"/>
+<path id="T05-line" d="M-15 1L4 6M8 3L7 14L18 4M15 10L28 17" fill="none" stroke="#000" stroke-width="1"/>
+</g></g>
+<text x="1074" y="1150" text-anchor="middle" font-size="23" letter-spacing="1">斜系领巾</text><g transform="translate(1260 900) scale(2)"><g id="T06"><title>长飘带</title>
+<path id="T06-face" d="M-4 -1L6 -2L8 7Q24 32 36 34L28 37L34 46Q13 35 3 10Q3 50 -20 74L-17 62L-28 66Q-3 40 -6 8Z" fill="#fff" stroke="#000" stroke-width="1.45"/>
+<path id="T06-ink" d="M-4 -1L6 -2L8 7L-6 8ZM3 10Q16 34 34 46Q14 38 3 10M-6 8Q1 42 -28 66Q-5 39 -6 8" fill="#000"/>
+<path id="T06-line" d="M-5 9L3 10M-1 14Q-1 42 -16 60M12 20L21 30" fill="none" stroke="#000" stroke-width="1"/>
+</g></g>
+<text x="1260" y="1150" text-anchor="middle" font-size="23" letter-spacing="1">长飘带</text><g transform="translate(1446 924) scale(2)"><g id="T07"><title>阿斯科特领巾</title>
+<path id="T07-face" d="M-18 -4L-2 1L19 -6L7 7Q23 22 7 45L0 56L-16 26L-7 8Z" fill="#fff" stroke="#000" stroke-width="1.45"/>
+<path id="T07-ink" d="M-18 -4L-7 8L7 7L19 -6L-3 4ZM-7 8L-16 26L0 56L-9 25ZM7 7Q23 22 7 45Q17 24 7 7" fill="#000"/>
+<path id="T07-line" d="M-2 9L-5 24L2 41M3 11Q10 22 6 32" fill="none" stroke="#000" stroke-width="1"/>
+</g></g>
+<text x="1446" y="1150" text-anchor="middle" font-size="23" letter-spacing="1">阿斯科特领巾</text><g transform="translate(1632 892) scale(2)"><g id="T08"><title>垂巾</title>
+<path id="T08-face" d="M-21 -5Q-3 5 21 -5L23 8L11 14Q10 40 23 67L7 73L2 49L-7 87L-24 80Q-9 51 -12 12L-21 7Z" fill="#fff" stroke="#000" stroke-width="1.45"/>
+<path id="T08-ink" d="M-21 -5Q-5 6 21 -5L-15 7ZM-12 12L11 14L-4 18L-12 36ZM-24 80Q-8 56 -12 12Q-4 46 -16 82ZM2 49L7 73L13 71L3 35Z" fill="#000"/>
+<path id="T08-line" d="M-21 7Q5 10 23 2M-3 23L-10 66M9 31L16 61M-20 78L-7 83M8 67L21 63" fill="none" stroke="#000" stroke-width="1"/>
+</g></g>
+<text x="1632" y="1150" text-anchor="middle" font-size="23" letter-spacing="1">垂巾</text></g></g>
+</svg>

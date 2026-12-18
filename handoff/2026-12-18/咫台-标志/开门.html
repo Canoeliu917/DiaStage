@@ -1,0 +1,48 @@
+<!doctype html><html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>咫台 · 开门</title>
+<style>
+body { margin:0;background:white }
+button { width:100%;height:100vh;display:grid;place-items:center;background:none;cursor:pointer;border:0;padding:0 }
+button:focus-visible {outline:1px solid #b70b0e;outline-offset:-4px}
+svg { grid-area:1/1;width:min(300px,60vh);height:auto }
+svg:last-child { transform-origin:67.6667% 48.3333%;transform:perspective(530px) rotateY(70deg) }
+@media(prefers-reduced-motion:no-preference){
+  svg:last-child { animation:dia-door 1410ms cubic-bezier(.44,0,.24,1) both }
+  @keyframes dia-door {
+    0%, 12% { transform: perspective(530px) rotateY(0deg); }
+    76% { transform: perspective(530px) rotateY(73deg); }
+    100% { transform: perspective(530px) rotateY(70deg); }
+  }
+}
+</style>
+<button aria-label="重播开门动画">
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <title>门框</title>
+<path fill="#151412" d="M54 241L96 237L213 236L234 239L201 240L168 239L72 242Z"/>
+  <g stroke="#151412" stroke-width="1.35">
+    <path d="M89 238L90 55L209 46L211 237M95 236Q95 160 97 62L203 54L203 238"/>
+    <path d="M91 218L87 53L154 49M82 55L212 44L213 150M202 52L111 63M95 98L94 222M206 171L208 232M83 238L118 237M154 243L254 239" opacity=".57" stroke-width=".82"/>
+    <path d="M99 235L100 64L200 56L200 236M100 64L95 61M99 234L95 237M67 245L127 242M184 246L230 244" stroke-width=".8" opacity=".55"/>
+    <path d="M88 57L90 112L93 62L106 60L188 52L93 58ZM204 51L210 47L208 120L206 72ZM90 238L91 199L94 235L101 237ZM210 237L207 196L206 237Z" fill="#151412" stroke="none"/>
+  </g>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <title>门扇</title>
+<path d="M96 61L203 53L203 238L94 238Z" fill="#151412"/>
+  <path d="M95 59L101 63L99 234L94 239Z" fill="white" stroke="#151412" stroke-width="1.65"/>
+  <path d="M96 72L96 137M96 191L95 235" stroke="#151412" stroke-width=".76"/>
+  <path d="M105 66L195 58M198 61L199 120M103 70L101 222M106 230L192 232" stroke="white" opacity=".55" stroke-width="1.1"/>
+  <path d="M104 68L152 64M194 226L191 230L116 231M105 171L103 207M190 63L197 60L196 85" stroke="white" opacity=".8" stroke-width=".74"/>
+  <path d="M109 144L117 143L118 161L110 162Z" stroke="white" stroke-width="1.12"/>
+  <path d="M115 153L133 150L134 146L113 148L110 151Z" fill="white"/>
+  <g stroke-linecap="round" fill="none">
+    <path stroke="#b70b0e" stroke-width="3.7" d="M116 150C113 145 122 144 121 150C116 160 94 159 89 177C86 188 94 192 101 183C108 173 103 158 118 150L124 156"/>
+    <path stroke="#ef3a38" stroke-width=".84" d="M117 146Q125 149 113 155C106 160 94 159 89 176Q86 187 94 187M102 181Q106 157 117 152"/>
+  </g>
+</svg>
+</button>
+<script>
+const door=document.querySelector("button")
+door.onclick=()=>door.getAnimations({subtree:true}).forEach(a=>{a.currentTime=0;a.play()})
+</script></html>
