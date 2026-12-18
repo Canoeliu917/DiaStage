@@ -49,3 +49,31 @@
   .dia-dock-resizer { display: none; }
   .dia-dock-controls { top: 4px; right: 6px; }
 }
+
+html[data-stage-theme] .studio-workspace .stage-view-toolbar > button.stage-style-switch[aria-pressed] {
+  display: grid;
+  grid-template-columns: 28px auto;
+  align-items: center;
+  column-gap: 6px;
+  min-height: 44px;
+  padding: 1px 8px 1px 6px;
+  color: #242322;
+  background: #fff;
+  border: 1px solid var(--dia-border);
+  border-image: none;
+  font: 600 14px/1.25 var(--dia-font-ui);
+  text-align: left;
+  cursor: pointer;
+}
+.stage-style-switch small { font: 400 12px/1.25 var(--dia-font-ui); color: #595858; }
+.stage-style-switch:is(:hover, :focus-visible) small { text-decoration: underline; text-underline-offset: 2px; }
+.stage-style-switch:focus-visible { outline: 2px solid var(--dia-focus); outline-offset: 2px; }
+.stage-style-pendant {
+  grid-row: 1 / 3;
+  width: 28px;
+  height: 30px;
+  background: url("./dia-editions/pendant.svg") left center / 200% auto no-repeat;
+}
+.stage-style-switch:is(:hover, :focus-visible, :active, [aria-pressed="true"]) .stage-style-pendant {
+  background-position-x: right;
+}

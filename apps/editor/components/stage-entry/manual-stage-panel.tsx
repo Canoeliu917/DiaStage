@@ -1,5 +1,6 @@
 'use client'
 
+import { TurnArrow } from '../dia-editions/turn-arrow'
 import { type AnyNodeId, getNodeLock, useScene } from '@pascal-app/core'
 import {
   compileStagePlan,
@@ -741,11 +742,11 @@ export function StageLibraryPanel() {
           {state.notice || (state.draft ? '移动指针查看台位，点击或释放完成落位；Esc 取消。' : '')}
         </p>
         <div className="stage-manual-actions">
-          <button type="button" onClick={() => runUndo()}>
-            撤销
+          <button aria-label="撤销" title="撤销" type="button" onClick={() => runUndo()}>
+            <TurnArrow />
           </button>
-          <button type="button" onClick={() => runRedo()}>
-            重做
+          <button aria-label="重做" title="重做" type="button" onClick={() => runRedo()}>
+            <TurnArrow forward />
           </button>
         </div>
       </div>

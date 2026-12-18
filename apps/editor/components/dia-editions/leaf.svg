@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <title>门扇</title>
+<path d="M96 61L203 53L203 238L94 238Z" fill="#151412"/>
+  <path d="M95 59L101 63L99 234L94 239Z" fill="white" stroke="#151412" stroke-width="1.65"/>
+  <path d="M96 72L96 137M96 191L95 235" stroke="#151412" stroke-width=".76"/>
+  <path d="M105 66L195 58M198 61L199 120M103 70L101 222M106 230L192 232" stroke="white" opacity=".55" stroke-width="1.1"/>
+  <path d="M104 68L152 64M194 226L191 230L116 231M105 171L103 207M190 63L197 60L196 85" stroke="white" opacity=".8" stroke-width=".74"/>
+  <path d="M109 144L117 143L118 161L110 162Z" stroke="white" stroke-width="1.12"/>
+  <path d="M115 153L133 150L134 146L113 148L110 151Z" fill="white"/>
+  <g stroke-linecap="round" fill="none">
+    <path stroke="#b70b0e" stroke-width="3.7" d="M116 150C113 145 122 144 121 150C116 160 94 159 89 177C86 188 94 192 101 183C108 173 103 158 118 150L124 156"/>
+    <path stroke="#ef3a38" stroke-width=".84" d="M117 146Q125 149 113 155C106 160 94 159 89 176Q86 187 94 187M102 181Q106 157 117 152"/>
+  </g>
+</svg>

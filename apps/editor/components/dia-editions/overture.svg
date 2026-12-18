@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <title>门框</title>
+<path fill="#151412" d="M54 241L96 237L213 236L234 239L201 240L168 239L72 242Z"/>
+  <g stroke="#151412" stroke-width="1.35">
+    <path d="M89 238L90 55L209 46L211 237M95 236Q95 160 97 62L203 54L203 238"/>
+    <path d="M91 218L87 53L154 49M82 55L212 44L213 150M202 52L111 63M95 98L94 222M206 171L208 232M83 238L118 237M154 243L254 239" opacity=".57" stroke-width=".82"/>
+    <path d="M99 235L100 64L200 56L200 236M100 64L95 61M99 234L95 237M67 245L127 242M184 246L230 244" stroke-width=".8" opacity=".55"/>
+    <path d="M88 57L90 112L93 62L106 60L188 52L93 58ZM204 51L210 47L208 120L206 72ZM90 238L91 199L94 235L101 237ZM210 237L207 196L206 237Z" fill="#151412" stroke="none"/>
+  </g>
+</svg>

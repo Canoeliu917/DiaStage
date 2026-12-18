@@ -2,9 +2,6 @@ import localFont from 'next/font/local'
 import { headers } from 'next/headers'
 import type { CSSProperties } from 'react'
 import { AccountSessionBoundary } from '@/components/account-session-boundary'
-import { EditionProvider } from '@/components/dia-editions'
-import { EDITION_BOOTSTRAP } from '@/components/dia-editions/settings'
-import { PaperThread } from '@/components/paper-thread'
 import { StageThemeProvider } from '@/components/stage-theme'
 import { getSession } from '@/lib/auth/server'
 import { DIASTAGE_BRAND } from '@/lib/brand'
@@ -18,11 +15,12 @@ import './ink-stage.css'
 import './thread-score.css'
 import './atelier-lines.css'
 import '@/components/dia-editions/editions.css'
+import '@/components/dia-editions/identity.css'
 
 export const metadata = {
   title: '咫台 DiaStage: Stage Build & Remount Preview',
   description: DIASTAGE_BRAND.product,
-  icons: { icon: '/diastage-mark.svg' },
+  icons: { icon: '/diastage-mark.svg?v=door' },
 }
 
 export const viewport = { width: 'device-width', initialScale: 1, viewportFit: 'cover' }
@@ -92,17 +90,15 @@ export default async function RootLayout({
     <html
       className={`${interfaceType.variable} ${catalogSans.variable} ${sourceHanSans.variable} ${sheetType.variable} ${catalogSerif.variable} ${sourceHanSerif.variable}`}
       lang="zh-CN"
+      data-dia-art="company"
       style={DIA_CSS_VARIABLES as CSSProperties}
       suppressHydrationWarning
     >
       <head>
-        <script id="diastage-stage-theme">{STAGE_THEME_BOOTSTRAP + EDITION_BOOTSTRAP}</script>
+        <script id="diastage-stage-theme">{STAGE_THEME_BOOTSTRAP}</script>
       </head>
       <body className="font-sans">
-        <StageThemeProvider>
-          <EditionProvider>{children}</EditionProvider>
-        </StageThemeProvider>
-        <PaperThread />
+        <StageThemeProvider>{children}</StageThemeProvider>
         <AccountSessionBoundary userId={session?.user.id ?? null} />
         <DevDiagnostics enabled={enableDevDiagnostics} />
       </body>

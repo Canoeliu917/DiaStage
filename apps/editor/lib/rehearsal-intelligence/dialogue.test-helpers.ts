@@ -1,4 +1,5 @@
 import { groundStageAssets } from '../stage/ground-assets'
+import { createUUID } from '../uuid'
 import { createCompoundStagePlan, isCompoundStageRequest } from './compound-stage'
 import type { DiaDialogueResult } from './dialogue-schema'
 import { DiaDialogueRequestSchema } from './dialogue-schema'
@@ -29,7 +30,7 @@ export function dialogueTestResponse(
           ambiguities: [local?.clarification ?? '请明确要操作的对象与要求。'],
         })
   return Response.json({
-    requestId: crypto.randomUUID(),
+    requestId: createUUID(),
     sceneVersion: request.sceneVersion,
     reply:
       local?.clarification ??

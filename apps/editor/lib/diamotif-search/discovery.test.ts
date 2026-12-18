@@ -4,7 +4,7 @@ import reviews from '../../../../DiaMotif/knowledge/search-publication-reviews.j
 import { isProfessionalResource, SearchResourceSchema } from './catalog'
 import { isPublishableResource } from './publication-policy'
 import { SEARCH_RESOURCES, searchDiaMotif } from './search'
-import { SEARCH_TOPICS, topicFitsCategory, topicMatches } from './search-topics'
+import { SEARCH_RESOURCE_TOPICS, SEARCH_TOPICS, topicFitsCategory, topicMatches } from './search-topics'
 import { sourceRegion } from './source-scope'
 
 test('canonical discovery records have unique IDs and links and are admitted once', () => {
@@ -49,7 +49,9 @@ test.each(
   if (!resource.subtopics?.length) {
     expect(resource.recordType).toBe('directory')
     for (const topic of SEARCH_TOPICS.filter((item) => item.category === resource.category))
-      expect(topicMatches(resource, topic.id)).toBe(false)
+      expect(topicMatches(resource, topic.id)).toBe(
+        SEARCH_RESOURCE_TOPICS[topic.id]?.includes(resource.id) ?? false,
+      )
   }
   for (const topic of resource.subtopics?.length ? resource.subtopics : (['all'] as const)) {
     expect(topicFitsCategory(resource.category!, topic)).toBe(true)

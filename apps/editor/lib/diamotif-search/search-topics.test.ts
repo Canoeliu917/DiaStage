@@ -76,7 +76,14 @@ test('removed media facets cannot be requested or displayed', () => {
     'ai-tools',
   ])
     expect(SearchTopicSchema.safeParse(topic).success).toBe(false)
-  expect(searchDiaMotif({ category: 'videos' }).results).toHaveLength(0)
+  const videos = searchDiaMotif({ category: 'videos' }).results
+  expect(videos.length).toBeGreaterThan(0)
+  for (const video of videos) {
+    expect(video.category).toBe('videos')
+    expect(video.rights).toBe('metadata-only')
+    expect(video.recordType).toBe('resource')
+    expect(video.completeVersion?.coverage).toBe('full')
+  }
 })
 
 test('AI screen records require actual AI creative evidence without a fabricated theatre association', () => {

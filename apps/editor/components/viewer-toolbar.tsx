@@ -847,7 +847,15 @@ export function StudioPicturePanel() {
 export function EditorViewerToolbarRight() {
   const viewMode = useEditor((state) => state.viewMode)
   const setViewMode = useEditor((state) => state.setViewMode)
-  const paper = useViewer((state) => state.viewStyle === 'ink-paper')
+  const style = useViewer((state) => state.viewStyle)
+  const material = useViewer((state) => {
+    if (!state.textures) return state.sceneTheme === 'night' ? '黑匣子' : '白模'
+    return state.shading === 'solid' ? '实体' : '排练风'
+  })
+  const paper = style === 'ink-paper'
+  const current = paper ? '线稿风' : style === 'black-line' ? '黑场线稿' : material
+  const target = paper ? '排练风' : '线稿风'
+  const hint = `当前为${current}，点击吊灯切换到${target}`
   return (
     <div className="stage-view-toolbar">
       <select
@@ -865,8 +873,11 @@ export function EditorViewerToolbarRight() {
       {viewMode !== '2d' && (
         <button
           type="button"
+          className="stage-style-switch"
+          aria-label="吊灯切换三维线稿风"
+          aria-description={hint}
           aria-pressed={paper}
-          title={paper ? '切回原材质' : '切换到纸上墨线'}
+          title={hint}
           onClick={() => {
             const viewer = useViewer.getState()
             viewer.setViewStyle(paper ? 'default' : 'ink-paper')
@@ -876,7 +887,9 @@ export function EditorViewerToolbarRight() {
             }
           }}
         >
-          线稿预览
+          <span aria-hidden="true" className="stage-style-pendant" />
+          <span>{current}</span>
+          <small>切至{target}</small>
         </button>
       )}
     </div>

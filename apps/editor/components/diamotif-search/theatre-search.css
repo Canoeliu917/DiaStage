@@ -1,7 +1,7 @@
 html:has(.motif-home) { overflow-y: auto; }
 .motif-home { min-height: 100dvh; background: var(--dia-surface); color: var(--dia-text); font-family: var(--dia-font-ui); font-size: 14px; line-height: 1.6; color-scheme: light; caret-color: var(--dia-thread); }
 .motif-home-space { min-height: 100dvh; display: flex; flex-direction: column; }
-.motif-home ::selection { background: var(--dia-thread); color: var(--dia-surface); }
+.motif-home ::selection { background: #dedede; color: #111; }
 .motif-home :is(button,input) { font: inherit; }
 .motif-home button { cursor: pointer; }
 .motif-home button:disabled { cursor: wait; opacity: .55; }
@@ -53,10 +53,10 @@ html:has(.motif-home) { overflow-y: auto; }
   .motif-search-area[data-expanded=true] .motif-search-heading::before, .motif-search-area[data-expanded=true] .motif-search-heading::after { bottom: 18px; height: 30px; }
 }
 .motif-search-heading h1 { margin: 0; display: flex; align-items: baseline; justify-content: center; gap: 22px; font-weight: 500; line-height: 1.25; }
-.motif-search-heading h1 > span:first-child { font-size: clamp(50px, 6vw, 76px); letter-spacing: .07em; }
-.motif-search-heading h1 > span:last-child { font-size: clamp(36px, 4.8vw, 62px); letter-spacing: -.035em; }
+.motif-search-heading h1 .dia-signature > span:first-child { font-size: clamp(50px, 6vw, 76px); letter-spacing: .07em; }
+.motif-search-heading h1 .dia-signature > span:last-child { font-size: clamp(36px, 4.8vw, 62px); letter-spacing: -.035em; }
 .motif-search-heading > p { margin: 12px 0 0; color: var(--dia-muted); font-size: 14px; }
-.motif-search-form { width: 100%; }
+.motif-search-form { position: relative; width: 100%; }
 .motif-search-field { position: relative; min-height: 64px; border: 1px solid transparent; padding: 7px 8px 7px 22px; display: flex; align-items: center; gap: 14px; background: var(--dia-surface); }
 .motif-search-field::before { content: ''; position: absolute; inset: -1px; border: solid transparent; border-width: 7px 9px; border-image: var(--dia-ink-frame) 7 9 stretch; pointer-events: none; }
 .motif-search-field:has(input:focus-visible) { outline: 1px dashed var(--dia-text); outline-offset: 3px; }
@@ -64,11 +64,6 @@ html:has(.motif-home) { overflow-y: auto; }
   content: ''; position: absolute; pointer-events: none; height: 4px;
   background: var(--dia-thread) var(--dia-thread-texture) center / 26px 100% repeat-x;
   border-radius: 70% 30% 57% 40%; box-shadow: 0 1px 1px #241c181c;
-}
-.motif-search-field::after {
-  content: ''; position: absolute; pointer-events: none;
-  left: 3%; right: 3%; bottom: -8px; height: 19px;
-  background: var(--dia-woven-strand); mask: var(--dia-strand-mask);
 }
 .motif-search-field > svg { color: var(--dia-muted); flex-shrink: 0; }
 .motif-search-field input { width: 100%; min-width: 0; padding: 6px 0; border: 0; background: transparent; color: var(--dia-text); font-size: 16px; outline: none; }
@@ -102,8 +97,8 @@ html:has(.motif-home) { overflow-y: auto; }
 .motif-results-toggle { display: inline-flex; align-items: center; gap: 6px; min-height: 32px; margin-top: 10px; font-size: 12px; color: var(--dia-muted); text-decoration: underline; }
 .motif-search-area[data-expanded=true] { margin-top: 24px; margin-bottom: 24px; }
 .motif-search-area[data-expanded=true] .motif-search-heading { margin-bottom: 20px; }
-.motif-search-area[data-expanded=true] .motif-search-heading h1 > span:first-child { font-size: min(36px, 8.5vw); }
-.motif-search-area[data-expanded=true] .motif-search-heading h1 > span:last-child { font-size: min(31px, 7vw); }
+.motif-search-area[data-expanded=true] .motif-search-heading h1 .dia-signature > span:first-child { font-size: min(36px, 8.5vw); }
+.motif-search-area[data-expanded=true] .motif-search-heading h1 .dia-signature > span:last-child { font-size: min(31px, 7vw); }
 .motif-search-area[data-expanded=true] .motif-search-heading > p { margin-top: 8px; font-size: 12px; }
 .motif-results { width: min(800px, calc(100% - 48px)); margin: 0 auto 48px; }
 .motif-result-toolbar { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--dia-divider); padding-bottom: 12px; margin-bottom: 24px; gap: 16px; }
@@ -165,13 +160,14 @@ html:has(.motif-home) { overflow-y: auto; }
   text-align: left;
 }
 .motif-footer-terms dt { font-size: 14px; line-height: 1.45; font-weight: 600; color: var(--dia-text); }
-.motif-footer-terms dd { margin: 2px 0 0; line-height: 1.5; }
-.motif-intake-policy { width: min(76ch, 100%); }
-.motif-intake-policy summary { width: fit-content; margin: auto; padding-block: 3px; cursor: pointer; text-decoration: underline; }
+.motif-footer-terms dd { margin: 0; }
+.motif-intake-policy[open] { width: 100%; max-width: 38em; margin: auto; }
+.motif-intake-policy summary { width: fit-content; margin: auto; padding-block: 3px; cursor: pointer; text-decoration: none; }
 .motif-intake-policy p { margin: 0 0 4px; line-height: 1.65; }
 .motif-brand-motto { margin: 0; }
+.motif-contact-links:has(details[open]) { width: min(100%, 38em); }
 .motif-contact-links { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 0 16px; }
-.motif-footer a { min-height: 26px; display: inline-flex; align-items: center; }
+.motif-footer a { min-height: 32px; display: inline-flex; align-items: center; }
 @media (max-width: 640px) {
   .motif-footer-terms { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
@@ -298,13 +294,19 @@ html[data-stage-theme] .motif-home .motif-search-field > .motif-submit {
   border-radius: 24px;
   background: transparent;
 }
+.motif-browse-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 26px;
+  margin-bottom: 12px;
+}
 .motif-browse-jump {
   align-self: center;
   display: grid;
   place-items: center;
   width: 44px;
   height: 44px;
-  margin: 0 0 12px;
   color: var(--dia-muted);
 }
 .motif-browse-jump:hover { color: var(--dia-thread); }
@@ -313,14 +315,32 @@ html[data-stage-theme] .motif-home .motif-search-field > .motif-submit {
   z-index: 2;
   width: min(820px, calc(100% - 48px));
   margin-inline: auto;
-  padding: 12px 0 clamp(18px, 2.5vw, 32px);
+  padding: 6px 0 14px;
   text-align: center;
 }
 .motif-search-front[data-expanded="true"] + .motif-search-tools { padding-block: 0 20px; }
 /* 4. 搜索辅助模式条 */
+.motif-search-area[data-expanded="false"] .motif-search-modes {
+  position: absolute;
+  top: calc(100% + 17px);
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+}
+.motif-search-area[data-expanded="false"] .motif-search-modes::before {
+  content: '';
+  position: absolute;
+  inset: -9px -34px;
+  z-index: -1;
+  background: var(--dia-surface);
+  mask-image: radial-gradient(ellipse closest-side, #000 58%, transparent);
+}
+.motif-search-area[data-expanded="true"] .motif-search-modes { padding-top: 8px; }
+.motif-home .motif-search-modes,
+.motif-home .motif-contact-links { font-family: var(--dia-font-reading); }
 html[data-stage-theme] .motif-home .motif-search-actions {
-  gap: 8px;
-  margin-top: 18px;
+  gap: 6px;
+  margin-top: 0;
 }
 .motif-action-dot {
   width: 3px;
@@ -330,8 +350,8 @@ html[data-stage-theme] .motif-home .motif-search-actions {
 }
 html[data-stage-theme] .motif-home .motif-search-actions button {
   width: auto;
-  min-height: 28px;
-  padding: 2px 12px;
+  min-height: 36px;
+  padding: 2px 10px;
   gap: 6px;
   border: 1px solid transparent;
   border-radius: 999px;
@@ -351,7 +371,21 @@ html[data-stage-theme] .motif-home .motif-search-actions button:hover svg {
   color: var(--dia-thread);
 }
 
-/* 5. 分类导航与同源 5 层绒毛滑轨（下拉菜单抬升至前景红线之上） */
+/* 5. 分类导航 */
+.motif-categories[hidden] { display: none; }
+.motif-search-front[data-expanded="false"] + .motif-search-tools {
+  width: min(624px, calc(100% - 36px));
+}
+html[data-stage-theme] .motif-home .motif-search-front[data-expanded="false"] + .motif-search-tools .motif-categories {
+  margin: 0 0 16px;
+  gap: 4px 12px;
+  font: 500 13px/1.5 var(--dia-font-reading);
+}
+.motif-category-group:nth-last-of-type(-n+2) .motif-subcategories { right: 0; left: auto; }
+@media (max-width: 660px) {
+  .motif-category-group .motif-subcategories { left: 50%; transform: translateX(-50%); }
+  .motif-category-group:nth-last-of-type(-n+2) .motif-subcategories { transform: none; }
+}
 html[data-stage-theme] .motif-home .motif-categories {
   position: relative;
   gap: 6px 24px;
@@ -376,15 +410,13 @@ html[data-stage-theme] .motif-home .motif-subcategories {
   box-shadow: 0 12px 26px -12px rgba(36, 35, 34, 0.18);
 }
 
-/* 6. 后区“舞台建构三入口带”：不透明白卡纸景片，真实遮挡穿行其后的红线 */
+/* 6. 舞台搭建入口 */
 .motif-stage-ribbon {
   position: relative;
   z-index: 2;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: clamp(18px, 3vw, 40px);
-  margin-top: clamp(18px, 2.5vw, 32px);
-  padding-top: 6px;
+  gap: 16px;
   text-align: left;
 }
 html[data-stage-theme] .motif-home .motif-stage-entry {
@@ -430,11 +462,17 @@ html[data-stage-theme] .motif-home .motif-stage-entry:is(:hover, :focus-visible)
   color: var(--dia-thread);
   font-variant-numeric: tabular-nums;
 }
+html[data-stage-theme] .motif-home .motif-stage-ribbon > .motif-stage-entry {
+  gap: 6px 8px;
+  padding: 13px 12px 10px;
+  font-family: var(--dia-font-reading);
+}
+.motif-stage-entry strong .dia-action-mark { width: 39px; margin-block: -6px; }
 .motif-stage-entry strong {
   font-family: var(--dia-font-reading);
-  font-size: 16px;
+  font-size: 15px;
   font-weight: 600;
-  letter-spacing: 0.03em;
+  letter-spacing: 0.02em;
   color: var(--dia-text);
 }
 .motif-stage-entry span:last-child {
@@ -455,14 +493,33 @@ html[data-stage-theme] .motif-home .motif-stage-entry:is(:hover, :focus-visible)
   html[data-stage-theme] .motif-home .motif-search-heading::before { left: 1%; right: auto; }
   html[data-stage-theme] .motif-home .motif-search-heading::after { right: 1%; left: auto; }
 }
-@media (max-width: 760px) {
-  .motif-stage-ribbon {
-    grid-template-columns: 1fr;
-    gap: 12px;
+@media (min-width: 597px) and (max-width: 659px) {
+  html[data-stage-theme] .motif-home .motif-stage-ribbon > .motif-stage-entry { padding-inline: 8px; }
+  .motif-stage-ribbon .motif-stage-entry strong { font-size: 14px; gap: 4px; }
+  .motif-stage-entry strong .dia-action-mark { width: 32px; }
+}
+@media (max-width: 596px) {
+  .motif-stage-ribbon { grid-template-columns: 1fr; gap: 8px; }
+  html[data-stage-theme] .motif-home .motif-stage-ribbon > .motif-stage-entry {
+    grid-template-columns: auto auto 1fr;
+    grid-template-rows: auto;
+    min-height: 54px;
+    padding: 9px 12px;
   }
-  html[data-stage-theme] .motif-home .motif-stage-entry {
-    box-shadow: none;
+  .motif-stage-ribbon .motif-stage-entry strong { gap: 9px; }
+  .motif-stage-entry strong .dia-action-mark { width: 34px; order: -1; }
+  .motif-stage-ribbon .motif-stage-entry > span:last-child {
+    grid-column: auto;
+    justify-self: end;
+    align-self: center;
+    padding: 0;
+    background: none;
+    font-size: 11px;
   }
+}
+@media (max-width: 360px) {
+  .motif-stage-entry strong { font-size: 13px; }
+  .motif-stage-ribbon .motif-stage-entry strong { gap: 5px; }
 }
 
 @media (max-width: 480px) {
@@ -473,6 +530,35 @@ html[data-stage-theme] .motif-home .motif-stage-entry:is(:hover, :focus-visible)
     width: clamp(48px, 16vw, 62px);
   }
   .motif-search-front[data-expanded="false"] h1 { white-space: nowrap; }
-  .motif-search-front[data-expanded="false"] h1 > span:first-child { font-size: clamp(39px, 12.4vw, 52px); }
-  .motif-search-front[data-expanded="false"] h1 > span:last-child { font-size: clamp(28px, 8.9vw, 36px); }
+  .motif-search-front[data-expanded="false"] h1 .dia-signature > span:first-child { font-size: clamp(39px, 12.4vw, 52px); }
+  .motif-search-front[data-expanded="false"] h1 .dia-signature > span:last-child { font-size: clamp(28px, 8.9vw, 36px); }
+}
+
+/* The eight shortcuts, three tools and four scenes share the desktop stage. */
+@media (min-width: 761px) {
+  .motif-home { --dia-proscenium: min(86vw, 1410px); }
+  .motif-search-front[data-expanded="false"] + .motif-search-tools {
+    width: var(--dia-proscenium);
+    padding-block: clamp(18px, 1.9vw, 36px) 0;
+  }
+  .motif-stage-ribbon { gap: clamp(22px, 2.7vw, 48px); }
+  html[data-stage-theme] .motif-home .motif-stage-ribbon > .motif-stage-entry {
+    gap: clamp(10px, 1vw, 16px) clamp(10px, 1vw, 16px);
+    padding: clamp(18px, 1.8vw, 32px) clamp(17px, 1.75vw, 30px) clamp(15px, 1.4vw, 26px);
+  }
+  .motif-stage-ribbon .motif-stage-index {
+    width: clamp(28px, 2.55vw, 42px);
+    height: clamp(24px, 2.15vw, 36px);
+    font-size: clamp(13px, 1.06vw, 16px);
+  }
+  .motif-stage-ribbon .motif-stage-entry strong { font-size: clamp(16px, 1.36vw, 21px); }
+  .motif-stage-ribbon .motif-stage-entry strong .dia-action-mark {
+    width: clamp(42px, 4.2vw, 68px);
+    margin-block: -4px;
+  }
+  .motif-stage-ribbon .motif-stage-entry > span:last-child {
+    font-size: clamp(13px, 1.1vw, 16px);
+    padding-top: clamp(11px, .95vw, 16px);
+  }
+  .motif-home .motif-browse-jump { font-size: clamp(14px, 1.06vw, 17px); }
 }

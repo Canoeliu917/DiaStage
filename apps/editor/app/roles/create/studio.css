@@ -1,0 +1,88 @@
+@font-face{font-family:DiaPen;src:url("./vendor/MaShanZheng-Full.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:DiaRole;src:url("./vendor/DiaStageRole.woff2") format("woff2");font-weight:250 900;font-display:swap}
+.sk-page .sk-brand{display:block;font-size:0;width:162px;height:33px;background:url("/visual/ink-stage/zhitai.svg") left center/46px auto no-repeat,url("../../../components/dia-editions/diastage.svg") right center/110px auto no-repeat}
+.sk-page {
+  --ink:#090909;
+  --rule:polygon(0 31%,18% 18%,68% 32%,95% 23%,100% 51%,76% 60%,24% 54%,3% 70%);
+  width:100%;height:100dvh;min-height:580px;background:#fff;color:var(--ink);
+  padding:0 clamp(24px,4vw,90px);
+  font:450 15px/1.4 DiaRole,"Songti SC",SimSun,serif;
+  display:grid;grid-template-rows:clamp(60px,9vh,90px) minmax(0,1fr);
+  -webkit-font-smoothing:antialiased;
+}
+.sk-page,.sk-page *{box-sizing:border-box}
+.sk-page :is(button,input){border:0;background:none;font:inherit;color:inherit;margin:0;padding:0;border-radius:0}
+.sk-page button{position:relative;display:flex;align-items:center;justify-content:center;gap:6px;cursor:pointer;min-height:36px;white-space:nowrap}
+.sk-page button:disabled{opacity:.24;cursor:default}
+.sk-page :focus-visible{outline:1px solid #555;outline-offset:4px}
+.sk-page svg{display:block}
+.sk-page button>svg{width:100%;height:auto;pointer-events:none;transition:transform .16s ease}
+.sk-page button:not(:disabled):hover>svg{transform:translateY(-2px) rotate(-3deg)}
+.sk-page button:active>svg{transform:scale(.94)}
+.sk-page button[aria-pressed=true]::after,.sk-page button[aria-pressed=false]:hover::after{
+  content:"";position:absolute;bottom:-4px;left:18%;right:18%;height:4px;background:#080808;
+  clip-path:polygon(0 50%,10% 21%,71% 8%,100% 50%,66% 51%,84% 79%,35% 63%,3% 95%);
+  transform:rotate(-2deg);pointer-events:none
+}
+.sk-page button[aria-pressed=false]:hover::after{opacity:.28}
+.sk-top,.sk-top nav,.sk-foot{display:flex;align-items:center}
+.sk-top{justify-content:space-between}
+.sk-top nav,.sk-foot{gap:clamp(12px,1.5vw,24px)}
+.sk-top button,.sk-foot button{width:32px}
+.sk-top button:has(.dia-turn),.sk-foot button:last-child{width:25px}
+.sk-layout{
+  position:relative;display:grid;grid-template-columns:clamp(100px,12vw,190px) minmax(0,1fr) clamp(230px,19vw,320px);
+  gap:clamp(8px,2vw,42px);align-items:center;width:100%;max-width:1580px;height:100%;margin:auto;min-height:0
+}
+.sk-steps,.sk-right{margin-bottom:clamp(24px,7vh,80px)}
+.sk-steps{display:grid;justify-items:center;gap:clamp(14px,4vh,52px)}
+.sk-steps button{width:100px;justify-content:flex-start;gap:14px;font-size:17px;letter-spacing:1px}
+.sk-steps button>svg{width:clamp(36px,5.5vh,54px);flex:none}
+.sk-steps button[aria-pressed=true]::after,.sk-steps button[aria-pressed=false]:hover::after{left:calc(clamp(36px,5.5vh,54px) + 11px);right:auto;bottom:5%;width:40px;height:5px}
+.sk-steps button:nth-child(-n+2)[aria-pressed]::after{width:25px}
+.sk-steps button[aria-pressed=true]{font-weight:680}
+.sk-center{display:grid;grid-template-rows:minmax(0,1fr) clamp(55px,10vh,102px);height:100%;min-height:0}
+.sk-paper{min-height:0;position:relative}
+.sk-card{width:100%;height:100%;touch-action:none;user-select:none;cursor:crosshair}
+.sk-card :is([data-wool],[data-tip],.sk-pin),.sk-card:is([data-tool="0"],[data-tool="3"]) [data-felt]{cursor:grab}
+.sk-card:active *{cursor:grabbing}
+.sk-card [data-resize]{cursor:pointer;color:#000}
+.sk-card .sk-pin[data-focus=false]{opacity:0}
+.sk-foot{justify-content:center;align-self:start;padding-top:6px}
+.sk-foot input{width:8em;text-align:center;font:400 22px/1.5 DiaPen,KaiTi,serif;background:linear-gradient(-.5deg,transparent 4%,#777 5%,transparent 7%)}
+.sk-foot input:focus{outline:none;border-bottom:1px solid}
+.sk-layout [role=status]{position:absolute;top:0;right:0;font-size:14px;color:#555}
+.sk-right{display:flex;flex-direction:column;gap:clamp(14px,2.8vh,32px);max-height:calc(100% - 72px);overflow:auto;scrollbar-width:thin;padding:8px 9px 15px;min-width:0}
+.sk-right>*{flex:none}
+.sk-right button{font-size:15px;letter-spacing:.05em}
+.sk-forms,.sk-parts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 8px}
+.sk-forms:not(.sk-heads,.sk-weaves){grid-template-columns:repeat(auto-fit,minmax(40px,1fr))}
+.sk-forms button>svg{height:clamp(46px,7vh,78px)}
+.sk-heads{order:-2}
+.sk-accents{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px 9px}
+.sk-accents button>svg{height:clamp(36px,5vh,52px)}
+.sk-weaves{order:-1}
+.sk-weaves,.sk-line-tools,.sk-limb-tools{grid-template-columns:repeat(4,minmax(0,1fr))}
+.sk-weaves button>svg{height:clamp(32px,4.5vh,52px)}
+.sk-tools,.sk-actions{display:flex;align-items:center;justify-content:space-around;gap:4px 10px;flex-wrap:wrap}
+.sk-actions button,.sk-tools button{padding:0 4px}
+.sk-actions button>svg,.sk-tools button>svg{width:28px}
+.sk-actions button:not(:disabled):hover{color:#6b6b6b}
+.sk-parts button{flex-direction:column}
+.sk-vertical{transform:rotate(90deg)}
+.sk-adjust{display:grid;gap:clamp(4px,1.15vh,15px);order:1}
+.sk-right[data-mode="3"] .sk-actions{order:2}
+.sk-range{display:grid;grid-template-columns:2.6em 1fr 2.5em;align-items:center;gap:8px;min-height:26px;font-size:14px}
+.sk-right[data-mode="2"] .sk-range{grid-template-columns:2.6em 1fr}
+.sk-right[data-mode="2"] output{display:none}
+.sk-range output{text-align:right;color:#555;font:italic 15px/1.2 Georgia,serif;font-variant-numeric:tabular-nums}
+.sk-range input{appearance:none;width:100%;cursor:ew-resize;min-width:0;height:24px;touch-action:none;background:linear-gradient(179.6deg,transparent 46%,#1a1a1a 48% 51%,transparent 54%)}
+.sk-range input::-webkit-slider-thumb{appearance:none;width:10px;height:17px;background:#000;clip-path:polygon(48% 0,88% 7%,55% 92%,13% 100%,32% 27%,9% 71%)}
+.sk-range input::-moz-range-thumb{width:4px;height:14px;background:#000;border:none;transform:skewX(-10deg)}
+.sk-dry svg{width:100%}
+@media(max-height:760px){
+  .sk-right{gap:12px}
+  .sk-adjust{gap:3px}
+  .sk-steps{gap:3vh}
+  .sk-page .sk-range{min-height:23px}
+}

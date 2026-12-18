@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 762 1048" preserveAspectRatio="none">
+  <title>门框，右边在指间穿过</title>
+  <style>
+    @media (max-width: 170px) { path:first-child { stroke-width: 9.5 } }
+    @media (max-width: 105px) { path:first-child { stroke-width: 13 } }
+  </style>
+  <g stroke="#151312" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path stroke-width="7.5" d="M255 380 251 138Q382 123 648 83L661 357M661 411Q669 729 668 1017M254 523 252 670"/>
+    <path stroke-width="3.65" d="M232 146 268 136 672 70 685 397M679 529 689 1020 610 1019M240 162 244 371M238 541 239 663M269 387 262 165Q381 151 633 111L642 239M266 519 267 638"/>
+    <path stroke-width="2" d="M233 155Q251 157 270 177M280 172 505 130M541 125 637 111 656 88M671 81 676 281M684 427 687 834M656 654 660 890M572 1027 694 1021"/>
+    <path fill="#151312" d="M241 131 260 148 263 272 252 158 224 135 245 141ZM616 92 652 81 668 74 658 102 662 210 648 98ZM665 876 676 1010 702 1022 594 1025 658 1013Z"/>
+  </g>
+</svg>

@@ -1,3 +1,4 @@
+import { localAccountStorageKey } from '../auth/local-account'
 import { expect, test } from 'bun:test'
 import { parseStageText, SceneContextSummarySchema } from '@pascal-app/core/stage'
 import { IDBFactory, IDBKeyRange } from 'fake-indexeddb'
@@ -148,7 +149,7 @@ test('real feedback v2 to v3 upgrade preserves old raw records, embedded Build a
       builds: [{ ...build, envelope: { schemaVersion: 999, originalUnknownField: ['keep', 1] } }],
     }
 
-    const opening = indexedDB.open('diastage-rehearsal-feedback', 2)
+    const opening = indexedDB.open(localAccountStorageKey('diastage-rehearsal-feedback'), 2)
     opening.onupgradeneeded = () => {
       for (const [name, keyPath] of OLD_STORES)
         opening.result.createObjectStore(name, { keyPath }).createIndex('sceneId', 'sceneId')
@@ -214,7 +215,7 @@ test('real feedback v2 to v3 upgrade preserves old raw records, embedded Build a
       },
     })
     site.metadata.diastageRehearsalVersions = [version]
-    const journalOpening = indexedDB.open('diastage-scene-journal', 2)
+    const journalOpening = indexedDB.open(localAccountStorageKey('diastage-scene-journal'), 2)
     journalOpening.onupgradeneeded = () => {
       journalOpening.result.createObjectStore('heads', { keyPath: 'id' })
       journalOpening.result.createObjectStore('checkpoints')

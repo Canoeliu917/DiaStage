@@ -55,7 +55,8 @@ function sceneDatabasePath(env: NodeJS.ProcessEnv) {
 export function contributionDirectory(env: NodeJS.ProcessEnv = process.env) {
   const database = sceneDatabasePath(env)
   if (database === ':memory:') throw new ContributionError('投稿需要可写入的数据目录。', 500)
-  return join(dirname(resolve(database)), 'motif-contributions')
+  // Uploads live next to the runtime database, outside the server bundle.
+  return join(dirname(resolve(/* turbopackIgnore: true */ database)), 'motif-contributions')
 }
 
 async function privateFile(path: string, bytes: Uint8Array | string) {

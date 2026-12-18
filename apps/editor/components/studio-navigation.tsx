@@ -1,7 +1,8 @@
 'use client'
 
+import { TurnArrow } from './dia-editions/turn-arrow'
 import { runRedo, runUndo, useEditor, useIsMobile, useSidebarStore } from '@pascal-app/editor'
-import { Ellipsis, Hammer, History, Layers, Redo2, ScanLine, Undo2 } from 'lucide-react'
+import { Ellipsis, Hammer, History, Layers, ScanLine } from 'lucide-react'
 import Image from 'next/image'
 import Link from 'next/link'
 import type { ReactNode } from 'react'
@@ -67,8 +68,7 @@ export function StudioNavigation({
         onClick={() => runUndo()}
         disabled={exclusive}
       >
-        <Undo2 size={15} />
-        撤销
+        <TurnArrow />
       </button>
       <button
         type="button"
@@ -78,8 +78,7 @@ export function StudioNavigation({
         onClick={() => runRedo()}
         disabled={exclusive}
       >
-        <Redo2 size={15} />
-        重做
+        <TurnArrow forward />
       </button>
       <button type="button" onClick={() => openStudioPanel('versions')} disabled={exclusive}>
         <History size={16} />

@@ -109,6 +109,9 @@ test('paper preview occludes rear edges and retains grid, tool colors, and origi
   const [outline, red, gridCopy, toolCopy] = display.scene.children as Mesh[]
   expect(display.scene.background?.getHexString()).toBe('ffffff')
   expect(outline.material.depthTest).toBe(true)
+  expect(outline.material.maskNode).toBeTruthy()
+  expect(outline.material.color.getHexString()).toBe('151312')
+  expect(red.material.color.getHexString()).toBe('87080a')
   expect((outline.children[0] as Mesh).geometry).toBe(geometry)
   const face = outline.children[0] as Mesh
   const paper = face.material
@@ -120,11 +123,48 @@ test('paper preview occludes rear edges and retains grid, tool colors, and origi
   grid.visible = false
   display.sync(root, new Set([prop]))
   expect(display.scene.children).not.toContain(gridCopy)
-  expect(outline.material.color.getHexString()).toBe('b91f37')
+  expect(outline.material.color.getHexString()).toBe('b70b0e')
   expect(face.material).not.toBe(paper)
   display.sync(root, new Set())
   expect(face.material).toBe(paper)
+  display.sync(root, new Set(), new Set([prop]))
+  expect(outline.material.color.getHexString()).toBe('9a090c')
+  original.color.set('#101010')
+  display.sync(root, new Set())
+  expect(face.material).not.toBe(paper)
+  original.color.set('#bbb7aa')
   display.dispose()
   grid.visible = true
   expect(JSON.stringify(root.toJSON())).toBe(before)
+})
+
+test('dry ink rests on the floor, follows a moving foot and disappears when lifted', () => {
+  const root = new Group()
+  root.name = 'scene-renderer'
+  const foot = new Mesh(new BoxGeometry(0.04, 0.5, 0.04), new MeshBasicMaterial())
+  const platform = new Mesh(new BoxGeometry(5, 0.1, 3), new MeshBasicMaterial())
+  foot.position.set(1, 0.25, -0.4)
+  platform.position.y = 0.05
+  root.add(foot, platform)
+  const display = createBlackLineScene(true)
+  display.sync(root, new Set())
+  const [line, floor] = display.scene.children
+  const mark = line.children[1] as Mesh
+  expect(mark.visible).toBe(true)
+  expect(floor.children).toHaveLength(1)
+  expect(foot.children).toHaveLength(0)
+  root.position.x = -2
+  display.sync(root, new Set())
+  display.scene.updateMatrixWorld(true)
+  expect(mark.matrixWorld.elements[12]).toBeCloseTo(-0.945)
+  expect(mark.matrixWorld.elements[14]).toBeCloseTo(-0.4)
+  foot.position.y += 1
+  display.sync(root, new Set())
+  expect(mark.visible).toBe(false)
+  let disposed = false
+  mark.geometry.addEventListener('dispose', () => {
+    disposed = true
+  })
+  display.dispose()
+  expect(disposed).toBe(true)
 })

@@ -2,6 +2,8 @@ import { ArrowRight } from 'lucide-react'
 import { headers } from 'next/headers'
 import Image from 'next/image'
 import Link from 'next/link'
+import { Duet } from '@/app/roles/duet'
+import { Gesture } from '@/components/dia-editions/animated-marks'
 import { AccountMenu } from '@/components/account-panel'
 import { CreateSceneButton } from '@/components/save-button'
 import { StageDrawing } from '@/components/stage-entry/stage-drawing'
@@ -60,7 +62,10 @@ export default async function ScenesPage({
             <p className="dia-gallery-kicker" lang="en">
               Selected stages
             </p>
-            <h1>我的剧目</h1>
+            <h1>
+              我的剧目
+              <Gesture stamp="archive-info" />
+            </h1>
             <p>从观众席，收藏每一座正在成形的舞台。</p>
           </div>
           <CreateSceneButton />
@@ -72,7 +77,8 @@ export default async function ScenesPage({
 
         {scenes.length === 0 ? (
           <div className="ds-library-empty">
-            <div className="ds-empty-stage" aria-hidden="true">
+            <div className="ds-empty-stage">
+              <Duet id="S17" alt="换景的黑场" />
               <StageDrawing />
             </div>
             <h2>从一座空舞台开始。</h2>

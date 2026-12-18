@@ -1,6 +1,7 @@
 'use client'
 
-import { ArrowLeft, ArrowRight, ArrowUpRight, X } from 'lucide-react'
+import { TurnArrow } from '../../components/dia-editions/turn-arrow'
+import { ArrowUpRight, X } from 'lucide-react'
 import Link from 'next/link'
 import { useRef, useState } from 'react'
 import styles from './atlas.module.css'
@@ -93,11 +94,11 @@ export function Atlas({ dimension }: { dimension: Dimension }) {
           </details>
         </article>
         <footer>
-          <button type="button" onClick={() => turn(-1)}><ArrowLeft size={16} />上一幅</button>
+          <button aria-label="上一幅" title="上一幅" type="button" onClick={() => turn(-1)}><TurnArrow page /></button>
           <Link prefetch={false} href={`/roles?dimension=${dimension}&hand=${hand}`}>
             带入练习<ArrowUpRight size={16} />
           </Link>
-          <button type="button" onClick={() => turn(1)}>下一幅<ArrowRight size={16} /></button>
+          <button aria-label="下一幅" title="下一幅" type="button" onClick={() => turn(1)}><TurnArrow page forward /></button>
         </footer>
       </dialog>
     </section>

@@ -70,7 +70,13 @@ test('specific topics do not return generic directories on a shared theatre frag
     expect(result.results.map(({ id }) => id)).not.toContain('dm-resource-ncpa-opera-highlights')
     expect(result.results.map(({ id }) => id)).not.toContain('dm-resource-nt-collection-schools')
   }
-  expect(searchDiaMotif({ query: '戏剧', category: 'videos' }).results).toHaveLength(0)
+  const videos = searchDiaMotif({ query: '戏剧', category: 'videos' }).results
+  expect(videos.map(({ id }) => id)).toContain('video-cctv-dangde-nver-huangmei-20251225')
+  for (const video of videos) {
+    expect(video.recordType).toBe('resource')
+    expect(video.completeVersion?.coverage).toBe('full')
+    expect(sourceRegion(video.url!)).not.toBeNull()
+  }
 })
 
 test('named plays constrain sources instead of matching only the word script', () => {

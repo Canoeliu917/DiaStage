@@ -13,7 +13,7 @@ export function StageDrawing() {
       <title>舞台空间规格示意</title>
       <defs>
         <pattern id={yarnId} width="42" height="5" y="107.5" patternUnits="userSpaceOnUse">
-          <rect width="42" height="5" fill="#b81b22" />
+          <rect width="42" height="5" fill="var(--dia-thread)" />
           <image
             href="/visual/ink-stage/yarn.webp"
             width="42"

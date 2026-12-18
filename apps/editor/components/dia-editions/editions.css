@@ -1,328 +1,111 @@
-/* A clear centre for the search and the two original actors, with two bands for artwork. */
-.motif-search-front .motif-header:has(.dia-editions) { z-index: 4; }
-.dia-editions {
-  position: absolute;
-  z-index: 5;
-  left: 50%;
-  top: 14px;
-  display: flex;
-  align-items: center;
-  gap: clamp(16px, 1.8vw, 30px);
-  transform: translateX(-50%);
-  white-space: nowrap;
-}
-.dia-editions button:focus-visible, .dia-scene button:focus-visible {
+/* The actors share a single stage above the illustrated index. */
+.motif-search-front .motif-header { z-index: 4; }
+.dia-scene button:focus-visible {
   outline: 2px solid var(--dia-thread);
   outline-offset: 4px;
 }
-.dia-editions button, .dia-scene button {
+.dia-scene button {
   cursor: pointer;
   position: relative;
   font: 500 15px/1.45 var(--dia-font-reading);
   color: var(--dia-text);
   touch-action: manipulation;
 }
-.dia-editions button {
-  min-height: 40px;
-  font-size: 14px;
-  color: var(--dia-muted);
-  padding: 4px 1px;
-}
-.dia-editions button[aria-pressed="true"], .dia-editions button:hover,
 .dia-scene button:is(:hover,:focus-visible) { color: var(--dia-thread); }
-.dia-editions button[aria-pressed="true"]::after {
-  content: "";
-  position: absolute;
-  inset: auto 0 5px;
-  height: 4px;
-  background: var(--dia-woven-strand);
-  mask: var(--dia-strand-mask);
-  rotate: -2deg;
+.motif-home .motif-browse-jump {
+  display: flex;
+  justify-content: center;
+  gap: 9px;
+  width: auto;
+  padding-inline: 12px;
+  font: 500 13px/1.5 var(--dia-font-reading);
+}
+@media (max-width: 680px) {
+  html[data-stage-theme] .motif-home .motif-header {
+    flex-wrap: wrap;
+    padding: 9px 5vw;
+    gap: 0 6px;
+  }
+  .motif-home .motif-header nav { width: 100%; justify-content: space-between; }
 }
 .dia-scene {
   position: absolute;
   z-index: 3;
-  inset: 70px 0 100px;
+  inset: var(--header) 0 56px;
   pointer-events: none;
 }
-html[data-dia-art] {
-  --ink-atlas: url("/visual/editions/atlas.webp");
-  --ink-cast: url("/visual/editions/cast.webp");
-  --rub: url("/visual/editions/rub.webp");
+html[data-dia-art] .motif-search-heading::before,
+html[data-dia-art] .motif-search-heading::after { filter: var(--dia-figure-filter); }
+html[data-dia-art] .motif-search-heading::before {
+  background-image: url("/visual/ink-stage/player-offer.svg");
+}
+html[data-dia-art] .motif-search-heading::after {
+  background-image: url("/visual/ink-stage/player-hold.svg");
+}
+html[data-dia-art] .dia-account-page::before {
+  background-image: url("./E03.svg");
+}
+@media (min-width: 800px) {
+  html[data-dia-art] .photo-stage-intro::after {
+    background-image: url("./P19.svg");
+  }
+}
+html[data-dia-art] .motif-search-area[data-expanded="true"] .motif-search-heading::before {
+  background-image: url("/visual/ink-stage/player-lookup.svg");
+}
+html[data-dia-art] .dia-account-page:has(.dia-account-tabs button:nth-child(2)[aria-pressed="true"])::before {
+  background-image: url("./S12.svg");
+}
+html[data-dia-art] .dia-space-dialog[data-entry="manual"] h2 > i {
+  --player: url("/visual/ink-stage/player-build.svg");
+}
+html[data-dia-art] .dia-scene-gallery .ds-library-heading h1 > i {
+  --player: url("/visual/ink-stage/player-archive.svg");
+}
+html[data-dia-art] .dia-roles > header h1::after {
+  content: "";
+  --player: url("/visual/ink-stage/player-gacha.svg");
+}
+@media (max-width: 799px) {
+  html[data-dia-art] .photo-stage-intro h1 > i {
+    background: url("./P19.svg") center / contain no-repeat;
+    filter: var(--dia-figure-filter);
+    width: 2.2em;
+    aspect-ratio: 250 / 205;
+  }
+  html[data-dia-art] .photo-stage-intro h1 > i .dia-gesture { display: none; }
+}
+html[data-dia-art] .dia-space-dialog[data-entry="manual"] h2 > i,
+html[data-dia-art] .dia-scene-gallery .ds-library-heading h1 > i,
+html[data-dia-art] .dia-roles > header h1::after {
+  display: inline-block;
+  vertical-align: middle;
+  width: clamp(52px, 2.2em, 116px);
+  aspect-ratio: 250 / 205;
+  margin-left: .32em;
+  background: var(--player) center / contain no-repeat;
+  filter: var(--dia-figure-filter);
+  pointer-events: none;
+}
+html[data-dia-art] .dia-space-dialog[data-entry="manual"] h2 > i .dia-gesture,
+html[data-dia-art] .dia-scene-gallery .ds-library-heading h1 > i .dia-gesture { display: none; }
+@media (max-width: 380px) {
+  .motif-home .dia-space-dialog[data-entry="manual"] { padding-inline: 14px; }
+  .motif-home .dia-space-dialog[data-entry="manual"] h2 { font-size: 18px; }
 }
 .dia-scene button { pointer-events: auto; }
 .dia-scene > div {
-  width: min(1170px, 88%);
   height: 100%;
   margin: auto;
   position: relative;
 }
-.dia-scene button i {
+.dia-scene button i, .dia-result-mark i {
   display: block;
   width: 100%;
   height: 100%;
-  background: var(--ink-cast) var(--pos,0 0)/400% 200% no-repeat;
   mix-blend-mode: multiply;
 }
-.dia-scene [data-stamp="camera"] { --pos: 33.33% 0; }
-.dia-scene [data-stamp="idea"] { --pos: 66.67% 0; }
-.dia-scene [data-stamp="curtain"] { --pos: 100% 0; }
-.dia-scene [data-stamp="horn"] { --pos: 0 100%; }
-.dia-scene [data-stamp="plane"] { --pos: 33.33% 100%; }
-.dia-scene [data-stamp="light"] { --pos: 66.67% 100%; }
-.dia-scene [data-stamp="flag"] { --pos: 100% 100%; }
 
-/* 01 */
-.dia-wall svg { position: absolute; inset: 0; width: 100%; height: 100%; fill: none; stroke: var(--dia-thread); }
-.dia-wall path { vector-effect: non-scaling-stroke; stroke-width: 1.25; }
-.dia-wall path + path { stroke-width: .85; opacity: .72; }
-.dia-wall .dia-slip {
-  --size: clamp(74px, 12svh, 122px);
-  position: absolute;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: .5em;
-  width: clamp(115px, 13.5%, 164px);
-  height: var(--size);
-  translate: -50% -24%;
-  box-shadow: 0 2px 4px #56331715, 0 5px 15px #56331709;
-  transform-origin: 50% 10%;
-  border: 1px solid #b1a69288;
-  background: linear-gradient(106deg,#fffdf8,#f6f1e7 58%,#fffdf4);
-  color: #312b26;
-  font-size: clamp(15px, 1.25vw, 20px);
-}
-.dia-slip::before {
-  content: "";
-  position: absolute;
-  top: -4px;
-  left: 48%;
-  width: 8px;
-  height: 8px;
-  border-radius: 60% 40% 50% 50%;
-  background: radial-gradient(circle at 35% 25%,#fa7068,#981420 58%,#5d1518);
-  box-shadow: 1px 2px 2px #48301f44;
-}
-.dia-wall .dia-slip:nth-of-type(3n) {
-  width: clamp(100px, 11%, 126px);
-  height: calc(1.16 * var(--size));
-}
-.dia-wall .dia-slip i { width: 37%; height: auto; aspect-ratio: 1; background-image: var(--ink-atlas); background-size: 200% 200%; }
-.dia-slip[data-stamp="chair"] { --pos: 100% 0; }
-.dia-slip[data-stamp="hands"] { --pos: 0 100%; }
-.dia-slip[data-stamp="bird"] { --pos: 100% 100%; }
-.dia-wall .dia-slip[data-stamp="type"] { flex-direction: column; gap: 1px; }
-.dia-wall .dia-slip[data-stamp="hands"] { width: min(17%,186px); gap: 4px; }
-.dia-wall .dia-slip[data-stamp="hands"] i { width: 30%; }
-.dia-wall .dia-slip[data-stamp="type"] i { width: 66%; height: 33%; aspect-ratio: auto; background: var(--rub) center 86% / 100% 835% no-repeat; }
-.dia-slip span { display: block; white-space: nowrap; text-align: left; }
-.dia-slip small { display: block; margin: 0 0 .4em; font: 400 11px/1.3 var(--dia-font-ui); color: #775049; }
-
-@media (min-width: 1100px) {
-  .dia-slip span::after {
-    content: "";
-    display: block;
-    height: .55em;
-    margin-top: .35em;
-    background: repeating-linear-gradient(0deg,#66574e60 0 1px,transparent 1px 3px);
-  }
-  .dia-wall .dia-slip:is(:hover,:focus-visible) { box-shadow: 2px 8px 14px #301c1226; }
-}
-
-/* 02 */
-.dia-manuscript { --leaf-height: min(21svh, 210px); }
-.dia-leaf {
-  position: absolute;
-  top: 3%;
-  left: 14%;
-  width: var(--leaf-height);
-  aspect-ratio: 1;
-  background: var(--ink-atlas) 0 0 / 200% 200% no-repeat;
-  rotate: -14deg;
-  mix-blend-mode: multiply;
-}
-.dia-fragment {
-  position: absolute;
-  top: 4%;
-  left: 30%;
-  width: 65%;
-  columns: 2;
-  column-gap: 7%;
-  font: 400 clamp(13px, 1.6svh, 17px)/1.45 var(--dia-font-reading);
-  color: #46413b;
-}
-.dia-fragment small { display: block; margin: 0 0 6px; font-size: 1.1em; font-weight: 690; }
-.dia-fragment p { margin: 0 0 .65em; break-inside: avoid; }
-.dia-fragment p:nth-of-type(3) { break-before: column; }
-.dia-fragment p:nth-of-type(4) { position: relative; }
-.dia-fragment p:nth-of-type(4)::after {
-  content: "";
-  position: absolute;
-  inset: 53% 24% -10% -11%;
-  background: var(--rub) center bottom / 100% 1100% no-repeat;
-  mix-blend-mode: multiply;
-  rotate: -3deg;
-}
-.dia-margins, .dia-marks, .dia-ensemble {
-  display: grid;
-  grid-template-columns: repeat(4,minmax(0,1fr));
-  grid-template-rows: max-content max-content;
-  align-content: space-between;
-  justify-items: center;
-  padding-block: clamp(22px, 5svh, 92px) clamp(32px, 6svh, 92px);
-}
-.dia-margins {
-  position: absolute;
-  width: 88%;
-  left: 6%;
-  bottom: 11%;
-  padding: 0;
-  grid-template-columns: repeat(3,minmax(0,1fr));
-}
-.dia-margins button { text-align: left; padding: 10px 12px; rotate: -5deg; }
-.dia-margins button:nth-child(2) { rotate: 2deg; margin-top: 1.1em; }
-.dia-margins span { display: block; font-size: clamp(18px,1.95vw,30px); font-style: italic; color: var(--dia-thread); }
-.dia-margins em { display: block; font: 500 14px/1.5 var(--dia-font-ui); }
-.dia-margins button::after {
-  content: "";
-  display: block;
-  height: clamp(22px,3.6vh,36px);
-  width: 115%;
-  background: var(--rub) center 85% / 100% 1100% no-repeat;
-  mix-blend-mode: multiply;
-}
-.dia-margins button:is(:hover,:focus-visible) em { text-decoration: underline; text-underline-offset: .4em; }
-
-/* 03 */
-.dia-marks button {
-  display: grid;
-  grid-template-columns: 1fr auto;
-  gap: .4em;
-  align-items: baseline;
-  font-size: clamp(19px,2.15vw,32px);
-  text-align: left;
-  padding: .3em 0;
-  width: 78%;
-}
-.dia-marks button i { display: none; }
-.dia-marks small { grid-area: 1/2; font: 500 14px/1 var(--dia-font-ui); color: var(--dia-thread); }
-.dia-marks button::after {
-  content: "";
-  grid-column: 1 / -1;
-  height: clamp(27px,5svh,60px);
-  background: var(--rub) center var(--row,0%) / 100% 860% no-repeat;
-  mix-blend-mode: multiply;
-}
-.dia-marks button:nth-child(4n+2) { --row: 16%; }
-.dia-marks button:nth-child(4n+3) { --row: 32%; }
-.dia-marks button:nth-child(4n) { --row: 48%; }
-.dia-marks button:is(:hover,:focus-visible)::after { rotate: -3deg; }
-
-/* 04 */
-.dia-ensemble button { display: flex; align-items: center; flex-direction: column; gap: 6px; }
-.dia-ensemble button:nth-child(even) { translate: 0 -8px; }
-.dia-ensemble button:nth-child(3n) { rotate: 3deg; }
-.dia-ensemble button i {
-  width: clamp(62px, 12svh, 140px);
-  height: auto;
-  aspect-ratio: 1;
-}
-.dia-ensemble button:is(:hover,:focus-visible) span { text-decoration: underline; text-underline-offset: .35em; }
-@media (max-width: 1090px) {
-  .dia-editions { top: 65px; }
-  .motif-search-front[data-expanded="true"] .motif-header { margin-bottom: 36px; }
-  .dia-scene { inset-block-start: 108px; }
-  .dia-scene > div { width: 93%; }
-  .dia-wall .dia-slip { width: 15%; gap: 2px; }
-  .dia-wall .dia-slip:nth-of-type(3n) { width: 15%; }
-  .dia-fragment { left: 25%; width: 75%; }
-  .dia-leaf { left: 3%; width: min(21vw, 17svh); }
-  .dia-fragment { font-size: 13px; line-height: 1.38; }
-  .dia-marks, .dia-ensemble { padding-block: 2.5svh 4svh; }
-  .dia-ensemble button i { width: min(11svh, 12vw); }
-}
-@media (min-width: 741px) and (max-height: 810px) {
-  .dia-fragment { top: 2%; font-size: 13px; line-height: 1.35; }
-  .dia-manuscript { --leaf-height: 19svh; }
-  .dia-wall .dia-slip { --size: 10svh; }
-  .dia-wall .dia-slip:nth-of-type(n+6) { translate: -50% 0; }
-  .dia-scene .dia-slip i { width: 29%; }
-  .dia-margins { bottom: 6%; }
-}
-@media (max-width: 740px) {
-  .dia-editions { left: 5%; width: 90%; gap: 4px; transform: none; justify-content: space-between; }
-  .motif-home .dia-editions > button { font-size: clamp(12px,3.35vw,14px); }
-  .dia-scene { inset-block: 125px max(95px,13svh); }
-  .dia-scene > div { width: 88%; }
-  .dia-scene .dia-wall { display: grid; grid-template-columns: repeat(3,1fr); grid-template-rows: auto 1fr auto auto; gap: 10px; }
-  .dia-wall svg { display: none; }
-  .dia-wall .dia-slip:nth-of-type(n) {
-    position: relative;
-    left: auto !important;
-    top: auto !important;
-    translate: none;
-    width: 100%;
-    height: clamp(48px,8.5svh,76px);
-    font-size: clamp(14px,3.6vw,17px);
-    gap: 3px;
-  }
-  .dia-slip:nth-of-type(4) { grid-row: 3; }
-  .dia-slip:nth-of-type(5) { grid-row: 3; }
-  .dia-slip:nth-of-type(6) { grid-row: 3; }
-  .dia-slip:nth-of-type(n+7) { grid-row: 4; }
-  .dia-slip small { display: none; }
-  .dia-wall .dia-slip i { max-width: 38px; }
-  .dia-wall .dia-slip[data-stamp="hands"] { flex-direction: column; }
-  .dia-wall .dia-slip[data-stamp="hands"] i { max-width: clamp(18px,3svh,28px); }
-  .dia-marks, .dia-ensemble { padding-block: 2svh 4svh; }
-  .dia-ensemble button i { width: min(16vw,10svh); }
-  .dia-scene .dia-ensemble button { font-size: 14px; gap: 1px; translate: none; }
-  .dia-marks button { display: block; font-size: clamp(14px,3.9vw,20px); line-height: 1.5; width: 92%; text-align: center; }
-  .dia-marks small { display: block; margin-bottom: .5em; font-size: 11px; }
-  .dia-marks button::after { display: block; height: 22px; margin-top: .45em; }
-  .dia-margins { width: 100%; left: 0; bottom: 2%; }
-  .dia-margins button { padding: 0; }
-  .dia-margins span { max-width: 5em; font-size: clamp(15px,4.5vw,20px); line-height: 1.55; }
-  .dia-margins em { margin-top: .5em; font-size: 12px; }
-  .dia-margins button::after { width: 100%; height: 19px; }
-  .dia-leaf { left: 0; top: 3%; width: min(30vw,14svh); }
-  .dia-fragment { top: 4%; left: 38%; width: 62%; columns: 1; font-size: 14px; }
-  .dia-fragment p:nth-of-type(n+2) { display: none; }
-}
-@media (max-width: 540px) {
-  .dia-editions { top: 89px; }
-  .dia-scene { inset-block: 137px max(102px,16.5svh); }
-  .dia-ensemble button i { width: min(15vw,8svh); }
-  .dia-scene .dia-ensemble button { font-size: 13px; }
-}
-@media (max-width: 740px) and (max-height: 720px) {
-  .dia-marks, .dia-ensemble { padding-block: 0 1svh; }
-  .dia-marks small { display: none; }
-  .dia-margins button:nth-child(2) { margin-top: 0; }
-  .dia-margins button::after { height: 12px; }
-  .dia-marks button::after { height: 14px; }
-  .dia-scene .dia-slip { rotate: none !important; }
-  .dia-wall .dia-slip:nth-of-type(-n+3) { height: 45px; flex-direction: row; }
-  .dia-wall .dia-slip[data-stamp="hands"] i { width: 24%; }
-  .dia-scene .dia-ensemble button:nth-child(4) { translate: -19px -10px; }
-  .dia-ensemble button:nth-child(-n+4) i { width: clamp(28px,4.6svh,36px); }
-  .dia-leaf { width: min(24vw,13svh); top: 1%; left: 8%; }
-  .dia-fragment { top: 1%; font-size: 12px; line-height: 1.35; }
-  .dia-fragment small { display: none; }
-}
-@media (max-height: 650px) {
-  .motif-home .motif-search-front[data-expanded="false"] { min-height: 640px; }
-}
-@media (min-width: 741px) and (max-height: 700px) {
-  html[data-dia-art] .motif-search-front[data-expanded="false"] { min-height: 700px; }
-}
-@media (min-width: 741px) and (max-width: 1130px) and (max-height: 810px) {
-  .dia-fragment p:nth-of-type(2), .dia-fragment p:nth-of-type(4) { display: none; }
-  .dia-fragment { top: 5%; }
-  .dia-ensemble button i { width: 9svh; }
-  .dia-wall .dia-slip:nth-of-type(-n+5) { translate: -50% -68%; }
-}
 @media (max-width: 380px) {
   html[data-stage-theme] .motif-home .motif-search-field { padding-inline: 13px 8px; gap: 6px; }
 }
@@ -331,244 +114,386 @@ html[data-dia-art] {
   .motif-home #motif-query::placeholder { font-size: 13px; }
 }
 
-/* Give the script a left margin and stack the director's revisions on the right. */
-@media (min-width: 1200px) and (min-height: 680px) {
-  html[data-stage-theme][data-dia-art="notes"] .motif-home .motif-search-area[data-expanded="false"] {
-    width: min(39.5vw, 680px);
-    margin-inline: auto 16.9vw;
-  }
-  html[data-stage-theme][data-dia-art="score"] .motif-home .motif-search-area[data-expanded="false"] {
-    width: min(40vw, 650px);
-    margin-inline: 17.5vw auto;
-  }
-  .dia-scene .dia-manuscript {
-    position: absolute;
-    left: 2.5%;
-    top: 7%;
-    width: min(24vw, 49svh);
-    height: 86%;
-    font-size: clamp(13px, min(1.07vw, 1.98svh), 19px);
-  }
-  .dia-leaf {
-    left: 37%;
-    top: -4%;
-    translate: -50% 0;
-    rotate: 0deg;
-    height: 100%;
-    width: auto;
-    mask-image: linear-gradient(#000 9%,#0003 26%,#0003 80%,#000c);
-  }
-  .dia-fragment {
-    top: 20%;
-    left: 0;
-    width: 100%;
-    columns: auto;
-    font-size: 1em;
-    line-height: 1.67;
-  }
-  .dia-fragment small { font-size: .92em; letter-spacing: .16em; }
-  .dia-fragment p { margin: .72em 0 0; }
-  .dia-fragment p:nth-of-type(3) { break-before: auto; }
-  .dia-fragment p:nth-of-type(4)::after { display: none; }
-  .dia-margins {
-    display: block;
-    left: 56%;
-    top: 21%;
-    width: 44%;
-    height: 66%;
-  }
-  .dia-margins button {
-    position: absolute;
-    top: 5%;
-    left: 0;
-    padding: 0;
-    white-space: nowrap;
-    color: var(--dia-thread);
-    rotate: -9deg;
-  }
-  .dia-margins button:nth-child(2) { top: 38%; left: 10%; margin: 0; rotate: -6deg; }
-  .dia-margins button:nth-child(3) { top: 79%; left: -6%; }
-  .dia-margins span { font-size: clamp(15px, min(1.28vw,2.25svh),23px); }
-  .dia-margins em { padding-left: .6em; font-size: clamp(12px, .95vw, 16px); }
-  .dia-margins button::before {
-    content: "";
-    position: absolute;
-    right: 103%;
-    top: 33%;
-    width: 4em;
-    height: 9px;
-    border-bottom: 1px solid currentColor;
-    border-radius: 50%;
-    rotate: 5deg;
-    pointer-events: none;
-  }
-  .dia-margins button::after {
-    position: absolute;
-    left: -46%;
-    top: 100%;
-    width: 146%;
-    height: 1.65em;
-    background-position: center 86.8%;
-    pointer-events: none;
-  }
-  .dia-scene .dia-marks {
-    position: absolute;
-    inset: 7% 3.5% auto auto;
-    width: 23%;
-    height: 86%;
-    padding: 0;
-    grid-template: repeat(8,1fr) / 100%;
-    justify-items: stretch;
-  }
-  .dia-marks button {
-    display: flex;
-    align-items: center;
-    gap: .8em;
-    width: auto;
-    padding: 0;
-    font-size: clamp(14px,1.23vw,21px);
-    rotate: -2deg;
-  }
-  .dia-marks button:nth-child(2n) { rotate: 2deg; margin-left: 1.5em; }
-  .dia-marks button:nth-child(3n) { rotate: -1deg; margin-left: -1em; }
-  .dia-marks button::after { display: none; }
-  .dia-marks span { order: 1; min-width: 4em; }
-  .dia-scene .dia-marks button i {
-    display: block;
-    width: auto;
-    flex: 1;
-    height: 80%;
-    background: var(--rub) center var(--row,1.7%) / 100% 800% no-repeat;
-  }
-  .dia-marks i::after {
-    content: "";
-    display: block;
-    margin-top: -.58em;
-    height: 56%;
-    background: var(--rub) center 72.7% / 100% 800% no-repeat;
-    opacity: .62;
-  }
-  .dia-ensemble button:first-child { translate: 0 .6em; }
-  .dia-ensemble button:nth-child(3n+2) { translate: -9% -.7em; }
-}
-
-@media (min-width: 1100px) and (max-height: 810px) {
-  .dia-ensemble button:nth-child(4) { translate: 0 -32px; }
-}
-
-/* Keep the marks on the paper around the controls, away from the drawing canvas. */
-html[data-dia-art="archive"] {
-  --edition-mark: var(--ink-atlas) right top / 200% 200% no-repeat;
-}
-html[data-dia-art="notes"] {
-  --edition-mark: var(--ink-atlas) left top / 200% 200% no-repeat;
-}
-html[data-dia-art="score"] {
-  --edition-mark: var(--rub) center 32% / 100% 860% no-repeat;
-}
+/* 纸上群像 · 门槛 */
 html[data-dia-art="company"] {
-  --edition-mark: var(--ink-cast) right top / 400% 200% no-repeat;
+  --playing-space: url("./playing-space.svg") center / 100% 100% no-repeat;
 }
-
-html[data-dia-art] :is(.motif-stage-entry strong, .ds-document article h1, .motif-contribute h1,
-    .ds-library-heading h1, .photo-stage-header h1, .stage-entry-dialog > header h2,
-    .dia-roles > header h1)::after {
-  content: "";
-  display: inline-block;
-  margin: -.2em 0 -.2em .65em;
-  width: 1.65em;
-  aspect-ratio: 1;
-  vertical-align: middle;
-  background: var(--edition-mark);
-  mix-blend-mode: multiply;
-  pointer-events: none;
+html[data-dia-art="company"] .motif-home-space::before { content: none; }
+html[data-dia-art="company"] .motif-search-front[data-expanded="false"] {
+  --actor: min(16vw, max(145px, 26svh), 306px);
+  --wing: min(13vw, 43.7vw - 50% - var(--actor));
+  --header: 70px;
+  min-height: max(620px, 100svh);
 }
-html[data-dia-art="score"] :is(.motif-stage-entry strong, .ds-document article h1, .motif-contribute h1,
-    .ds-library-heading h1, .photo-stage-header h1, .stage-entry-dialog > header h2,
-    .dia-roles > header h1)::after {
-  width: 2.4em;
-  aspect-ratio: 3;
-}
-html[data-dia-art="archive"] .motif-stage-entry:nth-child(2) { --edition-mark: var(--ink-atlas) right bottom / 200% 200% no-repeat; }
-html[data-dia-art="archive"] .motif-stage-entry:nth-child(3) { --edition-mark: var(--ink-atlas) left bottom / 200% 200% no-repeat; }
-html[data-dia-art="company"] .motif-stage-entry:first-child { --edition-mark: var(--ink-cast) left top / 400% 200% no-repeat; }
-html[data-dia-art="company"] .motif-stage-entry:nth-child(2) { --edition-mark: var(--ink-cast) 33.33% top / 400% 200% no-repeat; }
-html[data-dia-art="company"] .motif-stage-entry:nth-child(3) { --edition-mark: var(--ink-cast) 66.67% bottom / 400% 200% no-repeat; }
-
-html[data-dia-art="archive"] :is(.motif-results .motif-resource,.dia-account-card,.dia-roles article) {
-  position: relative;
-  background: linear-gradient(106deg,#fffefa,#faf7f1 66%,#fffdf9);
-  border: 1px solid #c8bda9;
-  box-shadow: 0 3px 8px #5633170e;
-}
-html[data-dia-art="archive"] .motif-results .motif-resource { padding: 20px clamp(14px,2.2vw,32px); }
-html[data-dia-art="archive"] .motif-resource::before {
+html[data-dia-art="company"] .motif-search-front[data-expanded="false"]::before {
   content: "";
   position: absolute;
-  top: -5px;
-  left: clamp(18px,3.5vw,44px);
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  background: radial-gradient(circle at 35% 25%,#fa7068,#981420 58%,#5d1518);
-  box-shadow: 1px 2px 2px #48301f44;
+  z-index: -1;
+  inset: calc(var(--header) + 1svh) 0 max(194px, 27svh);
+  background: var(--playing-space);
+  opacity: .8;
+  pointer-events: none;
 }
-html[data-dia-art="archive"] .motif-resource:nth-child(even)::before { left: calc(100% - 44px); }
+.dia-scene .dia-ensemble {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  align-content: end;
+  justify-items: center;
+  width: min(86%, 1410px);
+  padding-bottom: clamp(26px, 5.6svh, 94px);
+}
+.motif-home .dia-ensemble button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 44px;
+  font: 500 clamp(14px, 1.05vw, 17px)/1.55 var(--dia-font-reading);
+  letter-spacing: .06em;
+}
+.dia-ensemble button i {
+  width: clamp(50px, min(5.4vw, 8.8svh), 88px);
+  height: auto;
+  aspect-ratio: 1;
+  transform-origin: center 78%;
+}
+.dia-ensemble button span { position: relative; }
+.dia-ensemble button span::after {
+  content: "";
+  position: absolute;
+  inset: 100% -4px auto;
+  height: 5px;
+  background: var(--dia-woven-strand);
+  mask: var(--dia-strand-mask);
+  transform: scaleX(0);
+  transform-origin: left;
+}
+.dia-ensemble button:is(:hover,:focus-visible,:active) span::after { transform: scaleX(1); }
+.dia-result-mark {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: none;
+  font: 650 18px/1.4 var(--dia-font-reading);
+}
+.dia-result-mark i { width: 46px; height: 46px; }
+html[data-dia-art="company"] .motif-result-toolbar:has(.dia-result-mark) { flex-wrap: wrap; gap: 4px 18px; }
+html[data-stage-theme][data-dia-art="company"] .motif-home .motif-search-area[data-expanded="false"] {
+  width: min(46vw, 730px);
+  padding: 0 0 clamp(106px, 19svh, 218px);
+  justify-content: center;
+}
+html[data-dia-art="company"] .motif-home .motif-search-area[data-expanded="false"] .motif-search-heading {
+  margin-bottom: clamp(24px, 3.5svh, 42px);
+}
+html[data-dia-art="company"] .motif-search-area[data-expanded="false"] h1 {
+  align-items: center;
+  gap: clamp(12px, 1.7vw, 28px);
+  white-space: nowrap;
+}
+html[data-dia-art="company"] .motif-search-area[data-expanded="false"] h1 .dia-signature > span:first-child {
+  font-size: clamp(46px, min(5.8vw, 9.3svh), 90px);
+}
+html[data-dia-art="company"] .motif-search-area[data-expanded="false"] h1 .dia-signature > span:last-child {
+  font-size: clamp(30px, min(3.8vw, 6.2svh), 62px);
+  letter-spacing: -.045em;
+}
+html[data-stage-theme][data-dia-art="company"] .motif-home .motif-search-area[data-expanded="false"] .motif-search-heading::before,
+html[data-stage-theme][data-dia-art="company"] .motif-home .motif-search-area[data-expanded="false"] .motif-search-heading::after {
+  height: var(--actor);
+  bottom: calc(-64px - clamp(24px, 3.5svh, 42px));
+  width: var(--actor);
+  right: calc(100% + var(--wing));
+  left: auto;
+}
+html[data-stage-theme][data-dia-art="company"] .motif-home .motif-search-area[data-expanded="false"] .motif-search-heading::after {
+  right: auto;
+  left: calc(100% + var(--wing));
+}
+.motif-search-front[data-blackout="true"] {
+  background-color: #fff;
+  filter: url(#rehearsal-negative);
+}
+html[data-dia-art="company"] .motif-home-space {
+  --dia-surface: #fff;
+  background-color: var(--dia-surface);
+}
+.dia-house-switch {
+  display: block;
+  cursor: pointer;
+  border: 0;
+  padding: 0;
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + clamp(24px, 4.6svh, 60px));
+  transform: translateX(-50%);
+  height: auto;
+  aspect-ratio: 190 / 198;
+  width: clamp(50px, min(4.8vw, 8svh), 82px);
+  background: url("./pendant.svg") left bottom / 200% auto no-repeat;
+}
+.dia-house-switch:is(:hover, :focus-visible, :active, [aria-pressed="true"]) {
+  background-position-x: right;
+}
+/* The overhead rig and the rehearsal floor share S04’s sight lines. */
+@media (min-width: 761px) {
+  .dia-house-switch::before {
+    content: "";
+    position: absolute;
+    pointer-events: none;
+    bottom: 99%;
+    left: 50%;
+    width: 1px;
+    height: clamp(12px, 18svh - 100px, 94px);
+    background: linear-gradient(transparent, #555 42%);
+  }
+}
+.motif-footer[data-blackout="false"] .dia-rehearsal-stage {
+  background: url("./rehearsal-floor.svg") center bottom / 100% 28% no-repeat;
+}
+html[data-stage-theme][data-dia-art="company"] .motif-home .motif-search-area[data-expanded="false"] .motif-search-heading::before {
+  background-image: url("./beat-lead.svg");
+  background-position: center bottom;
+  background-size: 100% auto;
+  background-repeat: no-repeat;
+}
+html[data-stage-theme][data-dia-art="company"] .motif-home .motif-search-area[data-expanded="false"] .motif-search-heading::after {
+  height: calc(var(--actor) * 1.375);
+  background: url("./beat-partner.svg") center bottom / 100% auto no-repeat;
+}
+html[data-dia-art="company"] .motif-home .motif-search-field:has(input:focus-visible) {
+  outline: 2px solid var(--dia-focus);
+  outline-offset: 4px;
+}
+html[data-dia-art="company"] .motif-home .motif-search-field:focus-within .motif-thread-arrow {
+  translate: 3px 0;
+}
+html[data-dia-art="company"] .motif-home .motif-browse-jump:is(:hover,:focus-visible) { color: var(--dia-thread); }
+@media (max-width: 900px) {
+  .dia-scene .dia-ensemble { width: 85%; }
+  .motif-home #motif-query::placeholder { font-size: 14px; }
+  .dia-ensemble button i { width: 6.8vw; }
+  html[data-dia-art="company"] .motif-search-area[data-expanded="false"] h1 { gap: 12px; }
+}
+@media (max-width: 760px) {
+  html[data-dia-art="company"] .motif-search-front[data-expanded="false"] {
+    --actor: min(23vw, 15svh, 138px);
+    --wing: 2vw;
+    min-height: max(628px, 100svh);
+  }
+  html[data-stage-theme][data-dia-art="company"] .motif-home .motif-search-area[data-expanded="false"] {
+    width: min(86vw, 530px);
+    padding: 0 0 2svh;
+  }
+  html[data-dia-art="company"] .motif-home .motif-search-area[data-expanded="false"] .motif-search-heading {
+    width: 38vw;
+    margin: 0 auto clamp(17px, 3.6svh, 38px);
+  }
+  html[data-dia-art="company"] .motif-search-area[data-expanded="false"] h1 { flex-direction: column; gap: 0; }
+  html[data-dia-art="company"] .motif-search-area[data-expanded="false"] h1 .dia-signature > span:first-child { font-size: min(14vw, 8svh); }
+  html[data-dia-art="company"] .motif-search-area[data-expanded="false"] h1 .dia-signature > span:last-child { font-size: min(6.8vw, 4svh); }
+  html[data-stage-theme][data-dia-art="company"] .motif-home .motif-search-area[data-expanded="false"] .motif-search-heading::before,
+  html[data-stage-theme][data-dia-art="company"] .motif-home .motif-search-area[data-expanded="false"] .motif-search-heading::after { bottom: 0; }
+  html[data-dia-art="company"] .motif-search-front[data-expanded="false"]::before { top: calc(var(--header) + 17svh); bottom: 26svh; }
+  .dia-scene .dia-ensemble {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-content: space-between;
+    width: 88%;
+    padding-block: clamp(12px, 20svh - 100px, 8svh) 3.5svh;
+  }
+  .dia-house-switch { width: 44px; bottom: calc(100% + clamp(10px, 7svh - 34px, 36px)); }
+  .dia-paper-thread [data-thread] > path:not([data-pull]):first-child { stroke-width: 1.8; }
+  .motif-home .dia-ensemble button { font-size: clamp(13px, 3.6vw, 16px); letter-spacing: 0; }
+  .dia-ensemble button i { width: min(16vw, 9.5svh); }
+}
+@media (max-width: 680px) {
+  html[data-dia-art="company"] .motif-search-front[data-expanded="false"] { --header: 88px; }
+}
+@media (max-width: 480px) {
+  html[data-stage-theme][data-dia-art="company"] .motif-home .motif-search-area[data-expanded="false"] { width: 88vw; }
+  .motif-home .dia-ensemble button { gap: 1px; }
+  .dia-scene .dia-ensemble { padding-bottom: max(18px, 6svh); }
+}
+@media (max-height: 720px) and (max-width: 760px) {
+  .dia-scene .dia-ensemble { padding-block: 12px 18px; }
+  .dia-ensemble button i { width: min(16vw, 8.5svh); }
+}
 
-html[data-dia-art="notes"] :is(.motif-results .motif-resource,.ds-document article > section,.dia-roles article) {
-  border-left: 1px solid #ae283966;
-  padding-left: clamp(16px,3vw,34px);
+/* Keep the reading column and the working canvas clear. */
+@media screen and (forced-colors: none) {
+  html[data-dia-art="company"] :is(.motif-home:has(.motif-contribute), .motif-home-space:has(.motif-search-front[data-expanded="true"]),
+    .dia-roles, .photo-stage-page, .dia-account-page, .ds-document, .dia-scene-gallery, .remote-voice-page)::after {
+    content: "";
+    position: fixed;
+    inset: 70px 0 0;
+    pointer-events: none;
+    background: var(--playing-space);
+    opacity: .45;
+    --edge: clamp(16px, (100vw - 900px) / 2, 14vw);
+    mask-image: linear-gradient(90deg, #000, transparent var(--edge), transparent calc(100% - var(--edge)), #000);
+  }
+  html[data-dia-art="company"] .dia-roles::after {
+    --edge: max(10px, (100vw - 1210px) / 2);
+  }
+  html[data-dia-art="company"] :is(.photo-stage-page, .dia-scene-gallery)::after {
+    --edge: clamp(14px, 4vw, 56px);
+  }
 }
-html[data-dia-art="notes"] :is(.motif-resource-source, .dia-roles article footer, .motif-source-detail summary) {
-  font-family: var(--dia-font-reading);
+html[data-dia-art="company"] :where(a, button:enabled, summary):is(:hover, :focus-visible) > svg:not(.motif-loading, [role="img"]) {
   color: var(--dia-thread);
 }
-html[data-dia-art="notes"] :is(.motif-resource-source > span:last-child,.photo-stage-number)::before {
-  background: var(--rub) center 84% / 100% 940% no-repeat;
-  max-width: 180px;
-  height: 22px;
-  opacity: .95;
+@media (prefers-reduced-motion: no-preference) {
+  .dia-ensemble button i, .dia-ensemble button span::after,
+  html[data-dia-art="company"] :is(.motif-thread-arrow, .motif-browse-jump svg) {
+    transition: transform 260ms cubic-bezier(.2,.72,.26,1), translate 220ms ease-out;
+  }
+  .dia-ensemble button:is(:hover,:focus-visible) i { transform: translateY(-2px); }
+  .dia-ensemble button:active i { transform: scale(.9); transition-duration: 65ms; }
+  html[data-dia-art="company"] .motif-browse-jump:is(:hover,:focus-visible) svg { translate: 0 4px; }
+  html[data-dia-art="company"] :where(a, button:enabled, summary) > svg:not(.motif-loading, [role="img"]) {
+    transition: scale 180ms ease-out, color 180ms ease-out;
+  }
+  html[data-dia-art="company"] :where(a, button:enabled, summary):is(:hover,:focus-visible) > svg:not(.motif-loading, [role="img"]) { scale: 1.12; }
+  html[data-dia-art="company"] :where(a, button:enabled, summary):active > svg:not(.motif-loading, [role="img"]) { scale: .9; }
+  .dia-result-mark i { animation: dia-imprint 260ms ease-out; }
+  @keyframes dia-imprint { from { opacity: 0; transform: translateY(-5px) rotate(-8deg); } }
 }
-html[data-dia-art="notes"] .motif-source-detail { padding-left: 1em; border-left: 2px solid #ae283977; }
-html[data-dia-art="score"] :is(.motif-results .motif-resource-source > span:last-child,.photo-stage-number)::before {
-  background: var(--rub) center 17% / 100% 860% no-repeat;
-  max-width: 112px;
-  height: 19px;
-  opacity: .9;
+@media (prefers-reduced-motion: reduce) {
+  html[data-dia-art="company"] .motif-home .motif-search-field:focus-within .motif-thread-arrow { translate: none; }
 }
-html[data-dia-art="score"] .motif-category-group > button[aria-pressed="true"]::after {
-  content: "";
-  position: absolute;
-  inset: auto 0 -3px;
-  height: 11px;
-  pointer-events: none;
-  background: var(--edition-mark);
+@media (forced-colors: active), print {
+  html[data-dia-art="company"] .motif-search-front[data-expanded="false"]::before { content: none; }
 }
-html[data-dia-art="score"] .motif-category-group > button { position: relative; }
-html[data-dia-art="score"] .motif-category-track { visibility: hidden; }
-html[data-dia-art="company"] .motif-resource-source::before {
-  content: "";
-  width: 38px;
-  height: 38px;
-  background: var(--ink-cast) var(--emblem,0 0) / 400% 200% no-repeat;
-}
-html[data-dia-art="company"] .motif-resource-source { align-items: center; }
-html[data-dia-art="company"] .motif-resource[data-kind="venues"] { --emblem: 66.67% 100%; }
-html[data-dia-art="company"] .motif-resource[data-kind="videos"] { --emblem: 33.33% 0; }
-html[data-dia-art="company"] .motif-resource[data-kind="knowledge"] { --emblem: 66.67% 0; }
-html[data-dia-art="company"] .motif-resource[data-kind="events"] { --emblem: 100% 0; }
-html[data-dia-art="company"] .motif-resource[data-kind="opportunities"] { --emblem: 0 100%; }
-html[data-dia-art="company"] .motif-resource[data-kind="admissions"] { --emblem: 33.33% 100%; }
-html[data-dia-art="company"] .motif-resource[data-kind="festivals"] { --emblem: 100% 100%; }
-html[data-dia-art="company"] .dia-roles > section > h2:first-child::after {
-  content: "";
-  display: block;
-  width: min(530px, 100%);
-  aspect-ratio: 8;
-  background: var(--ink-cast) center top / 100% 200% no-repeat;
-  margin-top: 10px;
+html[data-dia-art] .motif-home .motif-footer:has(.dia-rehearsal) :is(.dia-rehearsal-stage, .motif-footer-terms) {
+  width: min(100%, 472px);
+  margin-inline: auto;
 }
 
-@media (max-width: 580px) {
-  html[data-dia-art] :is(.ds-library-heading h1,.photo-stage-header h1,.dia-roles > header h1)::after { display: none; }
+
+.motif-footer[data-blackout="true"] .dia-rehearsal-stage::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #0128ee;
+  clip-path: polygon(49% 28%, 51% 28%, 73% 85%, 57% 90%, 37% 88%, 21% 87%, 36% 80%, 44% 79%, 32% 81%);
+  pointer-events: none;
+}
+.motif-home .motif-footer:has(.dia-rehearsal) .motif-footer-terms dt {
+  font: 500 13px/1.6 var(--dia-font-reading);
+}
+.dia-rehearsal { position: relative; }
+.dia-rehearsal [data-rig] { pointer-events: none; }
+
+/* Paper, plate and caption rules from the v2.6 cards. */
+html[data-dia-art] .dia-account-page::before { background-size: contain; aspect-ratio: 364 / 198; width: 100%; }
+html[data-dia-art] .photo-stage-intro::after { width: min(32vw, 320px); }
+html[data-dia-art] .dia-scene-gallery .ds-empty-stage { background: url("./S17.svg") center / contain no-repeat; }
+html[data-dia-art] .dia-scene-gallery .ds-empty-stage > svg { visibility: hidden; }
+html[data-dia-art] :is(.dia-gallery-kicker, .ds-scene-info h2 > span, .photo-stage-number, .photo-stage-intro > p:first-child) {
+  color: var(--dia-thread);
+  font: 600 14px/1.5 var(--dia-font-reading);
+}
+html[data-dia-art] :is(.ds-document article, .motif-contribute, .dia-account-card, .remote-voice-card, .stage-entry-dialog, .ds-library-main, .photo-stage-page, .studio-workspace, .dia-roles) :is(h1,h2,h3) {
+  font-family: var(--dia-font-reading);
+  font-weight: 600;
+  letter-spacing: .025em;
+}
+html[data-dia-art] :is(.dia-account-page .dia-account-card, .dia-scene-gallery .ds-library-count, .studio-workspace .stage-overview-heading, .remote-voice-card > header, .stage-entry-dialog > header, .photo-stage-section, .motif-resource) {
+  border-top: 1px solid var(--dia-border);
+  background-image: linear-gradient(var(--dia-thread),var(--dia-thread));
+  background-size: 36px 2px;
+  background-position: left top;
+  background-repeat: no-repeat;
+}
+html[data-dia-art] :is(.dia-roles > header, .studio-navigation, .photo-stage-header, .ds-library-header, .ds-document > header) {
+  border-bottom: 1px solid var(--dia-border);
+  background-image: none;
+}
+html[data-dia-art] .ds-document article { counter-reset: plate; }
+html[data-dia-art] .ds-document article section > h2::before {
+  counter-increment: plate;
+  content: counter(plate, decimal-leading-zero);
+  color: var(--dia-thread);
+  margin-right: .7em;
+  font-size: .82em;
+}
+.ds-document article { --plate: url("./S10.svg"); }
+.ds-document:has(header a[href="/privacy"]) article { --plate: url("./G21.svg"); }
+.motif-contribute { --plate: url("./S09.svg"); }
+.motif-contribute:not(:has(form)) { --plate: url("./E15.svg"); }
+.remote-voice-page { --plate: url("./S06.svg"); }
+html[data-dia-art] :is(.ds-document article, .motif-contribute) > h1,
+html[data-dia-art] .remote-voice-page > .studio-wordmark {
+  background: var(--plate) right center / 29% auto no-repeat;
+  padding-right: 31%;
+  min-height: clamp(74px, 10vw, 122px);
+  align-content: center;
+  border-bottom: 1px solid var(--dia-border);
+}
+html[data-dia-art] .ds-document article > h1 { font-size: clamp(21px, 4vw, 36px); }
+@media (max-width: 680px) {
+  html[data-dia-art] :is(.ds-document article, .motif-contribute) > h1 {
+    padding-right: 26%;
+    background-size: 25% auto;
+    font-size: clamp(19px, 5vw, 26px);
+  }
+}
+html[data-dia-art] .studio-workspace .studio-navigation {
+  background: var(--dia-panel) linear-gradient(var(--dia-thread), var(--dia-thread)) left bottom / 48px 2px no-repeat;
+}
+
+/* Use the card itself in each desktop plate. */
+@media (min-width: 800px) {
+  html[data-dia-art] .dia-account-page::before, html[data-dia-art] .photo-stage-intro::after { content: none; }
+  html[data-dia-art] .dia-account-page > svg[data-scene] {
+    grid-column: 1;
+    grid-row: 1 / span 4;
+    align-self: center;
+  }
+  html[data-dia-art] .dia-account-page:not(:has(.dia-account-tabs button:nth-child(2)[aria-pressed="true"])) > [data-scene="S12"],
+  html[data-dia-art] .dia-account-page:has(.dia-account-tabs button:nth-child(2)[aria-pressed="true"]) > [data-scene="E03"] { display: none; }
+  html[data-dia-art] .dia-scene-gallery .ds-empty-stage { background: none; }
+  html[data-dia-art] .dia-scene-gallery .ds-empty-stage > .dia-stage-drawing { display: none; }
+  html[data-dia-art] .dia-scene-gallery .ds-empty-stage > svg[data-scene] { visibility: visible; }
+  html[data-dia-art] :is(.ds-document article, .motif-contribute) > h1 {
+    position: relative;
+    background: none;
+  }
+  html[data-dia-art] :is(.ds-document article, .motif-contribute) > h1 > svg[data-scene],
+  html[data-dia-art] .photo-stage-intro > svg[data-scene] {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    translate: 0 -50%;
+    width: 29%;
+    max-height: 100%;
+  }
+  html[data-dia-art] .photo-stage-intro > svg[data-scene] { width: min(32vw, 320px); right: 3%; }
+  :is(.dia-account-page,.photo-stage-intro,.ds-document,.motif-contribute,.ds-empty-stage) svg[data-scene] {
+    filter: var(--dia-figure-filter);
+  }
+}
+@media (max-width: 799px) {
+  :is(.dia-account-page,.photo-stage-intro,.ds-document,.motif-contribute,.ds-empty-stage) svg[data-scene] { display: none; }
+}
+
+@media (min-width: 761px) {
+  .motif-home .motif-footer:has(.dia-rehearsal) {
+    padding-block: clamp(48px, 4.8vw, 82px) clamp(25px, 2.7vw, 44px);
+    row-gap: clamp(14px, 1.12vw, 20px);
+    margin-top: clamp(8px, 1vw, 18px);
+  }
+  html[data-dia-art] .motif-home .motif-footer:has(.dia-rehearsal) :is(.dia-rehearsal-stage, .motif-footer-terms) {
+    width: var(--dia-proscenium);
+  }
+  .motif-home .motif-footer:has(.dia-rehearsal) .motif-footer-terms dt {
+    font-size: clamp(16px, 1.35vw, 21px);
+    letter-spacing: .02em;
+  }
+  .motif-home .motif-footer:has(.dia-rehearsal) .motif-contact-links {
+    font-size: clamp(13px, .94vw, 15px);
+    column-gap: clamp(24px, 2.2vw, 40px);
+    margin-top: clamp(12px, 1.1vw, 22px);
+  }
 }

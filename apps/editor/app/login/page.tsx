@@ -1,5 +1,6 @@
 import { headers } from 'next/headers'
 import Link from 'next/link'
+import { Duet } from '@/app/roles/duet'
 import { redirect } from 'next/navigation'
 import { AccountForm } from '@/components/account-panel'
 import { safeAccountNext } from '@/lib/account-navigation'
@@ -25,6 +26,8 @@ export default async function LoginPage({
   if (await getSession(await headers())) redirect(next)
   return (
     <main className="dia-account-page">
+      <Duet id="E03" alt="钥匙转不动" />
+      <Duet id="S12" alt="合上登记簿之前" />
       <Link href="/">← 回到 DiaStage</Link>
       {params.passwordSet === '1' && (
         <p className="dia-account-success" role="status">

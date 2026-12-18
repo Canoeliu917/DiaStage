@@ -66,6 +66,7 @@ export default async function Roles({
               {name}
             </Link>
           ))}
+          <Link href="/roles/create">自创角色卡</Link>
         </nav>
       </header>
       {current === 'poses' ? (

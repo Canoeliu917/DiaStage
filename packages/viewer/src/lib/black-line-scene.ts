@@ -1,4 +1,5 @@
 import {
+  Box3,
   type BufferGeometry,
   Color,
   DoubleSide,
@@ -9,15 +10,42 @@ import {
   LineSegments,
   type Material,
   Mesh,
+  MeshBasicMaterial,
   type Object3D,
   Scene,
+  Shape,
+  ShapeGeometry,
 } from 'three'
 import { LineSegmentsGeometry } from 'three/addons/lines/LineSegmentsGeometry.js'
-import { color, fwidth, mix, normalView, normalWorld, positionLocal, positionViewDirection, uv } from 'three/tsl'
+import {
+  attribute,
+  cameraProjectionMatrix,
+  cameraViewMatrix,
+  color,
+  fwidth,
+  instanceIndex,
+  mix,
+  modelWorldMatrix,
+  normalView,
+  positionLocal,
+  positionViewDirection,
+  positionWorld,
+  viewportSize,
+  uv,
+  vec4,
+} from 'three/tsl'
 import { Line2NodeMaterial, MeshBasicNodeMaterial } from 'three/webgpu'
 import { GRID_LAYER, OVERLAY_LAYER, SCENE_LAYER } from './layers'
 
 type Style = 'white' | 'colored' | 'hidden' | undefined
+
+// Keep the reference pen at close range. Below 250 pixels per metre, narrow
+// both strikes together so distant chair legs do not merge in a wide shot.
+function penScale(point: typeof positionWorld) {
+  const clip = cameraProjectionMatrix.mul(cameraViewMatrix).mul(vec4(point, 1))
+  const height = viewportSize.y.mul(cameraProjectionMatrix.mul(vec4(0, 1, 0, 0)).y.abs())
+  return height.div(clip.w.abs().max(0.001).mul(500)).clamp(0.14, 1)
+}
 
 function makeContour(geometry: BufferGeometry, paper: boolean) {
   const edges = new EdgesGeometry(geometry, 20)
@@ -28,11 +56,40 @@ function makeContour(geometry: BufferGeometry, paper: boolean) {
   }
   const ribbon = new LineSegmentsGeometry().fromEdgesGeometry(edges)
   edges.dispose()
-  const ink = new Line2NodeMaterial({ linewidth: 2.25, toneMapped: false, depthTest: true })
-  // A stroke starts fine, gathers pressure, and lifts. Its profile travels with the edge.
-  const t = uv().y.mul(0.5).add(0.5).clamp()
-  const pressure = t.mul(Math.PI).sin().mul(0.51).add(t.mul(0.12)).add(0.34)
-  ink.maskNode = uv().x.add(t.mul(2 * Math.PI).sin().mul(0.09)).abs().lessThan(pressure)
+  const ink = new Line2NodeMaterial({ linewidth: 14, toneMapped: false, depthTest: true })
+  // Sample the actual edge in model space. Adjacent segments of a round rim
+  // share a pressure wave and keep their marks when the camera moves.
+  const t = uv().y.mul(0.5).add(0.5)
+  const start = attribute<'vec3'>('instanceStart', 'vec3')
+  const end = attribute<'vec3'>('instanceEnd', 'vec3')
+  const point = mix(start, end, t.clamp())
+  const world = modelWorldMatrix.mul(vec4(point, 1)).xyz
+  const phase = point.x.mul(14).add(point.y.mul(16)).add(point.z.mul(9)).add(world.x.mul(3.8))
+  // Let a broad floor edge lose ink between supports. Short contacts keep their weight.
+  const ground = world.y.abs().smoothstep(0.008, 0.032).oneMinus()
+  const span = modelWorldMatrix.mul(vec4(end.sub(start), 0)).xyz.length()
+  const foot = ground.mul(span.smoothstep(0.18, 0.8).oneMinus())
+  const floor = ground.sub(foot)
+  const pulse = phase.sin().mul(0.134).add(phase.mul(2.67).cos().mul(0.065))
+  const long = fwidth(t).smoothstep(0.008, 0.052).oneMinus()
+  const sweep = t.clamp().mul(Math.PI)
+  const bias = instanceIndex.toFloat().mul(1.73).add(phase.mul(0.31)).sin()
+  const pressure = sweep.sin().mul(0.236).add(t.clamp().mul(0.14)).add(0.087)
+  const bend = sweep.mul(2).sin().mul(0.19).add(sweep.sin().mul(bias).mul(0.39))
+  const scale = penScale(world).max(floor.mul(0.52))
+  const cross = uv().x.div(scale)
+  const tip = cross.add(bend.mul(long)).add(pulse)
+  const under = point.y.smoothstep(-0.015, 0.008).oneMinus()
+  const width = mix(0.406, pressure.add(bias.mul(0.132)), long)
+  const load = under.mul(0.16).add(foot.mul(0.105)).sub(floor.mul(scale.mul(0.2).add(0.07)))
+  // Keep the end of a fine rod from reading as a button.
+  const fine = span.smoothstep(0.004, 0.016).oneMinus()
+  const line = tip.abs().sub(width.add(pulse).add(load).mul(fine.mul(0.7).oneMinus()))
+  const echo = cross.sub(0.77).add(bend.mul(0.52)).add(pulse).abs()
+    .sub(sweep.add(bias.mul(1.35)).sin().mul(0.2)).add(long.oneMinus()).add(floor.mul(0.076))
+  const distance = line.min(echo).add(t.sub(t.clamp()).abs().mul(1.3).div(scale))
+  ink.maskNode = distance.lessThan(-0.017)
+  ink.alphaToCoverage = false
   return new Mesh(ribbon, ink)
 }
 
@@ -51,23 +108,49 @@ export function createBlackLineScene(paper = false) {
         polygonOffsetUnits: 1,
       })
     : null
+  const blackFill = paperFill?.clone()
   const yarnFill = paperFill?.clone()
   const stitchedEdge = paperFill?.clone()
-  if (paperFill && yarnFill && stitchedEdge) {
+  if (paperFill && blackFill && yarnFill && stitchedEdge) {
     const facing = normalView.dot(positionViewDirection).abs()
-    // Sparse oblique strokes on the shaded sides; suppress strokes below pixel size.
-    const phase = positionLocal.x.mul(8).add(positionLocal.y.mul(13)).add(positionLocal.z.mul(5))
-    const resolved = fwidth(phase).smoothstep(0.15, 0.5).oneMinus()
-    const pencil = phase.fract().sub(0.5).abs().smoothstep(0.025, 0.11).oneMinus()
-    const shade = normalWorld.x.sub(normalWorld.z.mul(0.4)).smoothstep(0.12, 0.9)
-    const sheet = mix(color(0xffffff), color(0xa8a8a8), pencil.mul(resolved).mul(shade).mul(0.7))
-    paperFill.colorNode = mix(color(0x302d2c), sheet, facing.smoothstep(0.018, 0.13))
+    // In screen pixels, even fine curved silhouettes must survive downscaling.
+    const rim = facing.div(fwidth(facing).max(0.006))
+    const nib = positionLocal.y.mul(11).add(positionLocal.x.mul(7)).add(positionLocal.z.mul(12)).sin()
+    const surface = rim.div(penScale(positionWorld)).add(nib.mul(2.06)).smoothstep(4.2, 5.4)
+    const paper = color(0xffffff)
+    const ink = color(0x151312)
+    paperFill.colorNode = mix(ink, paper, surface)
+    // Keep ink masses of dark props, with a small paper glint on the curve.
+    const shine = normalView.x.add(0.23).mul(0.65).pow2().add(normalView.y.sub(0.56).pow2())
+    blackFill.colorNode = mix(ink, paper, shine.smoothstep(0.001, 0.003).oneMinus().mul(surface))
     const twist = positionLocal.y.add(positionLocal.x.mul(0.45)).add(positionLocal.z.mul(0.27)).mul(235)
     const ridges = mix(0.5, twist.sin().mul(0.5).add(0.5), fwidth(twist).smoothstep(1, 3).oneMinus())
-    const wool = mix(color(0x761228), color(0xe43742), ridges.mul(facing.mul(0.55).add(0.45)))
+    const strand = mix(color(0x87080a), color(0xb70b0e), ridges.mul(2).clamp().mul(facing))
+    const wool = mix(strand, color(0xcb1619), ridges.mul(2).sub(1).clamp().mul(facing))
     yarnFill.colorNode = wool
-    stitchedEdge.colorNode = mix(wool, sheet, facing.smoothstep(0.025, 0.18))
+    stitchedEdge.colorNode = mix(wool, paper, surface)
   }
+  // A single dry brush mark shared by the props that actually meet the floor.
+  const wash = paper
+    ? new ShapeGeometry(
+        new Shape()
+          .moveTo(-0.51, 0.04)
+          .lineTo(-0.27, 0.24)
+          .lineTo(-0.3, 0.35)
+          .lineTo(0.01, 0.45)
+          .lineTo(0.46, 0.19)
+          .lineTo(0.21, 0.14)
+          .lineTo(0.51, -0.04)
+          .lineTo(0.15, -0.18)
+          .lineTo(-0.12, -0.47)
+          .lineTo(-0.39, -0.27)
+          .lineTo(-0.24, -0.16),
+      ).rotateX(-Math.PI / 2)
+    : null
+  const graphite = paper
+    ? new MeshBasicMaterial({ color: 0xdad7d1, toneMapped: false, depthWrite: false })
+    : null
+  const bounds = new Box3()
   const entries = new Map<
     Mesh | Line,
     {
@@ -163,10 +246,10 @@ export function createBlackLineScene(paper = false) {
               paper && pigment && pigment.r > 0.25 && pigment.r > 3 * Math.max(pigment.g, pigment.b)
             if (entry.material) {
               const colored = style === 'colored' || overlay
-              let stroke: Color | string = paper ? '#27221e' : '#ffffff'
-              if (red) stroke = '#8e1930'
-              if (active) stroke = paper ? '#b91f37' : '#a8d8ff'
-              if (preview) stroke = paper ? '#95364c' : '#60a5fa'
+              let stroke: Color | string = paper ? '#151312' : '#ffffff'
+              if (red) stroke = '#87080a'
+              if (active) stroke = paper ? '#b70b0e' : '#a8d8ff'
+              if (preview) stroke = paper ? '#9a090c' : '#60a5fa'
               if (colored && pigment) stroke = pigment
               entry.material.color.set(stroke)
               entry.material.transparent = !paper && (colored || preview)
@@ -185,10 +268,38 @@ export function createBlackLineScene(paper = false) {
                 copy.instanceColor = object.instanceColor
                 copy.count = object.count
               }
-              if (paperFill && yarnFill && stitchedEdge && entry.edges) {
+              if (paperFill && blackFill && yarnFill && stitchedEdge && entry.edges) {
                 const face = copy.children[0] as Mesh
-                face.material = red ? yarnFill : active || preview ? stitchedEdge : paperFill
+                const dark = pigment && Math.max(pigment.r, pigment.g, pigment.b) < 0.022
+                face.material = red ? yarnFill : active || preview ? stitchedEdge : dark ? blackFill : paperFill
                 face.visible = !original.transparent || original.opacity >= 0.95
+                if (wash && graphite && entry.edges.boundingBox) {
+                  bounds.copy(entry.edges.boundingBox).applyMatrix4(copy.matrix)
+                  const { min, max } = bounds
+                  const width = max.x - min.x
+                  const depth = max.z - min.z
+                  let mark = copy.children[1]
+                  if (mark) mark.visible = false
+                  if (
+                    face.visible &&
+                    Math.abs(min.y) < 0.018 &&
+                    max.y > 0.025 &&
+                    width < 0.95 &&
+                    depth < 0.95
+                  ) {
+                    if (!mark) {
+                      mark = new Mesh(wash, graphite)
+                      mark.matrixWorldAutoUpdate = false
+                      mark.renderOrder = -1
+                      mark.raycast = copy.raycast
+                      copy.add(mark)
+                    }
+                    mark.visible = true
+                    mark.matrixWorld
+                      .makeScale(width + 0.44, 1, depth * 0.37 + 0.17)
+                      .setPosition((min.x + max.x) / 2 + 0.055, 0.0004, (min.z + max.z) / 2)
+                  }
+                }
               }
               copy.matrixWorldNeedsUpdate = true
               copy.renderOrder = native
@@ -207,8 +318,11 @@ export function createBlackLineScene(paper = false) {
     dispose() {
       for (const source of entries.keys()) remove(source)
       paperFill?.dispose()
+      blackFill?.dispose()
       yarnFill?.dispose()
       stitchedEdge?.dispose()
+      wash?.dispose()
+      graphite?.dispose()
     },
   }
 }

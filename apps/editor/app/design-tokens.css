@@ -1,8 +1,7 @@
-/* Chinese display faces follow the ink drawing; small controls use a sans face. */
+/* Both preloaded Source Han subsets include Chinese, Latin and digits. */
 :root {
-  --font-dia-latin: "Courier New";
-  --dia-font-ui: var(--font-dia-latin), var(--font-dia-interface), var(--font-dia-catalog-sans), var(--font-source-han-sans), "Microsoft YaHei", sans-serif;
-  --dia-font-reading: var(--font-dia-latin), var(--font-dia-sheet), var(--font-dia-catalog-serif), var(--font-source-han-serif), "Songti SC", "SimSun", serif;
+  --dia-font-ui: var(--font-dia-interface), var(--font-dia-catalog-sans), var(--font-source-han-sans), "Microsoft YaHei", sans-serif;
+  --dia-font-reading: var(--font-dia-sheet), var(--font-dia-catalog-serif), var(--font-source-han-serif), "Songti SC", "SimSun", serif;
   --dia-font-notation: var(--dia-font-ui);
   --dia-type-caption: 0.75rem;
   --dia-type-ui: 0.875rem;

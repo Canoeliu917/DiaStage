@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { Duet } from '@/app/roles/duet'
 import { AccountForm } from '@/components/account-panel'
 import { getAuthMailEnabled } from '@/lib/auth/server'
 
@@ -12,6 +13,7 @@ export default async function ResetPasswordPage({
   const { token, error } = await searchParams
   return (
     <main className="dia-account-page">
+      <Duet id="E03" alt="钥匙转不动" />
       <Link href="/">← 回到 DiaStage</Link>
       <section className="dia-account-card" aria-label="设置账号密码">
         {token && !error ? (

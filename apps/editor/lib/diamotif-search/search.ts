@@ -160,6 +160,14 @@ export const SEARCH_RESOURCES = selectPublicationResources(
       }),
     ),
 ).map((resource) => {
+  if (resource.sourceRefs?.some((ref) => ref.url && !sourceRegion(ref.url))) {
+    resource = {
+      ...resource,
+      sourceRefs: resource.sourceRefs.map((ref) =>
+        ref.url && !sourceRegion(ref.url) ? { ...ref, url: undefined } : ref,
+      ),
+    }
+  }
   const entry = diagachaAliases.find(({ resourceId }) => resourceId === resource.id)
   return entry
     ? { ...resource, aliases: [...new Set([...(resource.aliases ?? []), ...entry.aliases])] }

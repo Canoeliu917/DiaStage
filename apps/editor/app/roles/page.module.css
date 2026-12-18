@@ -33,7 +33,7 @@
 .studies { display: grid; gap: 20px; }
 .studies { margin: 28px 0 52px; grid-template-columns: repeat(4, 1fr); }
 .study { min-width: 0; padding: 14px; border: solid transparent; border-image: var(--dia-ink-frame) 7 9 / 4px 6px stretch; }
-.study header { gap: 12px; padding: 0 2px 10px; border-bottom: 1px solid var(--dia-divider); }
+.study header { gap: 12px; padding: 0 2px 10px; background: var(--dia-pencil-rule) left bottom / 100% 3px no-repeat; }
 .study h3 { font: 650 20px var(--dia-font-reading); }
 .study b, .plates small { font: 14px var(--dia-font-notation); letter-spacing: .08em; }
 .study small { margin-left: auto; color: var(--dia-muted); }

@@ -1,5 +1,6 @@
 'use client'
 
+import { TurnArrow } from './dia-editions/turn-arrow'
 import { useScene } from '@pascal-app/core'
 import {
   createStageFrame,
@@ -778,6 +779,8 @@ export function RemountPanel({ sceneId }: { sceneId: string }) {
                 </p>
               )}
               <button
+                aria-label="撤销本次映射"
+                title="撤销本次映射"
                 type="button"
                 disabled={!canUndoLastRemount(sceneId)}
                 onClick={() =>
@@ -787,7 +790,7 @@ export function RemountPanel({ sceneId }: { sceneId: string }) {
                   })
                 }
               >
-                撤销本次映射
+                <TurnArrow />
               </button>
               <p className="rm-help">
                 若已继续编辑，可通过编辑器历史记录撤销。关联历史数据随本次映射一起撤销。

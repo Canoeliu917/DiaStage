@@ -1,5 +1,6 @@
 'use client'
 
+import { TurnArrow } from '../dia-editions/turn-arrow'
 import { useScene } from '@pascal-app/core'
 import { useEditor } from '@pascal-app/editor'
 import { useViewer } from '@pascal-app/viewer'
@@ -181,18 +182,22 @@ export function CameraPanel() {
             </label>
             <div className="cs-row">
               <button
+                aria-label="撤销机位修改"
+                title="撤销机位修改"
                 className="cs-button"
                 disabled={!state.cameraUndo.length}
                 onClick={state.undoCameraEdit}
               >
-                撤销机位修改
+                <TurnArrow />
               </button>
               <button
+                aria-label="重做"
+                title="重做"
                 className="cs-button"
                 disabled={!state.cameraRedo.length}
                 onClick={state.redoCameraEdit}
               >
-                重做
+                <TurnArrow forward />
               </button>
               <button
                 className="cs-icon"

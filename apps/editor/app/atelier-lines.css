@@ -4,8 +4,7 @@ html[data-stage-theme] .motif-home .motif-stage-ribbon > .motif-stage-entry {
   grid-template-rows: auto 1fr;
   align-items: center;
   gap: 8px 10px;
-  /* The foreground yarn crosses at 18–22px from the card's top. */
-  padding: 30px 16px 14px;
+  padding: 16px;
   border-radius: 0;
   box-shadow: none;
 }
@@ -131,3 +130,14 @@ html[data-stage-theme] .motif-home .motif-stage-ribbon > .motif-stage-entry::bef
     position: relative;
   }
 }
+
+button:has(> .dia-turn) {
+  display: inline-grid;
+  place-items: center;
+  min-width: 34px;
+  min-height: 32px;
+  padding: 2px;
+}
+button > svg.dia-turn { display: block; width: 28px; height: 24px; }
+button:not(:disabled):hover > .dia-turn { color: var(--dia-thread, #b70b0e); }
+button:disabled:has(> .dia-turn) { opacity: .33; cursor: default; }

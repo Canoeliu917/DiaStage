@@ -20,5 +20,12 @@ export function SceneOwnerBoundary({
     setAssetStorageScope(ownerId)
     setReadyOwner(ownerId)
   }, [ownerId])
-  return readyOwner === ownerId ? children : <p role="status">正在打开你的舞台…</p>
+  return readyOwner === ownerId ? (
+    children
+  ) : (
+    <div className="dia-opening">
+      <div className="dia-loading-plate" aria-hidden="true" />
+      <p className="sr-only" role="status">正在打开你的舞台…</p>
+    </div>
+  )
 }
